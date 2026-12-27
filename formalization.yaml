@@ -90,18 +90,18 @@ sources:
   id: "https://doi.org/10.1007/s001860000073"
   type: paper
   location: "Theorem 3.1, Mathematical Methods of Operations Research 52 (2000), 195-212, doi:10.1007/s001860000073"
-  relationship: background
+  relationship: independently-proves
   author_endorsement: not-contacted
-  note: "Gives the whole path in the diagonal case, in which every component is a single asset, with n supports and no re-entry. The full text was not read. The theorem is known from its abstract and the restatement in Xu, Corollary 5.1."
+  note: "Gives the whole path in the diagonal case, in which every component is a single asset, with n supports and no re-entry. The full text was not read. The theorem is known from its abstract and the restatement in Xu, Corollary 5.1. For rational data with pairwise distinct returns, interval holding and the maximum of n supports are proved again in Lean, as the diagonal cases of no_reentry_iff_blocks and isGreatest_heldSetCount: each of the n components is a single asset of type A, and 2n - n = n. Upper bounds on the holdings and the formula for the path are not formalized."
 - title: "The Efficient Frontier for Partially Correlated, Bounded Assets"
   authors:
   - Haiyan Xu
   id: "https://uwaterloo.ca/combinatorics-and-optimization/sites/default/files/uploads/documents/xu-h.pdf"
   type: other
   location: "Corollary 5.1, essay, University of Waterloo, 2006"
-  relationship: background
+  relationship: independently-proves
   author_endorsement: not-contacted
-  note: "Corollary 5.1 is the diagonal case and is stated to be Theorem 3.1 of Best and Hlouskova. Theorem 3.1 treats correlations in one row and column under joint conditions on covariance and returns."
+  note: "Corollary 5.1 is the diagonal case and is stated to be Theorem 3.1 of Best and Hlouskova. For rational data with pairwise distinct returns, its interval property and the maximum of n supports are proved again in Lean, as the diagonal cases of no_reentry_iff_blocks and isGreatest_heldSetCount. The separate Theorem 3.1 of the essay is not formalized. It treats correlations in one row and column under joint conditions on covariance and returns."
 - title: "Linear-step solvability of some folded concave and singly-parametric sparse optimization problems"
   authors:
   - Andrés Gómez
@@ -123,9 +123,9 @@ sources:
   id: "https://doi.org/10.1007/s10107-023-01966-0"
   type: paper
   location: "Proposition 3, Mathematical Programming 204 (2024), 517-566, doi:10.1007/s10107-023-01966-0"
-  relationship: background
+  relationship: independently-proves
   author_endorsement: not-contacted
-  note: "States Theorem 18 of Gómez, He and Pang for Stieltjes matrices. Bounds the number of quadratic pieces of the nonnegatively constrained path by 2n + 1 for Stieltjes matrices, which are the matrices with nonpositive off-diagonal entries here."
+  note: "States Theorem 18 of Gómez, He and Pang for Stieltjes matrices. Bounds the number of quadratic pieces of the nonnegatively constrained path by 2n + 1 for Stieltjes matrices, which are the matrices with nonpositive off-diagonal entries here. The sufficiency of type B, which the restated theorem contains, is proved again in Lean, as mono_of_typeB in CovarianceBlocksPortfolioReentry/Blocks.lean. The bound on the number of pieces is not formalized."
 - title: "The Efficient Frontier from a LASSO Solver"
   authors:
   - Thomas Schmelzer
@@ -235,9 +235,9 @@ sources:
   id: "https://arxiv.org/abs/2006.08426"
   type: paper
   location: "Theorem 9, arXiv:2006.08426"
-  relationship: background
+  relationship: independently-proves
   author_endorsement: not-contacted
-  note: "Nested supports (51) and O(n) breakpoints for the Euclidean projection onto the simplex, which is the case of identity covariance."
+  note: "Nested supports (51) and O(n) breakpoints for the Euclidean projection onto the simplex, which is the case of identity covariance. For rational data with pairwise distinct returns, interval holding in this case is proved again in Lean, as the identity case of no_reentry_iff_blocks. The bound on the breakpoints and the statements on descent directions are not formalized."
 related_formalizations: []
 status:
   scope: "The proof library supplies all 11 compared theorems. None has an external hypothesis. Challenge.lean contains the comparison placeholders."
