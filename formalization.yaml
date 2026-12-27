@@ -60,9 +60,9 @@ sources:
   id: "https://doi.org/10.1007/BF01593769"
   type: paper
   location: "Mathematical Programming 12 (1977), 60-66, doi:10.1007/BF01593769"
-  relationship: background
+  relationship: independently-proves
   author_endorsement: not-contacted
-  note: "Restates two theorems of Cottle and extends them. For matrices with positive principal minors, solutions are monotone for every direction and every nonnegative intercept exactly when the off-diagonal entries are nonpositive. This contains the sufficiency of type B."
+  note: "Restates two theorems of Cottle and extends them. For matrices with positive principal minors, solutions are monotone for every direction and every nonnegative intercept exactly when the off-diagonal entries are nonpositive. The direction from nonpositive entries to monotone solutions contains the sufficiency of type B. It is proved again in Lean, as mono_of_typeB in CovarianceBlocksPortfolioReentry/Blocks.lean. The converse direction is not formalized."
 - title: "Simple criteria for optimal portfolio selection: tracing out the efficient frontier"
   authors:
   - Edwin J. Elton
@@ -110,9 +110,9 @@ sources:
   id: "https://doi.org/10.1007/s10107-021-01766-4"
   type: paper
   location: "Theorem 18, Mathematical Programming 198 (2023), 1339-1380, doi:10.1007/s10107-021-01766-4"
-  relationship: background
+  relationship: independently-proves
   author_endorsement: not-contacted
-  note: "Computes the entire solution path in at most 2n iterations when every principal inverse sends the restricted weights to a positive vector. This contains the sufficiency of type B, and that of type A at special scalings. The theorems here allow every positive rational scaling."
+  note: "Computes the entire solution path in at most 2n iterations when every principal inverse sends the restricted weights to a positive vector. That no asset returns on such a path contains the sufficiency of type B, and that of type A at special scalings. This consequence is proved again in Lean for every positive rational scaling, as sol_interval in CovarianceBlocksPortfolioReentry/Blocks.lean. The algorithm and its bound on the iterations are not formalized."
 - title: "Comparing solution paths of sparse quadratic minimization with a Stieltjes matrix"
   authors:
   - Ziyu He
@@ -213,9 +213,9 @@ sources:
   id: "https://arxiv.org/abs/2112.03886"
   type: paper
   location: "Proposition 2.1, arXiv:2112.03886"
-  relationship: background
+  relationship: independently-proves
   author_endorsement: not-contacted
-  note: "Uses the 2n-step algorithm of Gómez, He and Pang when every principal inverse sends the restricted direction to a nonnegative vector. This contains the sufficiency of type B, and that of type A at special scales."
+  note: "Uses the 2n-step algorithm of Gómez, He and Pang when every principal inverse sends the restricted direction to a nonnegative vector. That no asset returns on such a path contains the sufficiency of type B, and that of type A at special scales. This consequence is proved again in Lean, as held_between in CovarianceBlocksPortfolioReentry/Blocks.lean, and is one direction of no_reentry_iff_blocks. The algorithm is not formalized."
 - title: "Monotonicity in Quadratically Regularized Linear Programs"
   authors:
   - Alberto González-Sanz
@@ -224,9 +224,9 @@ sources:
   id: "https://arxiv.org/abs/2408.07871"
   type: paper
   location: "Theorem 3.2, arXiv:2408.07871"
-  relationship: background
+  relationship: independently-proves
   author_endorsement: not-contacted
-  note: "Characterizes the polytopes on which the support never gains an element. For the simplex in the norm given by Q this contains the sufficiency of type B, and that of type A at special scales."
+  note: "Characterizes the polytopes on which the support never gains an element. For the simplex in the norm given by Q this contains the sufficiency of type B, and that of type A at special scales. The sufficiency of both types is proved again in Lean, as one direction of no_reentry_iff_blocks, with mono_of_typeB in CovarianceBlocksPortfolioReentry/Blocks.lean for type B. The characterization of the polytopes is not formalized."
 - title: "A Unifying Perspective on Descent Directions for Constrained Minimization and Switching Criteria"
   authors:
   - Swati Gupta
