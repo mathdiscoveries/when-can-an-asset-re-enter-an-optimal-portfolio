@@ -38,9 +38,9 @@
       "path": "README.md",
       "source_sha256": "5aadf7077f13c172097f9e9525e8573ec863c3604191469fada9e4addf21c410",
       "source_lines": 173,
-      "reader_sha256": "2ceaaeceee9e840acad1df9e56f225c5626d5d8ff4129acc0fabf4889ef7d948",
+      "reader_sha256": "12aa49e798d32960539f05bb689314701f3cda0baea450f82653ded5979de0c7",
       "reader_lines": 175,
-      "summary": "reader checksum note added"
+      "summary": "reader prose normalized; reader checksum note added"
     },
     {
       "path": "formalization.yaml",

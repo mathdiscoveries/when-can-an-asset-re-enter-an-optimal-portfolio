@@ -1,7 +1,7 @@
 # Which covariance blocks prevent assets from re-entering optimal portfolios?
 
 Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) formalization of the finding
-`signed-covariance-portfolio-intervals-disprove`.
+`when-can-an-asset-re-enter-an-optimal-portfolio`.
 
 > Generated and checked by AI systems. No human mathematician has yet refereed the proof.
 
