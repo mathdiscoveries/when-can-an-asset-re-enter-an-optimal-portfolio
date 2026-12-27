@@ -1,0 +1,35 @@
+{
+  "checks": [],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "firstNumerator": {
+      "auxiliary": false,
+      "key": "firstNumerator",
+      "note": "",
+      "ratio": null,
+      "raw": "150",
+      "tex": "150",
+      "word": "one hundred fifty"
+    },
+    "strictCount": {
+      "auxiliary": false,
+      "key": "strictCount",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "tieCount": {
+      "auxiliary": false,
+      "key": "tieCount",
+      "note": "",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    }
+  }
+}
