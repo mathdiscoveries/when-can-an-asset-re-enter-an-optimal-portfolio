@@ -1,0 +1,120 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Which covariance blocks prevent assets from re-entering optimal portfolios?",
+  "description": "Long-only weights summing to one maximize t μᵀw − wᵀDCDw/2 for t > 0. Fix rational symmetric positive definite C on n ≥ 2 assets. For all positive rational diagonal scales D and pairwise distinct rational returns μ, each asset is held on an interval, possibly empty, exactly when every connected block is A (nonnegative with nonpositive inverse off-diagonals) or B (at least two assets with nonpositive off-diagonals). Then at fixed D the maximum over μ of the number of distinct supports persisting on open intervals is 2n − |T|. At minimum variance, T contains precisely the assets tied in marginal variance with the holdings, including unheld ties. Varying D realizes precisely sets containing all B assets and meeting each A block. The overall maximum is 2n − c_A − n_B where c_A counts A blocks and n_B counts B assets. Bounded-size principal tests miss re-entry. Lean checks 11 of 11 statements (six theorems, one corollary, two supporting propositions and two examples). AI systems generated and checked the proofs. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/when-can-an-asset-re-enter-an-optimal-portfolio",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "portfolio selection",
+    "mean-variance optimization",
+    "linear complementarity problem",
+    "inverse M-matrix"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25689690",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/when-can-an-asset-re-enter-an-optimal-portfolio",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF01584990",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1137/1.9780898719000",
+      "relation": "references",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF01593768",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF01593769",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1111/j.1540-6261.1978.tb03407.x",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1287/opre.28.3.754",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s001860000073",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10107-021-01766-4",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10107-023-01966-0",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.37108",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.25704",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2612.22982",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/0903.4817",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1205.0079",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2604.09986",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2603.07692",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10614-011-9296-5",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Generated and checked by AI systems. The human author built and directed the automated workflow without manually writing or refereeing the proofs. No human mathematician has yet refereed the proof."
+}

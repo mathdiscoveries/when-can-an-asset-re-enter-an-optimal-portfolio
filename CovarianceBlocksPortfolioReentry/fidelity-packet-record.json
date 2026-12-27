@@ -1,0 +1,205 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "20bfdd889a0913502d6a50e84c7e98a1f8337f7f608b645c4389a680008c8fad",
+    "lake-manifest.json": "d787167dcf2ff53155b1e49628c7e99ecdc7ca9ac424d8be9e28dc1b3fe84bfa",
+    "lakefile.toml": "e1b55bb7ea7e95f167ad3348a4bfb556a1f8b94c413e05be161cd24473942422",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "483a9e388abb7022a4740bd10f3c9fc9a7acfc323a6014f0218beca72c22945c",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.TypeA",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Matrix"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.blockThreshold",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.fourAssetCov",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.fourAssetReturn",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.fourAssetScale",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.fourAsset_reentry",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.fourAsset_reentry",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.heldSetCount",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.hiddenBlockCov",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.hiddenBlockCov",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.no_bounded_block_test",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.numTypeA",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.numTypeBAssets",
+        "details": [
+          "Set.ncard"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.objective",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.threeAssetCov",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.threeAssetReturn",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.threeAssetScale",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CovarianceBlocksPortfolioReentry.threeAsset_reentry",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "CovarianceBlocksPortfolioReentry.existsUnique_isOptimal": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (d : Fin n → ℚ) (mu : Fin n → ℚ) (_ : ∀ (i : Fin n), 0 < d i) (t : ℝ) (_ : 0 ≤ t), True",
+      "CovarianceBlocksPortfolioReentry.exists_reentry_of_not_blocks": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (_ : ¬∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp), True",
+      "CovarianceBlocksPortfolioReentry.exists_tieSet_eq_iff": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (_ : ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp) (U : Set (Fin n)), True",
+      "CovarianceBlocksPortfolioReentry.fourAsset_reentry": "True",
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov_reentry": "∃ (m : ℕ) (_ : 1 ≤ m), True",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (_ : ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp), True",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (_ : ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp) (d : Fin n → ℚ) (_ : ∀ (i : Fin n), 0 < d i), True",
+      "CovarianceBlocksPortfolioReentry.mem_tieSet_iff": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (d : Fin n → ℚ) (_ : ∀ (i : Fin n), 0 < d i) (v : Fin n → ℝ) (_ : CovarianceBlocksPortfolioReentry.IsOptimal C d 0 0 v), True",
+      "CovarianceBlocksPortfolioReentry.no_bounded_block_test": "∃ (k : ℕ), True",
+      "CovarianceBlocksPortfolioReentry.no_reentry_iff_blocks": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef), True",
+      "CovarianceBlocksPortfolioReentry.threeAsset_reentry": "True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "CovarianceBlocksPortfolioReentry.existsUnique_isOptimal": "fa828840db351a2d6739ab2d6f64ef8472d89fe838d2219291e502429805f746",
+      "CovarianceBlocksPortfolioReentry.exists_reentry_of_not_blocks": "03ed5c854394d96752c2b850ec79cd1b6f84c236e5dd89560395f1d82dfa4f7a",
+      "CovarianceBlocksPortfolioReentry.exists_tieSet_eq_iff": "3dbb22828c9dee1dc83445d201473931e161b46bb05b06be30b52728747ffde9",
+      "CovarianceBlocksPortfolioReentry.fourAsset_reentry": "4e05662b6e0da7b87e868372943a5ac2aaed7cd30ee3421e264ddaf2a2ba9541",
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov_reentry": "c54e6ba2cdb19a57a803113d4a777bf145888f5ce8606519011b472a802a864f",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount": "654bf1fcce2b1aecee38a077709ce30acb01c7aff5e65690fc05ade2065b3e20",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale": "62e0407ba98807229005796d21fdb1f0a0ea6faf7e2289c8c69bff3e614bda10",
+      "CovarianceBlocksPortfolioReentry.mem_tieSet_iff": "8c04b1d7e813291ebdb31c6844afc63e95233bb173ca24f52a3cd0718c3646df",
+      "CovarianceBlocksPortfolioReentry.no_bounded_block_test": "594280dcebd926a80353d4be699b75b9f5811fa650fa61f44e87a9bda8cf911b",
+      "CovarianceBlocksPortfolioReentry.no_reentry_iff_blocks": "5d396f9fc736236617d3182b7ab6f2b6938929edb6ef69dd81f4d6ad4af79b54",
+      "CovarianceBlocksPortfolioReentry.threeAsset_reentry": "3fab773eba62d01b5e7a5eb1d66e92970716d9fbab33c3f5717c877eaa05caf8"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "CovarianceBlocksPortfolioReentry"
+}

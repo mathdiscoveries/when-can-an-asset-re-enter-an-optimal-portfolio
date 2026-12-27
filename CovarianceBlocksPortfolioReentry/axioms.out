@@ -1,0 +1,280 @@
+'CovarianceBlocksPortfolioReentry.IsHeldSet.exists_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.IsHeldSet.exists_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.IsOptimal.exists_sol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.IsOptimal.kkt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.IsOptimal.variational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.IsPortfolio.exists_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.IsSol.isOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.IsSol.mono_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.IsSol.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.IsStrictSol.eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.IsStrictSol.eventually_isHeldSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.IsStrictSol.isSol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.IsStrictSol.mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.ReEnters.not_ordConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.blockThreshold_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.blockThreshold_one_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.block_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.block_entry_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.covGraph_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.covGraph_not_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.covGraph_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.existsUnique_isOptimal_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.exists_reentry_of_not_blocks_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.exists_tieSet_eq_iff_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.fourAssetCov_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.fourAssetCov_entry_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.fourAssetReturn_entry_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.fourAssetReturn_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.fourAssetScale_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.fourAssetScale_entry_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.heldSetCount_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.heldSetCount_identity_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_entry_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_reentry_witness' does not depend on any axioms
+'CovarianceBlocksPortfolioReentry.Sanity.isGreatest_heldSetCount_fixed_scale_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.isGreatest_heldSetCount_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.isHeldSet_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.isHeldSet_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.isOptimal_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.isPortfolio_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.mem_persistentHeldSets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.mem_tieSet_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.mem_tieSet_iff_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.no_bounded_block_test_witness' does not depend on any axioms
+'CovarianceBlocksPortfolioReentry.Sanity.no_reentry_iff_blocks_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.not_isHeldSet_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.not_isOptimal_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.not_isPortfolio_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.not_mem_persistentHeldSets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.not_mem_tieSet_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.not_reEnters_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.not_typeA_hiddenBlock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.not_typeA_threeAsset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.not_typeB_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.not_typeB_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.numTypeA_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.numTypeA_threeAsset_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.numTypeBAssets_one_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.numTypeBAssets_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.objective_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.objective_value_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.persistentHeldSets_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.reEnters_threeAsset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.scaledCov_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.scaledCov_entry_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.threeAssetCov_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.threeAssetCov_entry_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.threeAssetReturn_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.threeAssetReturn_entry_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.threeAssetScale_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.threeAssetScale_entry_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.typeA_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.Sanity.typeB_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.bilin_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.block_inv_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.block_mul_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.comp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.comp_zero'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.continuous_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.continuous_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.covGraph_adj_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.degenerateData_sup_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.diag_pos'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.eq_zero_of_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.eq_zero_of_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.eq_zero_of_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.eventually_isHeldSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.existsUnique_isOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_absent_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_coord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_generic_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_isOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_min_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_rat_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_reentry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_reentry_of_elimination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_reentry_of_inverse_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_reentry_of_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_reentry_of_not_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_reentry_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_returns_count_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_right_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_scale_of_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_sol_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_tieSet_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_unit_sol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.exists_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.fourAssetCov_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.fourAssetCov_not_typeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.fourAssetCov_not_typeB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.fourAssetCov_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.fourAssetCov_typeA_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.fourAssetReturn_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.fourAssetScale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.fourAsset_reentry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.fourAsset_sol₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.fourAsset_sol₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.fourAsset_sol₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.gap_eq_of_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.gap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.heldSetCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.held_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.held_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.held_const_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.hiddenBlockCov_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.hiddenBlockCov_reentry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.hiddenBlockCov_typeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.hiddenBlock_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.hiddenBlock_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.hiddenBlock_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.inverse_zero_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.isCompact_portfolios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.isHeldSet_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.isOptimal_of_kkt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.isOptimal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.isOptimal_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.mass_lt_of_param_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.mem_tieSet_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.mem_tieSet_iff_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.mono_of_typeB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.no_bounded_block_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.no_reentry_iff_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.nonpos_of_zmatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.not_typeA_and_typeB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.objective_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.one_map_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.param_lt_of_mass_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.posDef_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.pos_of_typeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.quad_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.rat_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.reEnters_of_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.scaledCov_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.scaledCov_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.scaledCov_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.scaledCov_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.scaledCov_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.small_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.sol_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.sol_persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.sol_unique_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.sum_eq_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.sum_rescaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.sum_sq_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.supp_eq_univ_of_connected' depends on axioms: [propext, Quot.sound]
+'CovarianceBlocksPortfolioReentry.supp_inter_tieSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.supp_subset_of_closed' depends on axioms: [propext, Quot.sound]
+'CovarianceBlocksPortfolioReentry.threeAssetCov_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.threeAssetCov_not_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.threeAssetCov_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.threeAssetReturn_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.threeAssetScale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.threeAsset_held₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.threeAsset_held₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.threeAsset_held₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.threeAsset_held₄' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.threeAsset_held₅' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.threeAsset_isOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.threeAsset_reentry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.typeA_iff_of_mul_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.typeA_inverse_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.typeA_of_solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.typeA_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.typeA_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.typeA_supp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.typeA_univ_iff_of_mul_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CovarianceBlocksPortfolioReentry.typeB_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CovarianceBlocksPortfolioReentry.typeB_subset_tieSet' depends on axioms: [propext, Classical.choice, Quot.sound]

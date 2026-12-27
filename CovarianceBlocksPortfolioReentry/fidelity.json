@@ -1,0 +1,524 @@
+{
+  "schema_version": 2,
+  "target": "CovarianceBlocksPortfolioReentry",
+  "discipline": "econ-finance",
+  "sources_sha256": "2e89b5b36a111742a7839e9ab32a320b837b15a9f97458683bf3054f2e8f92c9",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 200,
+    "specification_definitions": 23,
+    "compared_theorems": 11,
+    "supporting": 189,
+    "note": "Verify.lean queries 200 theorem names, comprising 11 compared claims and 189 supporting theorems including 63 in Sanity. The packet lists 23 handwritten specification definitions. The comparator counts 25 definition entries including two generated proofs. Definitions and generated proof terms have no separate #print axioms queries. The receipt records 34 entries on the wider definition surface."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "claim_id": "C1",
+      "is_main": true,
+      "informal_statement": "\"The optimizer is unique\", for each real `t ≥ 0`.",
+      "lean_theorem": "CovarianceBlocksPortfolioReentry.existsUnique_isOptimal",
+      "lean_statement_sha256": "fa828840db351a2d6739ab2d6f64ef8472d89fe838d2219291e502429805f746",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "For any real t ≥ 0, existence and uniqueness hold even for equal rational returns.",
+      "nonvacuous_witness": "CovarianceBlocksPortfolioReentry.Sanity.existsUnique_isOptimal_witness"
+    },
+    {
+      "id": "C2",
+      "claim_id": "C2",
+      "is_main": true,
+      "informal_statement": "\"For every such `n, C`, the following are equivalent. 1. For every\nallowed `D`, every allowed `μ`, and every asset `i`, the set `H_i` is empty or an interval.\n2. Each connected component has type A or type B.\"",
+      "lean_theorem": "CovarianceBlocksPortfolioReentry.no_reentry_iff_blocks",
+      "lean_statement_sha256": "5d396f9fc736236617d3182b7ab6f2b6938929edb6ef69dd81f4d6ad4af79b54",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The universal quantifiers over scales, distinct returns, optimal paths and assets all lie inside the left side of the equivalence. Existence and uniqueness determine the path on positive times. Order convexity permits the empty set.",
+      "nonvacuous_witness": "CovarianceBlocksPortfolioReentry.Sanity.no_reentry_iff_blocks_witness"
+    },
+    {
+      "id": "C3",
+      "claim_id": "C3",
+      "is_main": true,
+      "informal_statement": "\"If condition 2 fails, some allowed `D, μ` give an asset\nthat is strictly positive on two open intervals separated by an open interval of zero weight.\"",
+      "lean_theorem": "CovarianceBlocksPortfolioReentry.exists_reentry_of_not_blocks",
+      "lean_statement_sha256": "03ed5c854394d96752c2b850ec79cd1b6f84c236e5dd89560395f1d82dfa4f7a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "One pair of allowed vectors and one asset witness three ordered nonempty open intervals. Uniqueness makes the pointwise optimizers consistent.",
+      "nonvacuous_witness": "CovarianceBlocksPortfolioReentry.Sanity.exists_reentry_of_not_blocks_witness"
+    },
+    {
+      "id": "C4",
+      "claim_id": "C4",
+      "is_main": true,
+      "informal_statement": "\"If condition 2 holds, the exact maximum for each fixed\n`C` is `max_{D,μ} L(C,D,μ) = 2n - c_A - n_B`.\"",
+      "lean_theorem": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount",
+      "lean_statement_sha256": "654bf1fcce2b1aecee38a077709ce30acb01c7aff5e65690fc05ade2065b3e20",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "IsGreatest proves attainment and the upper bound at fixed C. The deductions count A components and individual B assets.",
+      "nonvacuous_witness": "CovarianceBlocksPortfolioReentry.Sanity.isGreatest_heldSetCount_witness"
+    },
+    {
+      "id": "C5",
+      "claim_id": "C5",
+      "is_main": true,
+      "informal_statement": "\"fix any allowed `D`, put `v = w(0)`, and let\n`T(C,D) = {i : (Qv)_i = v^T Q v}`. ... Then `max_μ L(C,D,μ) = 2n - |T(C,D)|`\", when condition 2\nholds.",
+      "lean_theorem": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale",
+      "lean_statement_sha256": "62e0407ba98807229005796d21fdb1f0a0ea6faf7e2289c8c69bff3e614bda10",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The positive scale vector is fixed before forming the set of attainable counts. Its tie set uses the zero-time optimizer and includes marginal ties at zero weight.",
+      "nonvacuous_witness": "CovarianceBlocksPortfolioReentry.Sanity.isGreatest_heldSetCount_fixed_scale_witness"
+    },
+    {
+      "id": "C6",
+      "claim_id": "C6",
+      "is_main": true,
+      "informal_statement": "\"This set includes every zero-weight asset tied with the held assets\nin marginal variance.\"",
+      "lean_theorem": "CovarianceBlocksPortfolioReentry.mem_tieSet_iff",
+      "lean_statement_sha256": "8c04b1d7e813291ebdb31c6844afc63e95233bb173ca24f52a3cd0718c3646df",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "The iff compares every asset with every positive coordinate of the minimum-variance optimizer. At least one coordinate is positive. The first conjunct includes all held assets.",
+      "nonvacuous_witness": "CovarianceBlocksPortfolioReentry.Sanity.mem_tieSet_iff_witness"
+    },
+    {
+      "id": "C7",
+      "claim_id": "C7",
+      "is_main": true,
+      "informal_statement": "\"As `D` varies, the possible sets `T(C,D)` are exactly the sets\ncontaining all type B vertices and at least one vertex of every type A component\", when\ncondition 2 holds.",
+      "lean_theorem": "CovarianceBlocksPortfolioReentry.exists_tieSet_eq_iff",
+      "lean_statement_sha256": "3dbb22828c9dee1dc83445d201473931e161b46bb05b06be30b52728747ffde9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Both directions quantify over the entire subset U. One rational scaling realizes U exactly when it contains the B components and meets every A component.",
+      "nonvacuous_witness": "CovarianceBlocksPortfolioReentry.Sanity.exists_tieSet_eq_iff_witness"
+    },
+    {
+      "id": "C8",
+      "claim_id": "C8",
+      "is_main": true,
+      "informal_statement": "\"For every integer `m ≥ 1`, set `n = m+2` and\n`f_k = k/(2(k+1))` for `k ≥ 0`. Let `C` have diagonal 1 and all off-diagonals `1/2` except\n`C_12 = C_21 = (f_{m-1}+f_m)/2`. This rational matrix is positive definite. Every nonempty\nproper principal submatrix is type A, yet the full matrix admits re-entry for some allowed\n`D, μ`.\"",
+      "lean_theorem": "CovarianceBlocksPortfolioReentry.hiddenBlockCov_reentry",
+      "lean_statement_sha256": "c54e6ba2cdb19a57a803113d4a777bf145888f5ce8606519011b472a802a864f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "For every m ≥ 1 the stated rational matrix has size m+2, is positive definite and passes the A test on every nonempty proper subset. The final conjunct gives allowed re-entry.",
+      "nonvacuous_witness": "CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_reentry_witness"
+    },
+    {
+      "id": "C9",
+      "claim_id": "C9",
+      "is_main": true,
+      "informal_statement": "\"No fixed size of principal submatrix suffices\".",
+      "lean_theorem": "CovarianceBlocksPortfolioReentry.no_bounded_block_test",
+      "lean_statement_sha256": "594280dcebd926a80353d4be699b75b9f5811fa650fa61f44e87a9bda8cf911b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "For each natural bound k, including zero, the proof uses m = k+1, so all tested nonempty subsets are proper and the full matrix admits re-entry."
+    },
+    {
+      "id": "C10",
+      "claim_id": "C10",
+      "is_main": true,
+      "informal_statement": "For the explicit three-asset data, which are positive definite with positive scales and distinct returns, some component has neither type. The sets of held assets on the open intervals cut out of (0,∞) by 15/17, 1, 10/9 and 200/9 are {1,2,3}, {2,3}, {2}, {1,2} and {1}, and the first asset leaves and comes back.",
+      "lean_theorem": "CovarianceBlocksPortfolioReentry.threeAsset_reentry",
+      "lean_statement_sha256": "3fab773eba62d01b5e7a5eb1d66e92970716d9fbab33c3f5717c877eaa05caf8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "All five open ranges, including the unbounded last range, have the specified supports after subtracting one from each label. The theorem also proves admissibility, failure of the component test and re-entry of index 0."
+    },
+    {
+      "id": "C11",
+      "claim_id": "C11",
+      "is_main": true,
+      "informal_statement": "For the explicit four-asset data, which are positive definite with positive scales and distinct returns, every three-asset principal block has type A, the covariance graph is connected, and the full block has neither type. The sets of held assets are {1,2,3,4}, {3,4} and {1,3,4} on neighborhoods of 615000000/2096287211, 1/3 and 24800000/70431997, and the first asset leaves and comes back.",
+      "lean_theorem": "CovarianceBlocksPortfolioReentry.fourAsset_reentry",
+      "lean_statement_sha256": "4e05662b6e0da7b87e868372943a5ac2aaed7cd30ee3421e264ddaf2a2ba9541",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "All triples pass A, the full connected block fails both tests, and each exact support holds throughout a neighborhood of its ordered center. Admissibility and re-entry of index 0 are explicit."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.TypeA",
+      "kind": "division_operator",
+      "justification": "Every tested principal submatrix inherits positive definiteness over ℝ by extension by zero. Its rational determinant thus has nonzero real image and is nonzero. The block inverse is genuine."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.blockThreshold",
+      "kind": "division_operator",
+      "justification": "Casting k to ℚ gives 2(k+1) ≥ 2, including at k = 0."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.fourAssetCov",
+      "kind": "division_operator",
+      "justification": "All fractional matrix entries have positive rational denominators 4 or 5."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.fourAssetReturn",
+      "kind": "division_operator",
+      "justification": "The scaled return coordinates use only the nonzero rational denominators 639, 100000, 2 and 4."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.fourAssetScale",
+      "kind": "division_operator",
+      "justification": "The rational scales divide only by 639 and 2, both positive."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.fourAsset_reentry",
+      "kind": "division_operator",
+      "justification": "The three neighborhood centers are real fractions with positive denominators 2096287211, 3 and 70431997."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.fourAsset_reentry",
+      "kind": "junk_value_api",
+      "justification": "Every S is a subset of Fin 4. Its finite cardinality is three exactly for the intended triples."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.heldSetCount",
+      "kind": "junk_value_api",
+      "justification": "The entire type Finset (Fin n) is finite. Its subset of persistent supports has ordinary finite cardinality."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.hiddenBlockCov",
+      "kind": "division_operator",
+      "justification": "Both the exceptional average and the other off-diagonal entries divide by 2 in ℚ."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.hiddenBlockCov",
+      "kind": "nat_truncating_sub",
+      "justification": "The family theorem assumes 1 ≤ m. Thus m − 1 is the ordinary predecessor, including zero when m = 1."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount",
+      "kind": "nat_truncating_sub",
+      "justification": "The A components have distinct representatives disjoint from B assets by not_typeA_and_typeB and exists_min_subset. Their combined count is at most n, so both subtractions are exact."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale",
+      "kind": "junk_value_api",
+      "justification": "The tie set is a subset of Fin n, hence finite even with zero-weight ties."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale",
+      "kind": "nat_truncating_sub",
+      "justification": "The tie set has at most n assets, so its size cannot exceed 2n."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.no_bounded_block_test",
+      "kind": "junk_value_api",
+      "justification": "The tested sets are subsets of Fin n. The bound compares genuine finite cardinalities even for k = 0."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.numTypeA",
+      "kind": "junk_value_api",
+      "justification": "The component type is a quotient of the finite vertex type. Its subset of A components is finite."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.numTypeBAssets",
+      "kind": "junk_value_api",
+      "justification": "The B count ranges over a subset of Fin n and counts each vertex once."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.objective",
+      "kind": "division_operator",
+      "justification": "The half in the real quadratic term divides by the nonzero real number 2."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.objective",
+      "kind": "nat_truncating_sub",
+      "justification": "This static warning concerns real subtraction. Both terms have type ℝ as seen in objective_eq, so negative objective values are retained."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.threeAssetCov",
+      "kind": "division_operator",
+      "justification": "The rational entries use the nonzero denominators 2 and 4, including the negative covariance."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.threeAssetReturn",
+      "kind": "division_operator",
+      "justification": "The only fractional return is 49 divided by 40 in ℚ."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.threeAssetScale",
+      "kind": "division_operator",
+      "justification": "The only fractional scale is 5 divided by 2 in ℚ."
+    },
+    {
+      "declaration": "CovarianceBlocksPortfolioReentry.threeAsset_reentry",
+      "kind": "division_operator",
+      "justification": "The real interval boundaries use positive denominators 17 and 9. No endpoint uses natural division."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.IsOptimal",
+      "discipline": "econ-finance",
+      "canonical_reference": "Harry Markowitz, “Portfolio Selection,” The Journal of Finance 7 (1952), 77–91, for the long-only budget and mean–variance model. Stephen Boyd and Lieven Vandenberghe, Convex Optimization, Cambridge University Press (2004), §§4.1 and 4.4, for global optimality and quadratic programming. The opening portfolio problem and the definition of IsOptimal in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Feasibility and comparison with every feasible real vector are both required. Maximization has the stated direction."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.objective",
+      "discipline": "econ-finance",
+      "canonical_reference": "Harry Markowitz, “Portfolio Selection,” The Journal of Finance 7 (1952), 77–91, for the long-only budget and mean–variance model. The opening portfolio problem and the definition of objective in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The chosen normalization gives t times mean return minus half the full quadratic variance, with real weights and real t."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.scaledCov",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in the opening portfolio problem defining Q = D C D and the definition of scaledCov in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The two diagonal factors scale the row and column of each entry after the rational inputs are cast to real numbers."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.IsPortfolio",
+      "discipline": "econ-finance",
+      "canonical_reference": "Harry Markowitz, “Portfolio Selection,” The Journal of Finance 7 (1952), 77–91, for the long-only budget and mean–variance model. The opening portfolio problem and the definition of IsPortfolio in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The constraints are nonnegative weights summing to one. Zero weights are allowed."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.TypeB",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in the covariance block definitions before the classification theorem and the definition of TypeB in Challenge.lean. Abraham Berman and Robert J. Plemmons, Nonnegative Matrices in the Mathematical Sciences, SIAM (1994), chapter 6, for nonsingular M-matrices.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The sign test is on the original block off the diagonal. Nontriviality excludes isolated singletons."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.block",
+      "discipline": "econ-finance",
+      "canonical_reference": "Roger A. Horn and Charles R. Johnson, Matrix Analysis, 2nd ed., Cambridge University Press (2013), for submatrices. The paragraph introducing the principal blocks before the classification theorem and the definition of block in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Both matrix indices use the same subset. Disconnected principal sets remain available for explicit tests."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.TypeA",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in the covariance block definitions before the classification theorem and the definition of TypeA in Challenge.lean. Abraham Berman and Robert J. Plemmons, Nonnegative Matrices in the Mathematical Sciences, SIAM (1994), chapter 6, for nonsingular M-matrices.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "All entries must be nonnegative. The inverse sign test uses the inverse of that principal matrix and excludes its diagonal."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.covGraph",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mathias Drton and Thomas S. Richardson, “Graphical Methods for Efficient Likelihood Inference in Gaussian Covariance Models,” Journal of Machine Learning Research 9 (2008), 893–914, for covariance graphs. The graph paragraph before the classification theorem and the definition of covGraph in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Only nonzero off-diagonal entries produce edges. Symmetry makes the two directions agree. No Gaussian assumption is used."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.ReEnters",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in the failed-component clause of the classification theorem and the definition of ReEnters in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "One fixed asset has a positive, zero, positive pattern on three ordered open time intervals of positive length. Witness intervals can be shrunk away from zero."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.numTypeBAssets",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in the covariance block definitions before the classification theorem and the definition of numTypeBAssets in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Every index in a type B component contributes one, irrespective of the number of B components."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.numTypeA",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in the covariance block definitions before the classification theorem and the definition of numTypeA in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Each connected component satisfying A contributes one, including a singleton."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.heldSetCount",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in the opening definition of L(C,D,μ) and the definition of heldSetCount in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The cardinality counts each persistent set only once, regardless of how many intervals witness it."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.persistentHeldSets",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in the opening definition of L(C,D,μ) and the definition of persistentHeldSets in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A single support must hold throughout a nonempty open interval of positive times. Even an unbounded open interval contains a bounded one."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.IsHeldSet",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in the opening definition of P(t) and the definition of IsHeldSet in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Set membership is equivalent to strictly positive weight at an optimizer. Uniqueness identifies the intended support."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.tieSet",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in the fixed-scale part of the theorem defining T(C,D) and the definition of tieSet in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "At zero the returns drop out. Equality of marginal variance to vᵀQv includes tied assets with zero weight."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.hiddenBlockCov",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in “No fixed size of principal submatrix suffices” and the definition of hiddenBlockCov in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The matrix has size m+2 with unit diagonal and off-diagonal entries 1/2 except for the symmetric exceptional pair at indices 0 and 1."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.blockThreshold",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in “No fixed size of principal submatrix suffices” and the definition of blockThreshold in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The fraction k/(2(k+1)) uses rational arithmetic starting at k = 0."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.threeAssetReturn",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in “Explicit instances of re-entry outside the class” and the definition of threeAssetReturn in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The returns are (49/40, 1, 0), including the zero return."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.threeAssetScale",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in “Explicit instances of re-entry outside the class” and the definition of threeAssetScale in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The diagonal is (5/2, 1, 1) in the given asset order."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.threeAssetCov",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in “Explicit instances of re-entry outside the class” and the definition of threeAssetCov in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The diagonal is one and the symmetric upper triangle above it is 1/2, −1/4, 0 in row order."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.fourAssetReturn",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in “Explicit instances of re-entry outside the class” and the definition of fourAssetReturn in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The repeated 119999/100000 is multiplied by the respective first and second scales. The other entries are 3/2 and 9/4."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.fourAssetScale",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in “Explicit instances of re-entry outside the class” and the definition of fourAssetScale in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The diagonal is (1000/639, 1/2, 1, 1) with the two different leading scales."
+    },
+    {
+      "decl": "CovarianceBlocksPortfolioReentry.fourAssetCov",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work in “Explicit instances of re-entry outside the class” and the definition of fourAssetCov in Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The diagonal is one. Within-pair covariance is 1/4 and across-pair covariance is 2/5."
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+version: v0.4
+project:
+  name: "Which covariance blocks prevent assets from re-entering optimal portfolios?"
+  description: "Long-only weights summing to one maximize t μᵀw − wᵀDCDw/2 for t > 0. Fix rational symmetric positive definite C on n ≥ 2 assets. For all positive rational diagonal scales D and pairwise distinct rational returns μ, each asset is held on an interval, possibly empty, exactly when every connected block is A (nonnegative with nonpositive inverse off-diagonals) or B (at least two assets with nonpositive off-diagonals). Then at fixed D the maximum over μ of the number of distinct supports persisting on open intervals is 2n − |T|. At minimum variance, T contains precisely the assets tied in marginal variance with the holdings, including unheld ties. Varying D realizes precisely sets containing all B assets and meeting each A block. The overall maximum is 2n − c_A − n_B where c_A counts A blocks and n_B counts B assets. Bounded-size principal tests miss re-entry. Lean checks 11 of 11 statements (six theorems, one corollary, two supporting propositions and two examples). AI systems generated and checked the proofs. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/when-can-an-asset-re-enter-an-optimal-portfolio"
+  authors:
+  - Tyler B. Hughes
+  license: Apache-2.0
+  responsible_maintainers:
+  - Tyler B. Hughes
+classification:
+  arxiv:
+  - q-fin.PM
+  - math.OC
+  msc2020:
+  - 91G10
+  - 90C33
+  - 15B48
+sources:
+- title: "Which covariance blocks prevent assets from re-entering optimal portfolios?"
+  authors:
+  - Tyler B. Hughes
+  id: "https://doi.org/10.5281/zenodo.25689690"
+  type: paper
+  location: "https://doi.org/10.5281/zenodo.25689690"
+  relationship: formalizes
+  author_endorsement: participated
+  note: "All parts of the theorem, the family with no failing proper block and both explicit instances are formalized. The written proof and the differences of the Lean proof are in the folder sources. Companion page: https://mathdiscoveries.org/results/when-can-an-asset-re-enter-an-optimal-portfolio."
+- title: "Monotone solutions of the parametric linear complementarity problem"
+  authors:
+  - Richard W. Cottle
+  id: "https://doi.org/10.1007/BF01584990"
+  type: paper
+  location: "Mathematical Programming 3 (1972), 210-224, doi:10.1007/BF01584990"
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: "Origin of the monotonicity results behind interval holding for type B components, as presented in Section 4.8 of the monograph of Cottle, Pang and Stone. The full text was not read. The monotonicity used here is proved in Lean, as mono_of_typeB in CovarianceBlocksPortfolioReentry/Blocks.lean."
+- title: "The Linear Complementarity Problem"
+  authors:
+  - Richard W. Cottle
+  - Jong-Shi Pang
+  - Richard E. Stone
+  id: "https://doi.org/10.1137/1.9780898719000"
+  type: book
+  location: "Section 4.8, Theorem 4.8.3 and Proposition 4.8.6, doi:10.1137/1.9780898719000"
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: "Proposition 4.8.6 gives solutions monotone in the parameter when all covariances between different assets are nonpositive, for every positive scaling. So the sufficiency of type B blocks is known. It is proved again in Lean, as mono_of_typeB in CovarianceBlocksPortfolioReentry/Blocks.lean, and is not a hypothesis."
+- title: "Isotone solutions of parametric linear complementarity problems"
+  authors:
+  - Ikuyo Kaneko
+  id: "https://doi.org/10.1007/BF01593768"
+  type: paper
+  location: "Mathematical Programming 12 (1977), 48-59, doi:10.1007/BF01593768"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Characterizes matrices with isotone solutions, according to a summary of its abstract. The full text was not read. Isotone solutions are a stronger property than interval holding."
+- title: "On monotonicity in parametric linear complementarity problems"
+  authors:
+  - Nimrod Megiddo
+  id: "https://doi.org/10.1007/BF01593769"
+  type: paper
+  location: "Mathematical Programming 12 (1977), 60-66, doi:10.1007/BF01593769"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Restates two theorems of Cottle and extends them. For matrices with positive principal minors, solutions are monotone for every direction and every nonnegative intercept exactly when the off-diagonal entries are nonpositive. This contains the sufficiency of type B."
+- title: "Simple criteria for optimal portfolio selection: tracing out the efficient frontier"
+  authors:
+  - Edwin J. Elton
+  - Martin J. Gruber
+  - Manfred W. Padberg
+  id: "https://doi.org/10.1111/j.1540-6261.1978.tb03407.x"
+  type: paper
+  location: "The Journal of Finance 33(1) (1978), 296-302, doi:10.1111/j.1540-6261.1978.tb03407.x"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Finds the corner portfolios of the single index and constant correlation models, according to a search summary. Neither the text nor an abstract was read. A positive constant correlation gives a type A matrix, and so does a single-index covariance whose loadings all have one sign, so an overlap with these special cases of the sufficiency is possible."
+- title: "A New and Efficient Algorithm for a Class of Portfolio Selection Problems"
+  authors:
+  - Jong-Shi Pang
+  id: "https://doi.org/10.1287/opre.28.3.754"
+  type: paper
+  location: "Operations Research 28(3) (1980), 754-767, doi:10.1287/opre.28.3.754"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "A parametric pivoting algorithm for a class of portfolio problems, according to its abstract. The full text was not read."
+- title: "The efficient frontier for bounded assets"
+  authors:
+  - Michael J. Best
+  - Jaroslava Hlouskova
+  id: "https://doi.org/10.1007/s001860000073"
+  type: paper
+  location: "Theorem 3.1, Mathematical Methods of Operations Research 52 (2000), 195-212, doi:10.1007/s001860000073"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Gives the whole path in the diagonal case, in which every component is a single asset, with n supports and no re-entry. The full text was not read. The theorem is known from its abstract and the restatement in Xu, Corollary 5.1."
+- title: "The Efficient Frontier for Partially Correlated, Bounded Assets"
+  authors:
+  - Haiyan Xu
+  id: "https://uwaterloo.ca/combinatorics-and-optimization/sites/default/files/uploads/documents/xu-h.pdf"
+  type: other
+  location: "Corollary 5.1, essay, University of Waterloo, 2006"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Corollary 5.1 is the diagonal case and is stated to be Theorem 3.1 of Best and Hlouskova. Theorem 3.1 treats correlations in one row and column under joint conditions on covariance and returns."
+- title: "Linear-step solvability of some folded concave and singly-parametric sparse optimization problems"
+  authors:
+  - Andrés Gómez
+  - Ziyu He
+  - Jong-Shi Pang
+  id: "https://doi.org/10.1007/s10107-021-01766-4"
+  type: paper
+  location: "Theorem 18, Mathematical Programming 198 (2023), 1339-1380, doi:10.1007/s10107-021-01766-4"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Computes the entire solution path in at most 2n iterations when every principal inverse sends the restricted weights to a positive vector. This contains the sufficiency of type B, and that of type A at special scalings. The theorems here allow every positive rational scaling."
+- title: "Comparing solution paths of sparse quadratic minimization with a Stieltjes matrix"
+  authors:
+  - Ziyu He
+  - Shaoning Han
+  - Andrés Gómez
+  - Ying Cui
+  - Jong-Shi Pang
+  id: "https://doi.org/10.1007/s10107-023-01966-0"
+  type: paper
+  location: "Proposition 3, Mathematical Programming 204 (2024), 517-566, doi:10.1007/s10107-023-01966-0"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "States Theorem 18 of Gómez, He and Pang for Stieltjes matrices. Bounds the number of quadratic pieces of the nonnegatively constrained path by 2n + 1 for Stieltjes matrices, which are the matrices with nonpositive off-diagonal entries here."
+- title: "The Efficient Frontier from a LASSO Solver"
+  authors:
+  - Thomas Schmelzer
+  id: "https://arxiv.org/abs/2609.37108"
+  type: paper
+  location: "arXiv:2609.37108"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Reports numerically that some assets leave and re-enter. It gives no condition on the covariance matrix that excludes this."
+- title: "The Critical Line Algorithm and the Constrained LASSO: One Curve, Two Literatures"
+  authors:
+  - Thomas Schmelzer
+  - Trevor Hastie
+  id: "https://arxiv.org/abs/2609.25704"
+  type: paper
+  location: "arXiv:2609.25704"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Relates portfolio paths to lasso paths."
+- title: "cvxcla: an operator-based critical line algorithm for the exact mean-variance frontier"
+  authors:
+  - Thomas Schmelzer
+  id: "https://arxiv.org/abs/2612.22982"
+  type: paper
+  location: "arXiv:2612.22982"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "An algorithm for the frontier. It notes that the number of turning points has no polynomial bound in general."
+- title: "An Exponential Lower Bound on the Complexity of Regularization Paths"
+  authors:
+  - Bernd Gärtner
+  - Martin Jaggi
+  - Clément Maria
+  id: "https://arxiv.org/abs/0903.4817"
+  type: paper
+  location: "arXiv:0903.4817"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Worst-case number of supports along a regularization path."
+- title: "Complexity Analysis of the Lasso Regularization Path"
+  authors:
+  - Julien Mairal
+  - Bin Yu
+  id: "https://arxiv.org/abs/1205.0079"
+  type: paper
+  location: "arXiv:1205.0079"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Worst-case number of linear segments of the lasso path."
+- title: "The Long-Only Minimum Variance Portfolio in a One-Factor Market: Theory and Asymptotics"
+  authors:
+  - Alec Kercheval
+  - Ololade Sowunmi
+  id: "https://arxiv.org/abs/2604.09986"
+  type: paper
+  location: "arXiv:2604.09986"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Describes the minimum-variance portfolio, which is the case t = 0, in one-factor models."
+- title: "Understanding the Long-Only Minimum Variance Portfolio"
+  authors:
+  - Nick L. Gunther
+  - Alec N. Kercheval
+  - Ololade Sowunmi
+  id: "https://arxiv.org/abs/2603.07692"
+  type: paper
+  location: "arXiv:2603.07692"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Describes the minimum-variance portfolio in one-factor models."
+- title: "The Efficient Frontier for Weakly Correlated Assets"
+  authors:
+  - Michael J. Best
+  - Xili Zhang
+  id: "https://doi.org/10.1007/s10614-011-9296-5"
+  type: paper
+  location: "Computational Economics 40 (2012), 355-375, doi:10.1007/s10614-011-9296-5"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "The abstract reports permanent exits under weak correlation and as many parametric intervals as assets. The full text was not read. The criterion here quantifies over every positive rational diagonal scaling."
+- title: "Some Strongly Polynomially Solvable Convex Quadratic Programs with Bounded Variables"
+  authors:
+  - Jong-Shi Pang
+  - Shaoning Han
+  id: "https://arxiv.org/abs/2112.03886"
+  type: paper
+  location: "Proposition 2.1, arXiv:2112.03886"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Uses the 2n-step algorithm of Gómez, He and Pang when every principal inverse sends the restricted direction to a nonnegative vector. This contains the sufficiency of type B, and that of type A at special scales."
+- title: "Monotonicity in Quadratically Regularized Linear Programs"
+  authors:
+  - Alberto González-Sanz
+  - Marcel Nutz
+  - Andrés Riveros Valdevenito
+  id: "https://arxiv.org/abs/2408.07871"
+  type: paper
+  location: "Theorem 3.2, arXiv:2408.07871"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Characterizes the polytopes on which the support never gains an element. For the simplex in the norm given by Q this contains the sufficiency of type B, and that of type A at special scales."
+- title: "A Unifying Perspective on Descent Directions for Constrained Minimization and Switching Criteria"
+  authors:
+  - Swati Gupta
+  - Hassan Mortagy
+  - Sebastian Pokutta
+  id: "https://arxiv.org/abs/2006.08426"
+  type: paper
+  location: "Theorem 9, arXiv:2006.08426"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Nested supports (51) and O(n) breakpoints for the Euclidean projection onto the simplex, which is the case of identity covariance."
+related_formalizations: []
+status:
+  scope: "The proof library supplies all 11 compared theorems. None has an external hypothesis. Challenge.lean contains the comparison placeholders."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models: []
+    framework: AI systems
+    tool_setup: Lean 4 and Mathlib with cloud builds and Lean kernel checking.
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: cloud build VM
+    prompting_notes: Formalize the supplied statements and prove them in Lean.
+  spend_usd: not tracked
+  notes: "The human author built and directed the automated workflow. AI systems performed discovery, formalization and checking. The Lean 4 kernel checks the proof terms and Verify.lean queries the axioms. Specific AI model names and versions are not included in this archive."
+fidelity:
+  divergences: "Assets are numbered from 0 in Lean and from 1 in the text. Positive definiteness is stated for the real form of the rational matrix C. No mathematical condition of the written statement is changed."
+review:
+  status: unchecked
+  reviewers: []
+  notes: No human mathematician has yet refereed the proof.
+alignment:
+  namespace: CovarianceBlocksPortfolioReentry
+  theorems:
+  - name: existsUnique_isOptimal
+    informal: "If C is a rational positive definite matrix on n ≥ 2 assets and the scales are positive rational numbers, then for every real t ≥ 0 and all rational returns, distinct or not, there is exactly one optimal portfolio without short sales."
+  - name: no_reentry_iff_blocks
+    informal: "If C is a rational positive definite matrix on n ≥ 2 assets, then the following are equivalent. For all positive rational scales and pairwise distinct rational returns, and for every asset, the set of t > 0 at which the asset has positive weight is an interval, possibly empty. Every connected component of the covariance graph has type A or type B."
+  - name: exists_reentry_of_not_blocks
+    informal: "If C is a rational positive definite matrix on n ≥ 2 assets and some connected component has neither type A nor type B, then for some positive rational scales and pairwise distinct rational returns some asset has positive weight on two open intervals of positive parameters separated by an open interval on which its weight is zero."
+  - name: isGreatest_heldSetCount
+    informal: "If C is a rational positive definite matrix on n ≥ 2 assets and every connected component of the covariance graph has type A or type B, then the largest number of distinct sets of held assets that persist on a nonempty open interval of positive parameters, over all positive rational scales and pairwise distinct rational returns, is 2n − c_A − n_B, and it is attained. Here c_A is the number of type A components and n_B is the number of assets in type B components."
+  - name: isGreatest_heldSetCount_fixed_scale
+    informal: "If C is a rational positive definite matrix on n ≥ 2 assets, every connected component of the covariance graph has type A or type B, and positive rational scales D are fixed, then the largest number of distinct sets of held assets that persist on a nonempty open interval of positive parameters, over all pairwise distinct rational returns, is 2n − |T(C,D)|, and it is attained."
+  - name: mem_tieSet_iff
+    informal: "If C is a rational positive definite matrix on n ≥ 2 assets, the scales are positive rational numbers and v is the minimum-variance portfolio, then T(C,D) contains every asset held in v, and an asset lies in T(C,D) exactly when its marginal variance equals that of every asset held in v."
+  - name: exists_tieSet_eq_iff
+    informal: "If C is a rational positive definite matrix on n ≥ 2 assets and every connected component of the covariance graph has type A or type B, then the sets T(C,D) for positive rational scales D are exactly the sets that contain every asset of every type B component and at least one asset of every type A component."
+  - name: hiddenBlockCov_reentry
+    informal: "For every integer m ≥ 1, the matrix on m + 2 assets with diagonal 1 and off-diagonal entries 1/2, except (f_{m−1} + f_m)/2 with f_k = k/(2(k+1)) for the first two assets, is positive definite. All its nonempty proper principal blocks have type A. For some positive rational scales and pairwise distinct rational returns some asset leaves and comes back."
+  - name: no_bounded_block_test
+    informal: "For every natural number k there is a rational positive definite matrix on at least two assets whose nonempty principal blocks on at most k assets all have type A, and for which some asset leaves and comes back for some positive rational scales and pairwise distinct rational returns."
+  - name: threeAsset_reentry
+    informal: "For the explicit three-asset data, which are positive definite with positive scales and distinct returns, some component has neither type. The sets of held assets on the open intervals cut out of (0,∞) by 15/17, 1, 10/9 and 200/9 are {1,2,3}, {2,3}, {2}, {1,2} and {1}, and the first asset leaves and comes back."
+  - name: fourAsset_reentry
+    informal: "For the explicit four-asset data, which are positive definite with positive scales and distinct returns, every three-asset principal block has type A, the covariance graph is connected, and the full block has neither type. The sets of held assets are {1,2,3,4}, {3,4} and {1,3,4} on neighborhoods of 615000000/2096287211, 1/3 and 24800000/70431997, and the first asset leaves and comes back."

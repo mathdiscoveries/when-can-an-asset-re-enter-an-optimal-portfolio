@@ -1,0 +1,3506 @@
+{
+  "status": "PASS",
+  "verify_file": "CovarianceBlocksPortfolioReentry/Verify.lean",
+  "declarations_verified": 200,
+  "axioms_stdout_sha256": "bf650f06691dd98d6633513c487de58a2c002e4c4ef2fb12660d876bbb458659",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "CovarianceBlocksPortfolioReentry.TypeA",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Matrix"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 126,
+      "kind": "division_operator",
+      "declaration": "CovarianceBlocksPortfolioReentry.blockThreshold",
+      "snippet": "def blockThreshold (k : ℕ) : ℚ := (k : ℚ) / (2 * ((k : ℚ) + 1))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 150,
+      "kind": "division_operator",
+      "declaration": "CovarianceBlocksPortfolioReentry.fourAssetCov",
+      "snippet": "!![1, 1 / 4, 2 / 5, 2 / 5; 1 / 4, 1, 2 / 5, 2 / 5;",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 159,
+      "kind": "division_operator",
+      "declaration": "CovarianceBlocksPortfolioReentry.fourAssetReturn",
+      "snippet": "![1000 / 639 * (119999 / 100000), 1 / 2 * (119999 / 100000), 3 / 2, 9 / 4]",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 154,
+      "kind": "division_operator",
+      "declaration": "CovarianceBlocksPortfolioReentry.fourAssetScale",
+      "snippet": "def fourAssetScale : Fin 4 → ℚ := ![1000 / 639, 1 / 2, 1, 1]",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 307,
+      "kind": "division_operator",
+      "declaration": "CovarianceBlocksPortfolioReentry.fourAsset_reentry",
+      "snippet": "(615000000 / 2096287211 : ℝ) < 1 / 3 ∧ (1 / 3 : ℝ) < 24800000 / 70431997 ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 304,
+      "kind": "junk_value_api",
+      "declaration": "CovarianceBlocksPortfolioReentry.fourAsset_reentry",
+      "api": ".ncard",
+      "snippet": "(∀ S : Set (Fin 4), S.ncard = 3 → TypeA fourAssetCov S) ∧",
+      "details": [
+        ".ncard",
+        "Set.ncard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 105,
+      "kind": "junk_value_api",
+      "declaration": "CovarianceBlocksPortfolioReentry.heldSetCount",
+      "api": ".ncard",
+      "snippet": "(persistentHeldSets C d mu).ncard",
+      "details": [
+        ".ncard",
+        "Set.ncard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 135,
+      "kind": "division_operator",
+      "declaration": "CovarianceBlocksPortfolioReentry.hiddenBlockCov",
+      "snippet": "(blockThreshold (m - 1) + blockThreshold m) / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 135,
+      "kind": "nat_truncating_sub",
+      "declaration": "CovarianceBlocksPortfolioReentry.hiddenBlockCov",
+      "snippet": "(blockThreshold (m - 1) + blockThreshold m) / 2",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 209,
+      "kind": "nat_truncating_sub",
+      "declaration": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount",
+      "snippet": "L = heldSetCount C d mu} (2 * n - numTypeA C - numTypeBAssets C)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 222,
+      "kind": "junk_value_api",
+      "declaration": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale",
+      "api": ".ncard",
+      "snippet": "(2 * n - (tieSet C d).ncard)",
+      "details": [
+        ".ncard",
+        "Set.ncard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 222,
+      "kind": "nat_truncating_sub",
+      "declaration": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale",
+      "snippet": "(2 * n - (tieSet C d).ncard)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 267,
+      "kind": "junk_value_api",
+      "declaration": "CovarianceBlocksPortfolioReentry.no_bounded_block_test",
+      "api": ".ncard",
+      "snippet": "(∀ S : Set (Fin n), S.Nonempty → S.ncard ≤ k → TypeA C S) ∧",
+      "details": [
+        ".ncard",
+        "Set.ncard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 59,
+      "kind": "junk_value_api",
+      "declaration": "CovarianceBlocksPortfolioReentry.numTypeA",
+      "api": ".ncard",
+      "snippet": "{K : (covGraph C).ConnectedComponent | TypeA C K.supp}.ncard",
+      "details": [
+        ".ncard",
+        "Set.ncard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 63,
+      "kind": "junk_value_api",
+      "declaration": "CovarianceBlocksPortfolioReentry.numTypeBAssets",
+      "api": ".ncard",
+      "snippet": "{i : Fin n | TypeB C ((covGraph C).connectedComponentMk i).supp}.ncard",
+      "details": [
+        ".ncard",
+        "Set.ncard"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 75,
+      "kind": "division_operator",
+      "declaration": "CovarianceBlocksPortfolioReentry.objective",
+      "snippet": "t * ∑ i, (mu i : ℝ) * w i - (1 / 2) * ∑ i, ∑ j, w i * scaledCov C d i j * w j",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 75,
+      "kind": "nat_truncating_sub",
+      "declaration": "CovarianceBlocksPortfolioReentry.objective",
+      "snippet": "t * ∑ i, (mu i : ℝ) * w i - (1 / 2) * ∑ i, ∑ j, w i * scaledCov C d i j * w j",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 140,
+      "kind": "division_operator",
+      "declaration": "CovarianceBlocksPortfolioReentry.threeAssetCov",
+      "snippet": "!![1, 1 / 2, -1 / 4; 1 / 2, 1, 0; -1 / 4, 0, 1]",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 146,
+      "kind": "division_operator",
+      "declaration": "CovarianceBlocksPortfolioReentry.threeAssetReturn",
+      "snippet": "def threeAssetReturn : Fin 3 → ℚ := ![49 / 40, 1, 0]",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 143,
+      "kind": "division_operator",
+      "declaration": "CovarianceBlocksPortfolioReentry.threeAssetScale",
+      "snippet": "def threeAssetScale : Fin 3 → ℚ := ![5 / 2, 1, 1]",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 282,
+      "kind": "division_operator",
+      "declaration": "CovarianceBlocksPortfolioReentry.threeAsset_reentry",
+      "snippet": "(∀ t ∈ Set.Ioo (0 : ℝ) (15 / 17),",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 11,
+    "exact_lean_claims": 11,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 11,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_reentry_witness": "Exists fun m => Exists fun x => True",
+      "CovarianceBlocksPortfolioReentry.Sanity.no_bounded_block_test_witness": "Exists fun x => True",
+      "CovarianceBlocksPortfolioReentry.IsHeldSet.exists_eq_zero": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat} {t : Real} {S : Finset (Fin n)},   CovarianceBlocksPortfolioReentry.IsHeldSet C d mu t S →     ∀ {i : Fin n},       Not (SetLike.instMembership.mem S i) →         Exists fun w => And (CovarianceBlocksPortfolioReentry.IsOptimal C d mu t w) (Eq (w i) 0)",
+      "CovarianceBlocksPortfolioReentry.IsHeldSet.exists_pos": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat} {t : Real} {S : Finset (Fin n)},   CovarianceBlocksPortfolioReentry.IsHeldSet C d mu t S →     ∀ {i : Fin n},       SetLike.instMembership.mem S i →         Exists fun w => And (CovarianceBlocksPortfolioReentry.IsOptimal C d mu t w) (Real.instLT.lt 0 (w i))",
+      "CovarianceBlocksPortfolioReentry.IsOptimal.exists_sol": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ {t : Real},         Real.instLT.lt 0 t →           ∀ {w : Fin n → Real},             CovarianceBlocksPortfolioReentry.IsOptimal C d mu t w →               Exists fun u =>                 And                   (CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast)                     (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u) (d i).cast) fun i =>                     instHDiv.hDiv (instHMul.hMul (d i).cast (w i)) t)                   (∀ (i : Fin n),                     Eq                       (instHSub.hSub                         ((C.map fun q => q.cast).mulVec (fun i => instHDiv.hDiv (instHMul.hMul (d i).cast (w i)) t) i)                         (instHDiv.hDiv (instHAdd.hAdd (mu i).cast u) (d i).cast))                       (instHDiv.hDiv (CovarianceBlocksPortfolioReentry.gap C d mu t w i) (instHMul.hMul (d i).cast t)))",
+      "CovarianceBlocksPortfolioReentry.IsOptimal.kkt": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ {t : Real} {w : Fin n → Real},         CovarianceBlocksPortfolioReentry.IsOptimal C d mu t w →           And (∀ (i : Fin n), Real.instLE.le 0 (CovarianceBlocksPortfolioReentry.gap C d mu t w i))             (∀ (i : Fin n), Eq (instHMul.hMul (w i) (CovarianceBlocksPortfolioReentry.gap C d mu t w i)) 0)",
+      "CovarianceBlocksPortfolioReentry.IsOptimal.variational": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ {t : Real} {w : Fin n → Real},         CovarianceBlocksPortfolioReentry.IsOptimal C d mu t w →           ∀ {y : Fin n → Real},             CovarianceBlocksPortfolioReentry.IsPortfolio y →               Real.instLE.le 0                 (Finset.univ.sum fun i =>                   instHMul.hMul (instHSub.hSub (y i) (w i))                     (instHSub.hSub ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec w i)                       (instHMul.hMul t (mu i).cast)))",
+      "CovarianceBlocksPortfolioReentry.IsPortfolio.exists_pos": "∀ {n : Nat} {w : Fin n → Real}, CovarianceBlocksPortfolioReentry.IsPortfolio w → Exists fun i => Real.instLT.lt 0 (w i)",
+      "CovarianceBlocksPortfolioReentry.IsSol.isOptimal": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ {u m : Real} {x : Fin n → Real},         CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast)             (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u) (d i).cast) x →           Eq (Finset.univ.sum fun i => instHDiv.hDiv (x i) (d i).cast) m →             Real.instLT.lt 0 m →               And                 (CovarianceBlocksPortfolioReentry.IsOptimal C d mu (instHDiv.hDiv 1 m) fun i =>                   instHDiv.hDiv (instHDiv.hDiv (x i) (d i).cast) m)                 (∀ (i : Fin n),                   Eq                     (CovarianceBlocksPortfolioReentry.gap C d mu (instHDiv.hDiv 1 m)                       (fun i => instHDiv.hDiv (instHDiv.hDiv (x i) (d i).cast) m) i)                     (instHMul.hMul (instHDiv.hDiv (d i).cast m)                       (instHSub.hSub ((C.map fun q => q.cast).mulVec x i)                         (instHDiv.hDiv (instHAdd.hAdd (mu i).cast u) (d i).cast))))",
+      "CovarianceBlocksPortfolioReentry.IsSol.mono_pairing": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real},   A.PosDef →     ∀ {q q' x x' : Fin n → Real},       CovarianceBlocksPortfolioReentry.IsSol A q x →         CovarianceBlocksPortfolioReentry.IsSol A q' x' →           Real.instLE.le 0             (Finset.univ.sum fun i => instHMul.hMul (instHSub.hSub (q' i) (q i)) (instHSub.hSub (x' i) (x i)))",
+      "CovarianceBlocksPortfolioReentry.IsSol.unique": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real},   A.PosDef →     ∀ {q x y : Fin n → Real},       CovarianceBlocksPortfolioReentry.IsSol A q x → CovarianceBlocksPortfolioReentry.IsSol A q y → Eq x y",
+      "CovarianceBlocksPortfolioReentry.IsStrictSol.eventually": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real},   A.PosDef →     ∀ {q x : Fin n → Real} {S : Finset (Fin n)},       CovarianceBlocksPortfolioReentry.IsStrictSol A q S x →         Filter.Eventually (fun q' => Exists fun x' => CovarianceBlocksPortfolioReentry.IsStrictSol A q' S x') (nhds q)",
+      "CovarianceBlocksPortfolioReentry.IsStrictSol.eventually_isHeldSet": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ {u m : Real} {x : Fin n → Real} {S : Finset (Fin n)},         CovarianceBlocksPortfolioReentry.IsStrictSol (C.map fun q => q.cast)             (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u) (d i).cast) S x →           Eq (Finset.univ.sum fun i => instHDiv.hDiv (x i) (d i).cast) m →             Real.instLT.lt 0 m →               Filter.Eventually (fun t => CovarianceBlocksPortfolioReentry.IsHeldSet C d mu t S)                 (nhds (instHDiv.hDiv 1 m))",
+      "CovarianceBlocksPortfolioReentry.IsStrictSol.isSol": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real} {q x : Fin n → Real} {S : Finset (Fin n)},   CovarianceBlocksPortfolioReentry.IsStrictSol A q S x → CovarianceBlocksPortfolioReentry.IsSol A q x",
+      "CovarianceBlocksPortfolioReentry.IsStrictSol.mass_pos": "∀ {n : Nat} {d : Fin n → Rat} {A : Matrix (Fin n) (Fin n) Real},   (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →     ∀ {q x : Fin n → Real} {S : Finset (Fin n)},       CovarianceBlocksPortfolioReentry.IsStrictSol A q S x →         S.Nonempty → Real.instLT.lt 0 (Finset.univ.sum fun i => instHDiv.hDiv (x i) (d i).cast)",
+      "CovarianceBlocksPortfolioReentry.ReEnters.not_ordConnected": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {d mu : Fin n → Rat},       (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →         ∀ {i : Fin n},           CovarianceBlocksPortfolioReentry.ReEnters C d mu i →             ∀ {w : Real → Fin n → Real},               (∀ (t : Real), Real.instLT.lt 0 t → CovarianceBlocksPortfolioReentry.IsOptimal C d mu t (w t)) →                 Not (Set.ofPred fun t => And (Real.instLT.lt 0 t) (Real.instLT.lt 0 (w t i))).OrdConnected",
+      "CovarianceBlocksPortfolioReentry.Sanity.blockThreshold_one": "Eq (CovarianceBlocksPortfolioReentry.blockThreshold 1) (1 / 4)",
+      "CovarianceBlocksPortfolioReentry.Sanity.blockThreshold_one_ne": "Ne (CovarianceBlocksPortfolioReentry.blockThreshold 1) (1 / 2)",
+      "CovarianceBlocksPortfolioReentry.Sanity.block_entry": "Eq   (CovarianceBlocksPortfolioReentry.block CovarianceBlocksPortfolioReentry.threeAssetCov     (Set.instInsert.insert 0 (Set.instSingletonSet.singleton 1))     ⟨0, CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_1⟩     ⟨1, CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_2⟩)   (1 / 2)",
+      "CovarianceBlocksPortfolioReentry.Sanity.block_entry_ne": "Ne   (CovarianceBlocksPortfolioReentry.block CovarianceBlocksPortfolioReentry.threeAssetCov     (Set.instInsert.insert 0 (Set.instSingletonSet.singleton 1))     ⟨0, CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_1⟩     ⟨1, CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_2⟩)   0",
+      "CovarianceBlocksPortfolioReentry.Sanity.covGraph_adj": "(CovarianceBlocksPortfolioReentry.covGraph CovarianceBlocksPortfolioReentry.threeAssetCov).Adj 0 1",
+      "CovarianceBlocksPortfolioReentry.Sanity.covGraph_not_adj": "Not ((CovarianceBlocksPortfolioReentry.covGraph CovarianceBlocksPortfolioReentry.threeAssetCov).Adj 1 2)",
+      "CovarianceBlocksPortfolioReentry.Sanity.covGraph_one": "∀ (n : Nat),   Eq (CovarianceBlocksPortfolioReentry.covGraph 1) SimpleGraph.completeAtomicBooleanAlgebra.toBooleanAlgebra.bot",
+      "CovarianceBlocksPortfolioReentry.Sanity.existsUnique_isOptimal_witness": "Exists fun n =>   Exists fun x =>     Exists fun C => Exists fun x => Exists fun d => Exists fun x => Exists fun x => Exists fun t => Exists fun x => True",
+      "CovarianceBlocksPortfolioReentry.Sanity.exists_reentry_of_not_blocks_witness": "Exists fun n => Exists fun x => Exists fun C => Exists fun x => Exists fun x => True",
+      "CovarianceBlocksPortfolioReentry.Sanity.exists_tieSet_eq_iff_witness": "Exists fun n => Exists fun x => Exists fun C => Exists fun x => Exists fun x => Exists fun x => True",
+      "CovarianceBlocksPortfolioReentry.Sanity.fourAssetCov_entry": "Eq (CovarianceBlocksPortfolioReentry.fourAssetCov 0 1) (1 / 4)",
+      "CovarianceBlocksPortfolioReentry.Sanity.fourAssetCov_entry_ne": "Ne (CovarianceBlocksPortfolioReentry.fourAssetCov 0 1) (CovarianceBlocksPortfolioReentry.fourAssetCov 0 2)",
+      "CovarianceBlocksPortfolioReentry.Sanity.fourAssetReturn_entry_ne": "Ne (CovarianceBlocksPortfolioReentry.fourAssetReturn 1) (CovarianceBlocksPortfolioReentry.fourAssetReturn 2)",
+      "CovarianceBlocksPortfolioReentry.Sanity.fourAssetReturn_eq": "Eq CovarianceBlocksPortfolioReentry.fourAssetReturn fun i =>   instHMul.hMul (CovarianceBlocksPortfolioReentry.fourAssetScale i)     (Matrix.vecCons (119999 / 100000)       (Matrix.vecCons (119999 / 100000) (Matrix.vecCons (3 / 2) (Matrix.vecCons (9 / 4) Matrix.vecEmpty))) i)",
+      "CovarianceBlocksPortfolioReentry.Sanity.fourAssetScale_entry": "Eq (CovarianceBlocksPortfolioReentry.fourAssetScale 0) (1000 / 639)",
+      "CovarianceBlocksPortfolioReentry.Sanity.fourAssetScale_entry_ne": "Ne (CovarianceBlocksPortfolioReentry.fourAssetScale 0) (CovarianceBlocksPortfolioReentry.fourAssetScale 1)",
+      "CovarianceBlocksPortfolioReentry.Sanity.heldSetCount_identity": "Eq (CovarianceBlocksPortfolioReentry.heldSetCount 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))) 2",
+      "CovarianceBlocksPortfolioReentry.Sanity.heldSetCount_identity_ne": "Ne (CovarianceBlocksPortfolioReentry.heldSetCount 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))) 3",
+      "CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_entry": "Eq (CovarianceBlocksPortfolioReentry.hiddenBlockCov 1 0 1) (1 / 8)",
+      "CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_entry_ne": "Ne (CovarianceBlocksPortfolioReentry.hiddenBlockCov 1 0 1) (1 / 2)",
+      "CovarianceBlocksPortfolioReentry.Sanity.isGreatest_heldSetCount_fixed_scale_witness": "Exists fun n => Exists fun x => Exists fun C => Exists fun x => Exists fun x => Exists fun d => Exists fun x => True",
+      "CovarianceBlocksPortfolioReentry.Sanity.isGreatest_heldSetCount_witness": "Exists fun n => Exists fun x => Exists fun C => Exists fun x => Exists fun x => True",
+      "CovarianceBlocksPortfolioReentry.Sanity.isHeldSet_both": "∀ {t : Real},   Real.instLE.le 0 t →     Real.instLT.lt t 1 →       CovarianceBlocksPortfolioReentry.IsHeldSet 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)) t         (Finset.instInsert.insert 0 (Finset.instSingleton.singleton 1))",
+      "CovarianceBlocksPortfolioReentry.Sanity.isHeldSet_first": "∀ {t : Real},   Real.instLE.le 1 t →     CovarianceBlocksPortfolioReentry.IsHeldSet 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)) t       (Finset.instSingleton.singleton 0)",
+      "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_half": "CovarianceBlocksPortfolioReentry.IsOptimal 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)) (1 / 2)   (Matrix.vecCons (instHDiv.hDiv (instHAdd.hAdd 1 (1 / 2)) 2)     (Matrix.vecCons (instHDiv.hDiv (instHSub.hSub 1 (1 / 2)) 2) Matrix.vecEmpty))",
+      "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two": "∀ {t : Real},   Real.instLE.le 0 t →     Real.instLE.le t 1 →       CovarianceBlocksPortfolioReentry.IsOptimal 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)) t         (Matrix.vecCons (instHDiv.hDiv (instHAdd.hAdd 1 t) 2)           (Matrix.vecCons (instHDiv.hDiv (instHSub.hSub 1 t) 2) Matrix.vecEmpty))",
+      "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two_large": "∀ {t : Real},   Real.instLE.le 1 t →     CovarianceBlocksPortfolioReentry.IsOptimal 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)) t       (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))",
+      "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two_zero": "CovarianceBlocksPortfolioReentry.IsOptimal 1 1 0 0 (Matrix.vecCons (1 / 2) (Matrix.vecCons (1 / 2) Matrix.vecEmpty))",
+      "CovarianceBlocksPortfolioReentry.Sanity.isPortfolio_half": "CovarianceBlocksPortfolioReentry.IsPortfolio (Matrix.vecCons (1 / 2) (Matrix.vecCons (1 / 2) Matrix.vecEmpty))",
+      "CovarianceBlocksPortfolioReentry.Sanity.mem_persistentHeldSets": "Set.instMembership.mem   (CovarianceBlocksPortfolioReentry.persistentHeldSets 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))   (Finset.instInsert.insert 0 (Finset.instSingleton.singleton 1))",
+      "CovarianceBlocksPortfolioReentry.Sanity.mem_tieSet_identity": "Set.instMembership.mem (CovarianceBlocksPortfolioReentry.tieSet 1 1) 0",
+      "CovarianceBlocksPortfolioReentry.Sanity.mem_tieSet_iff_witness": "Exists fun n =>   Exists fun x => Exists fun C => Exists fun x => Exists fun d => Exists fun x => Exists fun v => Exists fun x => True",
+      "CovarianceBlocksPortfolioReentry.Sanity.no_reentry_iff_blocks_witness": "Exists fun n => Exists fun x => Exists fun C => Exists fun x => True",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_isHeldSet_first": "Not   (CovarianceBlocksPortfolioReentry.IsHeldSet 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)) 0     (Finset.instSingleton.singleton 0))",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_isOptimal_single": "Not   (CovarianceBlocksPortfolioReentry.IsOptimal 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)) 0     (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_isPortfolio_short": "Not (CovarianceBlocksPortfolioReentry.IsPortfolio (Matrix.vecCons 2 (Matrix.vecCons (-1) Matrix.vecEmpty)))",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_mem_persistentHeldSets": "Not   (Set.instMembership.mem     (CovarianceBlocksPortfolioReentry.persistentHeldSets 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))     Finset.instEmptyCollection.emptyCollection)",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_mem_tieSet_pair": "Not   (Set.instMembership.mem     (CovarianceBlocksPortfolioReentry.tieSet       (EquivLike.toFunLike.coe Matrix.of         (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons (1 / 2) Matrix.vecEmpty))           (Matrix.vecCons (Matrix.vecCons (1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)) Matrix.vecEmpty)))       (Matrix.vecCons 1 (Matrix.vecCons 3 Matrix.vecEmpty)))     1)",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_reEnters_identity": "Not (CovarianceBlocksPortfolioReentry.ReEnters 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)) 0)",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_typeA_hiddenBlock": "Not (CovarianceBlocksPortfolioReentry.TypeA (CovarianceBlocksPortfolioReentry.hiddenBlockCov 1) Set.univ)",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_typeA_threeAsset": "Not (CovarianceBlocksPortfolioReentry.TypeA CovarianceBlocksPortfolioReentry.threeAssetCov Set.univ)",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_typeB_pair": "Not   (CovarianceBlocksPortfolioReentry.TypeB CovarianceBlocksPortfolioReentry.threeAssetCov     (Set.instInsert.insert 0 (Set.instSingletonSet.singleton 1)))",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_typeB_singleton": "Not   (CovarianceBlocksPortfolioReentry.TypeB CovarianceBlocksPortfolioReentry.threeAssetCov     (Set.instSingletonSet.singleton 0))",
+      "CovarianceBlocksPortfolioReentry.Sanity.numTypeA_one": "Eq (CovarianceBlocksPortfolioReentry.numTypeA 1) 2",
+      "CovarianceBlocksPortfolioReentry.Sanity.numTypeA_threeAsset_ne": "Ne (CovarianceBlocksPortfolioReentry.numTypeA CovarianceBlocksPortfolioReentry.threeAssetCov) 1",
+      "CovarianceBlocksPortfolioReentry.Sanity.numTypeBAssets_one_ne": "Ne (CovarianceBlocksPortfolioReentry.numTypeBAssets 1) 2",
+      "CovarianceBlocksPortfolioReentry.Sanity.numTypeBAssets_pair": "Eq   (CovarianceBlocksPortfolioReentry.numTypeBAssets     (EquivLike.toFunLike.coe Matrix.of       (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons (-1 / 2) Matrix.vecEmpty))         (Matrix.vecCons (Matrix.vecCons (-1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)) Matrix.vecEmpty))))   2",
+      "CovarianceBlocksPortfolioReentry.Sanity.objective_value": "Eq   (CovarianceBlocksPortfolioReentry.objective 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)) 1     (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))   (1 / 2)",
+      "CovarianceBlocksPortfolioReentry.Sanity.objective_value_ne": "Ne   (CovarianceBlocksPortfolioReentry.objective 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)) 1     (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))   1",
+      "CovarianceBlocksPortfolioReentry.Sanity.persistentHeldSets_identity": "Eq (CovarianceBlocksPortfolioReentry.persistentHeldSets 1 1 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))   (Set.instInsert.insert (Finset.instInsert.insert 0 (Finset.instSingleton.singleton 1))     (Set.instSingletonSet.singleton (Finset.instSingleton.singleton 0)))",
+      "CovarianceBlocksPortfolioReentry.Sanity.reEnters_threeAsset": "CovarianceBlocksPortfolioReentry.ReEnters CovarianceBlocksPortfolioReentry.threeAssetCov   CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn 0",
+      "CovarianceBlocksPortfolioReentry.Sanity.scaledCov_entry": "Eq   (CovarianceBlocksPortfolioReentry.scaledCov CovarianceBlocksPortfolioReentry.threeAssetCov     CovarianceBlocksPortfolioReentry.threeAssetScale 0 1)   (5 / 4)",
+      "CovarianceBlocksPortfolioReentry.Sanity.scaledCov_entry_ne": "Ne   (CovarianceBlocksPortfolioReentry.scaledCov CovarianceBlocksPortfolioReentry.threeAssetCov     CovarianceBlocksPortfolioReentry.threeAssetScale 0 0)   (5 / 2)",
+      "CovarianceBlocksPortfolioReentry.Sanity.threeAssetCov_entry": "Eq (CovarianceBlocksPortfolioReentry.threeAssetCov 0 2) (-1 / 4)",
+      "CovarianceBlocksPortfolioReentry.Sanity.threeAssetCov_entry_ne": "Ne (CovarianceBlocksPortfolioReentry.threeAssetCov 0 2) 0",
+      "CovarianceBlocksPortfolioReentry.Sanity.threeAssetReturn_entry": "Eq (CovarianceBlocksPortfolioReentry.threeAssetReturn 0) (49 / 40)",
+      "CovarianceBlocksPortfolioReentry.Sanity.threeAssetReturn_entry_ne": "Ne (CovarianceBlocksPortfolioReentry.threeAssetReturn 0) (CovarianceBlocksPortfolioReentry.threeAssetReturn 1)",
+      "CovarianceBlocksPortfolioReentry.Sanity.threeAssetScale_entry": "Eq (CovarianceBlocksPortfolioReentry.threeAssetScale 0) (5 / 2)",
+      "CovarianceBlocksPortfolioReentry.Sanity.threeAssetScale_entry_ne": "Ne (CovarianceBlocksPortfolioReentry.threeAssetScale 0) 1",
+      "CovarianceBlocksPortfolioReentry.Sanity.typeA_pair": "CovarianceBlocksPortfolioReentry.TypeA   (EquivLike.toFunLike.coe Matrix.of     (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons (1 / 2) Matrix.vecEmpty))       (Matrix.vecCons (Matrix.vecCons (1 / 2) (Matrix.vecCons 1 Matrix.vecEmpty)) Matrix.vecEmpty)))   Set.univ",
+      "CovarianceBlocksPortfolioReentry.Sanity.typeB_pair": "CovarianceBlocksPortfolioReentry.TypeB CovarianceBlocksPortfolioReentry.threeAssetCov   (Set.instInsert.insert 0 (Set.instSingletonSet.singleton 2))",
+      "CovarianceBlocksPortfolioReentry.bilin_comm": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real},   A.PosDef →     ∀ (x y : Fin n → Real),       Eq (Finset.univ.sum fun i => instHMul.hMul (x i) (A.mulVec y i))         (Finset.univ.sum fun i => instHMul.hMul (y i) (A.mulVec x i))",
+      "CovarianceBlocksPortfolioReentry.block_inv_nonpos": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {S : Set (Fin n)} (i₁ : Fintype S.Elem) (i₂ : DecidableEq S.Elem),   (∀ (a : Fin n),       Set.instMembership.mem S a →         ∀ (b : Fin n),           Set.instMembership.mem S b →             Ne a b →               ∀ (x : Fin n → Rat),                 (∀ (k : Fin n), Not (Set.instMembership.mem S k) → Eq (x k) 0) →                   (∀ (k : Fin n),                       Set.instMembership.mem S k →                         Eq (Finset.univ.sum fun j => instHMul.hMul (C k j) (x j)) (ite (Eq k b) 1 0)) →                     Rat.instLE.le (x a) 0) →     ∀ (a b : S.Elem), Ne a b → Rat.instLE.le (Matrix.inv.inv (CovarianceBlocksPortfolioReentry.block C S) a b) 0",
+      "CovarianceBlocksPortfolioReentry.block_mul_block": "∀ {n : Nat} {C N : Matrix (Fin n) (Fin n) Rat},   Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul C N) 1 →     ∀ (K : Set (Fin n)) [inst : Fintype K.Elem] [inst_1 : DecidableEq K.Elem],       (∀ (i : Fin n), Set.instMembership.mem K i → ∀ (j : Fin n), Not (Set.instMembership.mem K j) → Eq (C i j) 0) →         Eq           (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (CovarianceBlocksPortfolioReentry.block C K)             (CovarianceBlocksPortfolioReentry.block N K))           1",
+      "CovarianceBlocksPortfolioReentry.comp_zero": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent) {i j : Fin n},       Set.instMembership.mem K.supp i → Not (Set.instMembership.mem K.supp j) → Eq (C i j) 0",
+      "CovarianceBlocksPortfolioReentry.comp_zero'": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent) (i : Fin n),       Set.instMembership.mem K.supp i →         ∀ (j : Fin n), Not (Set.instMembership.mem K.supp j) → Eq (C.map (fun q => q.cast) i j) 0",
+      "CovarianceBlocksPortfolioReentry.continuous_gap": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat} {w : Real → Fin n → Real},   Continuous w → ∀ (i : Fin n), Continuous fun t => CovarianceBlocksPortfolioReentry.gap C d mu t (w t) i",
+      "CovarianceBlocksPortfolioReentry.continuous_path": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ {w : Real → Fin n → Real},         (∀ (t : Real), CovarianceBlocksPortfolioReentry.IsOptimal C d mu t (w t)) → Continuous w",
+      "CovarianceBlocksPortfolioReentry.covGraph_adj_iff": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {i j : Fin n}, Iff ((CovarianceBlocksPortfolioReentry.covGraph C).Adj i j) (And (Ne i j) (Ne (C i j) 0))",
+      "CovarianceBlocksPortfolioReentry.degenerateData_sup_ne_top": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real},   A.PosDef →     ∀ {S : Finset (Fin n)} {i j : Fin n},       Ne i j →         Not (SetLike.instMembership.mem S i) →           Not (SetLike.instMembership.mem S j) →             ∀ (b : Fin n → Real),               Ne                 (SemilatticeSup.toMax.max (CovarianceBlocksPortfolioReentry.degenerateData A S i j)                   (Submodule.span Real (Set.instSingletonSet.singleton b)))                 Submodule.instTop.top",
+      "CovarianceBlocksPortfolioReentry.diag_pos'": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real}, A.PosDef → ∀ (i : Fin n), Real.instLT.lt 0 (A i i)",
+      "CovarianceBlocksPortfolioReentry.eq_zero_of_left": "∀ {g : Real → Real},   Continuous g →     ∀ {a e : Real},       Real.instLT.lt a e → (∀ (t : Real), Real.instLT.lt a t → Real.instLT.lt t e → Eq (g t) 0) → Eq (g e) 0",
+      "CovarianceBlocksPortfolioReentry.eq_zero_of_quad": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real},   A.PosDef →     ∀ {x : Fin n → Real}, Real.instLE.le (Finset.univ.sum fun i => instHMul.hMul (x i) (A.mulVec x i)) 0 → Eq x 0",
+      "CovarianceBlocksPortfolioReentry.eq_zero_of_right": "∀ {g : Real → Real},   Continuous g →     ∀ {e b : Real},       Real.instLT.lt e b → (∀ (t : Real), Real.instLT.lt e t → Real.instLT.lt t b → Eq (g t) 0) → Eq (g e) 0",
+      "CovarianceBlocksPortfolioReentry.eventually_isHeldSet": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ {w : Real → Fin n → Real},         (∀ (t : Real), CovarianceBlocksPortfolioReentry.IsOptimal C d mu t (w t)) →           ∀ {t₀ : Real} {S : Finset (Fin n)},             (∀ (i : Fin n), SetLike.instMembership.mem S i → Real.instLT.lt 0 (w t₀ i)) →               (∀ (i : Fin n),                   Not (SetLike.instMembership.mem S i) →                     Real.instLT.lt 0 (CovarianceBlocksPortfolioReentry.gap C d mu t₀ (w t₀) i)) →                 Filter.Eventually (fun t => CovarianceBlocksPortfolioReentry.IsHeldSet C d mu t S) (nhds t₀)",
+      "CovarianceBlocksPortfolioReentry.existsUnique_isOptimal": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (C : Matrix (Fin n) (Fin n) Rat),       (C.map fun q => q.cast).PosDef →         ∀ (d mu : Fin n → Rat),           (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →             ∀ (t : Real),               Real.instLE.le 0 t → ExistsUnique fun w => CovarianceBlocksPortfolioReentry.IsOptimal C d mu t w",
+      "CovarianceBlocksPortfolioReentry.exists_absent_large": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ {w : Real → Fin n → Real},         (∀ (t : Real), CovarianceBlocksPortfolioReentry.IsOptimal C d mu t (w t)) →           ∀ {i l : Fin n},             Rat.instLT.lt (mu i) (mu l) → ∀ (t₀ : Real), Exists fun t => And (Real.instLT.lt t₀ t) (Eq (w t i) 0)",
+      "CovarianceBlocksPortfolioReentry.exists_coord_bound": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real},   A.PosDef →     ∀ (i : Fin n),       Exists fun c =>         And (Real.instLT.lt 0 c)           (∀ (x : Fin n → Real),             Real.instLE.le (instHPow.hPow (x i) 2)               (instHMul.hMul c (Finset.univ.sum fun k => instHMul.hMul (x k) (A.mulVec x k))))",
+      "CovarianceBlocksPortfolioReentry.exists_generic_returns": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d : Fin n → Rat},   instLTNat.lt 0 n →     (C.map fun q => q.cast).PosDef →       (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →         Exists fun mu =>           And (Function.Injective mu)             (∀ (w : Real → Fin n → Real),               (∀ (t : Real), CovarianceBlocksPortfolioReentry.IsOptimal C d mu t (w t)) →                 And (Exists fun t₀ => And (Real.instLT.lt 0 t₀) (∀ (i : Fin n), Real.instLT.lt 0 (w t₀ i)))                   (∀ (t : Real),                     Real.instLT.lt 0 t →                       ∀ (i j : Fin n),                         Eq (w t i) 0 →                           Eq (CovarianceBlocksPortfolioReentry.gap C d mu t (w t) i) 0 →                             Eq (w t j) 0 → Eq (CovarianceBlocksPortfolioReentry.gap C d mu t (w t) j) 0 → Eq i j))",
+      "CovarianceBlocksPortfolioReentry.exists_inverse": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     Exists fun N =>       And (Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul C N) 1)         (And (N.map fun q => q.cast).PosDef           (And             (Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (C.map fun q => q.cast) (N.map fun q => q.cast)) 1)             (Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (N.map fun q => q.cast) (C.map fun q => q.cast)) 1)))",
+      "CovarianceBlocksPortfolioReentry.exists_isOptimal": "∀ {n : Nat},   instLTNat.lt 0 n →     ∀ (C : Matrix (Fin n) (Fin n) Rat) (d mu : Fin n → Rat) (t : Real),       Exists fun w => CovarianceBlocksPortfolioReentry.IsOptimal C d mu t w",
+      "CovarianceBlocksPortfolioReentry.exists_min_subset": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {U : Set (Fin n)},       (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),           CovarianceBlocksPortfolioReentry.TypeB C K.supp → Set.instLE.le K.supp U) →         (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),             CovarianceBlocksPortfolioReentry.TypeA C K.supp → (Set.instInter.inter K.supp U).Nonempty) →           Exists fun U₀ =>             And (Set.instLE.le U₀ U)               (And                 (Eq U₀.ncard                   (instHAdd.hAdd (CovarianceBlocksPortfolioReentry.numTypeA C)                     (CovarianceBlocksPortfolioReentry.numTypeBAssets C)))                 (And                   (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),                     CovarianceBlocksPortfolioReentry.TypeB C K.supp → Set.instLE.le K.supp U₀)                   (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),                     CovarianceBlocksPortfolioReentry.TypeA C K.supp → (Set.instInter.inter K.supp U₀).Nonempty)))",
+      "CovarianceBlocksPortfolioReentry.exists_path": "∀ {n : Nat},   instLTNat.lt 0 n →     ∀ (C : Matrix (Fin n) (Fin n) Rat) (d mu : Fin n → Rat),       Exists fun w => ∀ (t : Real), CovarianceBlocksPortfolioReentry.IsOptimal C d mu t (w t)",
+      "CovarianceBlocksPortfolioReentry.exists_rat_avoid": "∀ {n : Nat} {ι : Type} [Finite ι] (W : ι → Submodule Real (Fin n → Real)),   (∀ (i : ι), Ne (W i) Submodule.instTop.top) →     ∀ {O : Set (Fin n → Real)},       IsOpen O →         O.Nonempty →           Exists fun a =>             And (Set.instMembership.mem O fun k => (a k).cast)               (∀ (i : ι), Not (SetLike.instMembership.mem (W i) fun k => (a k).cast))",
+      "CovarianceBlocksPortfolioReentry.exists_reentry": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     Not         (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),           Or (CovarianceBlocksPortfolioReentry.TypeA C K.supp) (CovarianceBlocksPortfolioReentry.TypeB C K.supp)) →       Exists fun d =>         Exists fun mu =>           And (∀ (i : Fin n), Rat.instLT.lt 0 (d i))             (And (Function.Injective mu) (Exists fun i => CovarianceBlocksPortfolioReentry.ReEnters C d mu i))",
+      "CovarianceBlocksPortfolioReentry.exists_reentry_of_elimination": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {S : Finset (Fin n)} {i j : Fin n},       Ne i j →         Not (SetLike.instMembership.mem S i) →           Not (SetLike.instMembership.mem S j) →             ∀ {F F' : Fin n → Real},               Eq (F i) 1 →                 (∀ (k : Fin n), Not (SetLike.instMembership.mem S k) → Ne k i → Eq (F k) 0) →                   (∀ (k : Fin n), SetLike.instMembership.mem S k → Eq ((C.map fun q => q.cast).mulVec F k) 0) →                     Eq (F' j) 1 →                       (∀ (k : Fin n), Not (SetLike.instMembership.mem S k) → Ne k j → Eq (F' k) 0) →                         (∀ (k : Fin n), SetLike.instMembership.mem S k → Eq ((C.map fun q => q.cast).mulVec F' k) 0) →                           Real.instLT.lt ((C.map fun q => q.cast).mulVec F j) 0 →                             (Exists fun k => And (SetLike.instMembership.mem S k) (Real.instLT.lt (F k) 0)) →                               Exists fun d =>                                 Exists fun mu =>                                   And (∀ (i : Fin n), Rat.instLT.lt 0 (d i))                                     (And (Function.Injective mu) (CovarianceBlocksPortfolioReentry.ReEnters C d mu i))",
+      "CovarianceBlocksPortfolioReentry.exists_reentry_of_inverse_pos": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {N : Matrix (Fin n) (Fin n) Rat},       Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul C N) 1 →         ∀ {i j : Fin n},           Ne i j →             (∀ (k : Fin n), Rat.instLE.le 0 (C j k)) →               Rat.instLT.lt 0 (N i j) →                 Exists fun d =>                   Exists fun mu =>                     And (∀ (i : Fin n), Rat.instLT.lt 0 (d i))                       (And (Function.Injective mu) (CovarianceBlocksPortfolioReentry.ReEnters C d mu i))",
+      "CovarianceBlocksPortfolioReentry.exists_reentry_of_mixed": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent) {a b c e : Fin n},       Set.instMembership.mem K.supp a →         Ne a b →           Rat.instLT.lt 0 (C a b) →             Set.instMembership.mem K.supp c →               Rat.instLT.lt (C c e) 0 →                 Exists fun d =>                   Exists fun mu =>                     And (∀ (i : Fin n), Rat.instLT.lt 0 (d i))                       (And (Function.Injective mu) (Exists fun i => CovarianceBlocksPortfolioReentry.ReEnters C d mu i))",
+      "CovarianceBlocksPortfolioReentry.exists_reentry_of_not_blocks": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (C : Matrix (Fin n) (Fin n) Rat),       (C.map fun q => q.cast).PosDef →         Not             (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),               Or (CovarianceBlocksPortfolioReentry.TypeA C K.supp) (CovarianceBlocksPortfolioReentry.TypeB C K.supp)) →           Exists fun d =>             Exists fun mu =>               And (∀ (i : Fin n), Rat.instLT.lt 0 (d i))                 (And (Function.Injective mu) (Exists fun i => CovarianceBlocksPortfolioReentry.ReEnters C d mu i))",
+      "CovarianceBlocksPortfolioReentry.exists_reentry_of_pair": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {i j k : Fin n},       Ne i j →         Ne i k →           Ne j k →             Rat.instLT.lt 0 (C i k) →               Rat.instLT.lt (instHSub.hSub (C i j) (instHDiv.hDiv (instHMul.hMul (C i k) (C k j)) (C k k))) 0 →                 Exists fun d =>                   Exists fun mu =>                     And (∀ (i : Fin n), Rat.instLT.lt 0 (d i))                       (And (Function.Injective mu) (CovarianceBlocksPortfolioReentry.ReEnters C d mu i))",
+      "CovarianceBlocksPortfolioReentry.exists_residual": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {S : Finset (Fin n)} {i : Fin n},       Not (SetLike.instMembership.mem S i) →         Exists fun F =>           And (Eq (F i) 1)             (And (∀ (k : Fin n), Not (SetLike.instMembership.mem S k) → Ne k i → Eq (F k) 0)               (∀ (k : Fin n), SetLike.instMembership.mem S k → Eq ((C.map fun q => q.cast).mulVec F k) 0))",
+      "CovarianceBlocksPortfolioReentry.exists_returns": "∀ {n : Nat} {ι : Type} [Finite ι] {d : Fin n → Rat},   (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →     ∀ (W : ι → Submodule Real (Fin n → Real)),       (∀ (i : ι), Ne (W i) Submodule.instTop.top) →         ∀ {O : Set (Fin n → Real)},           IsOpen O →             O.Nonempty →               Exists fun mu =>                 And (Function.Injective mu)                   (And (Set.instMembership.mem O fun k => instHDiv.hDiv (mu k).cast (d k).cast)                     (∀ (i : ι), Not (SetLike.instMembership.mem (W i) fun k => instHDiv.hDiv (mu k).cast (d k).cast)))",
+      "CovarianceBlocksPortfolioReentry.exists_returns_count_ge": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d : Fin n → Rat},   instLTNat.lt 0 n →     (C.map fun q => q.cast).PosDef →       (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →         Exists fun mu =>           And (Function.Injective mu)             (instLENat.le (instHSub.hSub (instHMul.hMul 2 n) (CovarianceBlocksPortfolioReentry.tieSet C d).ncard)               (CovarianceBlocksPortfolioReentry.heldSetCount C d mu))",
+      "CovarianceBlocksPortfolioReentry.exists_right_germ": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ {w : Real → Fin n → Real},         (∀ (t : Real), CovarianceBlocksPortfolioReentry.IsOptimal C d mu t (w t)) →           ∀ (e : Real),             Exists fun S =>               Exists fun ε =>                 And (Real.instLT.lt 0 ε)                   (∀ (t : Real),                     Set.instMembership.mem (Set.Ioo e (instHAdd.hAdd e ε)) t →                       ∀ (i : Fin n), Iff (SetLike.instMembership.mem S i) (Real.instLT.lt 0 (w t i)))",
+      "CovarianceBlocksPortfolioReentry.exists_scale_of_set": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   instLTNat.lt 0 n →     (C.map fun q => q.cast).PosDef →       (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),           Or (CovarianceBlocksPortfolioReentry.TypeA C K.supp) (CovarianceBlocksPortfolioReentry.TypeB C K.supp)) →         ∀ {U : Set (Fin n)},           (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),               CovarianceBlocksPortfolioReentry.TypeB C K.supp → Set.instLE.le K.supp U) →             (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),                 CovarianceBlocksPortfolioReentry.TypeA C K.supp → (Set.instInter.inter K.supp U).Nonempty) →               Exists fun d =>                 And (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) (Eq (CovarianceBlocksPortfolioReentry.tieSet C d) U)",
+      "CovarianceBlocksPortfolioReentry.exists_sol_order": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ {t t' : Real},         Real.instLT.lt 0 t →           Real.instLT.lt t t' →             ∀ {u u' : Real} {w w' : Fin n → Real},               CovarianceBlocksPortfolioReentry.IsPortfolio w →                 CovarianceBlocksPortfolioReentry.IsPortfolio w' →                   (CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast)                       (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u) (d i).cast) fun i =>                       instHDiv.hDiv (instHMul.hMul (d i).cast (w i)) t) →                     (CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast)                         (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u') (d i).cast) fun i =>                         instHDiv.hDiv (instHMul.hMul (d i).cast (w' i)) t') →                       Real.instLT.lt u' u",
+      "CovarianceBlocksPortfolioReentry.exists_solve": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real},   A.PosDef →     ∀ (S : Finset (Fin n)),       Exists fun G =>         ∀ (q : Fin n → Real),           And (∀ (k : Fin n), Not (SetLike.instMembership.mem S k) → Eq (LinearMap.instFunLike.coe G q k) 0)             (∀ (k : Fin n), SetLike.instMembership.mem S k → Eq (A.mulVec (LinearMap.instFunLike.coe G q) k) (q k))",
+      "CovarianceBlocksPortfolioReentry.exists_tieSet_eq_iff": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (C : Matrix (Fin n) (Fin n) Rat),       (C.map fun q => q.cast).PosDef →         (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),             Or (CovarianceBlocksPortfolioReentry.TypeA C K.supp) (CovarianceBlocksPortfolioReentry.TypeB C K.supp)) →           ∀ (U : Set (Fin n)),             Iff               (Exists fun d =>                 And (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) (Eq (CovarianceBlocksPortfolioReentry.tieSet C d) U))               (And                 (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),                   CovarianceBlocksPortfolioReentry.TypeB C K.supp → Set.instLE.le K.supp U)                 (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),                   CovarianceBlocksPortfolioReentry.TypeA C K.supp → (Set.instInter.inter K.supp U).Nonempty))",
+      "CovarianceBlocksPortfolioReentry.exists_unit_sol": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d : Fin n → Rat},   instLTNat.lt 0 n →     (C.map fun q => q.cast).PosDef →       (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →         Exists fun z =>           And (CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast) (fun i => instHDiv.hDiv 1 (d i).cast) z)             (∀ (i : Fin n),               Iff (Set.instMembership.mem (CovarianceBlocksPortfolioReentry.tieSet C d) i)                 (Eq ((C.map fun q => q.cast).mulVec z i) (instHDiv.hDiv 1 (d i).cast)))",
+      "CovarianceBlocksPortfolioReentry.exists_zero_left": "∀ {f : Real → Real},   Continuous f →     (∀ (t : Real), Real.instLE.le 0 (f t)) →       ∀ {a b : Real},         Real.instLT.lt a b →           Eq (f a) 0 →             Real.instLT.lt 0 (f b) →               Exists fun e =>                 And (Real.instLE.le a e)                   (And (Real.instLT.lt e b)                     (And (Eq (f e) 0) (∀ (t : Real), Real.instLT.lt e t → Real.instLE.le t b → Real.instLT.lt 0 (f t))))",
+      "CovarianceBlocksPortfolioReentry.exists_zero_right": "∀ {f : Real → Real},   Continuous f →     (∀ (t : Real), Real.instLE.le 0 (f t)) →       ∀ {a b : Real},         Real.instLT.lt a b →           Real.instLT.lt 0 (f a) →             Eq (f b) 0 →               Exists fun e =>                 And (Real.instLT.lt a e)                   (And (Real.instLE.le e b)                     (And (Eq (f e) 0) (∀ (t : Real), Real.instLE.le a t → Real.instLT.lt t e → Real.instLT.lt 0 (f t))))",
+      "CovarianceBlocksPortfolioReentry.fourAssetCov_connected": "(CovarianceBlocksPortfolioReentry.covGraph CovarianceBlocksPortfolioReentry.fourAssetCov).Connected",
+      "CovarianceBlocksPortfolioReentry.fourAssetCov_not_typeA": "Not (CovarianceBlocksPortfolioReentry.TypeA CovarianceBlocksPortfolioReentry.fourAssetCov Set.univ)",
+      "CovarianceBlocksPortfolioReentry.fourAssetCov_not_typeB": "Not (CovarianceBlocksPortfolioReentry.TypeB CovarianceBlocksPortfolioReentry.fourAssetCov Set.univ)",
+      "CovarianceBlocksPortfolioReentry.fourAssetCov_posDef": "(CovarianceBlocksPortfolioReentry.fourAssetCov.map fun q => q.cast).PosDef",
+      "CovarianceBlocksPortfolioReentry.fourAssetCov_typeA_three": "∀ (S : Set (Fin 4)),   Eq S.ncard 3 → CovarianceBlocksPortfolioReentry.TypeA CovarianceBlocksPortfolioReentry.fourAssetCov S",
+      "CovarianceBlocksPortfolioReentry.fourAssetReturn_injective": "Function.Injective CovarianceBlocksPortfolioReentry.fourAssetReturn",
+      "CovarianceBlocksPortfolioReentry.fourAssetScale_pos": "∀ (i : Fin 4), Rat.instLT.lt 0 (CovarianceBlocksPortfolioReentry.fourAssetScale i)",
+      "CovarianceBlocksPortfolioReentry.fourAsset_reentry": "And (CovarianceBlocksPortfolioReentry.fourAssetCov.map fun q => q.cast).PosDef   (And (∀ (i : Fin 4), Rat.instLT.lt 0 (CovarianceBlocksPortfolioReentry.fourAssetScale i))     (And (Function.Injective CovarianceBlocksPortfolioReentry.fourAssetReturn)       (And         (∀ (S : Set (Fin 4)),           Eq S.ncard 3 → CovarianceBlocksPortfolioReentry.TypeA CovarianceBlocksPortfolioReentry.fourAssetCov S)         (And (CovarianceBlocksPortfolioReentry.covGraph CovarianceBlocksPortfolioReentry.fourAssetCov).Connected           (And (Not (CovarianceBlocksPortfolioReentry.TypeA CovarianceBlocksPortfolioReentry.fourAssetCov Set.univ))             (And (Not (CovarianceBlocksPortfolioReentry.TypeB CovarianceBlocksPortfolioReentry.fourAssetCov Set.univ))               (And (Real.instLT.lt (615000000 / 2096287211) (1 / 3))                 (And (Real.instLT.lt (1 / 3) (24800000 / 70431997))                   (And                     (Filter.Eventually                       (fun t =>                         CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.fourAssetCov                           CovarianceBlocksPortfolioReentry.fourAssetScale                           CovarianceBlocksPortfolioReentry.fourAssetReturn t                           (Finset.instInsert.insert 0                             (Finset.instInsert.insert 1                               (Finset.instInsert.insert 2 (Finset.instSingleton.singleton 3)))))                       (nhds (615000000 / 2096287211)))                     (And                       (Filter.Eventually                         (fun t =>                           CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.fourAssetCov                             CovarianceBlocksPortfolioReentry.fourAssetScale                             CovarianceBlocksPortfolioReentry.fourAssetReturn t                             (Finset.instInsert.insert 2 (Finset.instSingleton.singleton 3)))                         (nhds (1 / 3)))                       (And                         (Filter.Eventually                           (fun t =>                             CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.fourAssetCov                               CovarianceBlocksPortfolioReentry.fourAssetScale                               CovarianceBlocksPortfolioReentry.fourAssetReturn t                               (Finset.instInsert.insert 0                                 (Finset.instInsert.insert 2 (Finset.instSingleton.singleton 3))))                           (nhds (24800000 / 70431997)))                         (CovarianceBlocksPortfolioReentry.ReEnters CovarianceBlocksPortfolioReentry.fourAssetCov                           CovarianceBlocksPortfolioReentry.fourAssetScale                           CovarianceBlocksPortfolioReentry.fourAssetReturn 0))))))))))))",
+      "CovarianceBlocksPortfolioReentry.fourAsset_sol₁": "CovarianceBlocksPortfolioReentry.IsStrictSol (CovarianceBlocksPortfolioReentry.fourAssetCov.map fun q => q.cast)   (fun i =>     instHDiv.hDiv (instHAdd.hAdd (CovarianceBlocksPortfolioReentry.fourAssetReturn i).cast (1 / 10))       (CovarianceBlocksPortfolioReentry.fourAssetScale i).cast)   (Finset.instInsert.insert 0     (Finset.instInsert.insert 1 (Finset.instInsert.insert 2 (Finset.instSingleton.singleton 3))))   (Matrix.vecCons (2447 / 1845000)     (Matrix.vecCons (337253 / 1845000)       (Matrix.vecCons (235487 / 230625) (Matrix.vecCons (466112 / 230625) Matrix.vecEmpty))))",
+      "CovarianceBlocksPortfolioReentry.fourAsset_sol₂": "CovarianceBlocksPortfolioReentry.IsStrictSol (CovarianceBlocksPortfolioReentry.fourAssetCov.map fun q => q.cast)   (fun i =>     instHDiv.hDiv (instHAdd.hAdd (CovarianceBlocksPortfolioReentry.fourAssetReturn i).cast 0)       (CovarianceBlocksPortfolioReentry.fourAssetScale i).cast)   (Finset.instInsert.insert 2 (Finset.instSingleton.singleton 3))   (Matrix.vecCons 0 (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 2 Matrix.vecEmpty))))",
+      "CovarianceBlocksPortfolioReentry.fourAsset_sol₃": "CovarianceBlocksPortfolioReentry.IsStrictSol (CovarianceBlocksPortfolioReentry.fourAssetCov.map fun q => q.cast)   (fun i =>     instHDiv.hDiv (instHAdd.hAdd (CovarianceBlocksPortfolioReentry.fourAssetReturn i).cast (Real.instNeg.neg (1 / 10)))       (CovarianceBlocksPortfolioReentry.fourAssetScale i).cast)   (Finset.instInsert.insert 0 (Finset.instInsert.insert 2 (Finset.instSingleton.singleton 3)))   (Matrix.vecCons (3 / 24800)     (Matrix.vecCons 0 (Matrix.vecCons (71297 / 77500) (Matrix.vecCons (148797 / 77500) Matrix.vecEmpty))))",
+      "CovarianceBlocksPortfolioReentry.gap_eq_of_mult": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat} {t u : Real} {w : Fin n → Real},   Eq (Finset.univ.sum fun i => w i) 1 →     (∀ (i : Fin n),         Eq           (instHMul.hMul (w i)             (instHSub.hSub               (instHSub.hSub ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec w i)                 (instHMul.hMul t (mu i).cast))               u))           0) →       ∀ (i : Fin n),         Eq (CovarianceBlocksPortfolioReentry.gap C d mu t w i)           (instHSub.hSub             (instHSub.hSub ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec w i) (instHMul.hMul t (mu i).cast))             u)",
+      "CovarianceBlocksPortfolioReentry.gap_zero": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat} (v : Fin n → Real) (i : Fin n),   Eq (CovarianceBlocksPortfolioReentry.gap C d mu 0 v i)     (instHSub.hSub ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec v i)       (dotProduct v ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec v)))",
+      "CovarianceBlocksPortfolioReentry.heldSetCount_le": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d : Fin n → Rat},   instLTNat.lt 0 n →     (C.map fun q => q.cast).PosDef →       (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →         (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),             Or (CovarianceBlocksPortfolioReentry.TypeA C K.supp) (CovarianceBlocksPortfolioReentry.TypeB C K.supp)) →           ∀ (mu : Fin n → Rat),             instLENat.le (CovarianceBlocksPortfolioReentry.heldSetCount C d mu)               (instHSub.hSub (instHMul.hMul 2 n) (CovarianceBlocksPortfolioReentry.tieSet C d).ncard)",
+      "CovarianceBlocksPortfolioReentry.held_before": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),           Or (CovarianceBlocksPortfolioReentry.TypeA C K.supp) (CovarianceBlocksPortfolioReentry.TypeB C K.supp)) →         ∀ {t₁ t₂ : Real} {w₁ w₂ : Fin n → Real},           Real.instLT.lt 0 t₁ →             Real.instLT.lt t₁ t₂ →               CovarianceBlocksPortfolioReentry.IsOptimal C d mu t₁ w₁ →                 CovarianceBlocksPortfolioReentry.IsOptimal C d mu t₂ w₂ →                   ∀ {i : Fin n},                     Set.instMembership.mem (CovarianceBlocksPortfolioReentry.tieSet C d) i →                       Real.instLT.lt 0 (w₂ i) → Real.instLT.lt 0 (w₁ i)",
+      "CovarianceBlocksPortfolioReentry.held_between": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),           Or (CovarianceBlocksPortfolioReentry.TypeA C K.supp) (CovarianceBlocksPortfolioReentry.TypeB C K.supp)) →         ∀ {t₁ t₂ t₃ : Real} {w₁ w₂ w₃ : Fin n → Real},           Real.instLT.lt 0 t₁ →             Real.instLT.lt t₁ t₂ →               Real.instLT.lt t₂ t₃ →                 CovarianceBlocksPortfolioReentry.IsOptimal C d mu t₁ w₁ →                   CovarianceBlocksPortfolioReentry.IsOptimal C d mu t₂ w₂ →                     CovarianceBlocksPortfolioReentry.IsOptimal C d mu t₃ w₃ →                       ∀ {i : Fin n}, Real.instLT.lt 0 (w₁ i) → Real.instLT.lt 0 (w₃ i) → Real.instLT.lt 0 (w₂ i)",
+      "CovarianceBlocksPortfolioReentry.held_const_between": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ {t₁ t₂ t₃ : Real} {w₁ w₂ w₃ : Fin n → Real},         Real.instLT.lt t₁ t₂ →           Real.instLT.lt t₂ t₃ →             CovarianceBlocksPortfolioReentry.IsOptimal C d mu t₁ w₁ →               CovarianceBlocksPortfolioReentry.IsOptimal C d mu t₂ w₂ →                 CovarianceBlocksPortfolioReentry.IsOptimal C d mu t₃ w₃ →                   ∀ {S : Finset (Fin n)},                     (∀ (i : Fin n), Iff (SetLike.instMembership.mem S i) (Real.instLT.lt 0 (w₁ i))) →                       (∀ (i : Fin n), Iff (SetLike.instMembership.mem S i) (Real.instLT.lt 0 (w₃ i))) →                         ∀ (i : Fin n), Iff (SetLike.instMembership.mem S i) (Real.instLT.lt 0 (w₂ i))",
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov_posDef": "∀ (q : Nat), ((CovarianceBlocksPortfolioReentry.hiddenBlockCov (instHAdd.hAdd q 1)).map fun q => q.cast).PosDef",
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov_reentry": "∀ (m : Nat),   instLENat.le 1 m →     And ((CovarianceBlocksPortfolioReentry.hiddenBlockCov m).map fun q => q.cast).PosDef       (And         (∀ (S : Set (Fin (instHAdd.hAdd m 2))),           S.Nonempty →             Ne S Set.univ →               CovarianceBlocksPortfolioReentry.TypeA (CovarianceBlocksPortfolioReentry.hiddenBlockCov m) S)         (Exists fun d =>           Exists fun mu =>             And (∀ (i : Fin (instHAdd.hAdd m 2)), Rat.instLT.lt 0 (d i))               (And (Function.Injective mu)                 (Exists fun i =>                   CovarianceBlocksPortfolioReentry.ReEnters (CovarianceBlocksPortfolioReentry.hiddenBlockCov m) d mu                     i))))",
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov_typeA": "∀ (q : Nat) (S : Set (Fin (instHAdd.hAdd (instHAdd.hAdd q 1) 2))),   Ne S Set.univ →     CovarianceBlocksPortfolioReentry.TypeA (CovarianceBlocksPortfolioReentry.hiddenBlockCov (instHAdd.hAdd q 1)) S",
+      "CovarianceBlocksPortfolioReentry.hiddenBlock_mulVec": "∀ {R : Type} [inst : Field R] (φ : RingHom Rat R) (q : Nat) (x : Fin (instHAdd.hAdd (instHAdd.hAdd q 1) 2) → R)   (k : Fin (instHAdd.hAdd (instHAdd.hAdd q 1) 2)),   Eq     (Finset.univ.sum fun j =>       instHMul.hMul         (RingHom.instFunLike.coe φ (CovarianceBlocksPortfolioReentry.hiddenBlockCov (instHAdd.hAdd q 1) k j)) (x j))     (instHAdd.hAdd       (instHAdd.hAdd (instHMul.hMul (RingHom.instFunLike.coe φ (1 / 2)) (x k))         (instHMul.hMul (RingHom.instFunLike.coe φ (1 / 2)) (Finset.univ.sum fun j => x j)))       (instHMul.hMul         (RingHom.instFunLike.coe φ           (instHSub.hSub             (instHDiv.hDiv               (instHAdd.hAdd (CovarianceBlocksPortfolioReentry.blockThreshold q)                 (CovarianceBlocksPortfolioReentry.blockThreshold (instHAdd.hAdd q 1)))               2)             (1 / 2)))         (ite (Eq k 0) (x 1) (ite (Eq k 1) (x 0) 0))))",
+      "CovarianceBlocksPortfolioReentry.hiddenBlock_signs": "∀ {p K y z τ : Rat},   Rat.instLT.lt 0 p →     Rat.instLT.lt p (1 / 2) →       Rat.instLE.le 0 K →         Rat.instLE.le K (instHMul.hMul (instHMul.hMul 2 p) (instHAdd.hAdd 1 K)) →           And             (Eq                 (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul (1 / 2) y) (instHMul.hMul (1 / 2) τ))                   (instHMul.hMul (instHSub.hSub p (1 / 2)) z))                 1 →               Eq                   (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul (1 / 2) z) (instHMul.hMul (1 / 2) τ))                     (instHMul.hMul (instHSub.hSub p (1 / 2)) y))                   0 →                 Eq τ (instHSub.hSub (instHAdd.hAdd y z) (instHMul.hMul K τ)) →                   And (Rat.instLE.le z 0) (Rat.instLE.le 0 τ))             (Eq                 (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul (1 / 2) y) (instHMul.hMul (1 / 2) τ))                   (instHMul.hMul (instHSub.hSub p (1 / 2)) z))                 0 →               Eq                   (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul (1 / 2) z) (instHMul.hMul (1 / 2) τ))                     (instHMul.hMul (instHSub.hSub p (1 / 2)) y))                   0 →                 Eq τ (instHSub.hSub (instHAdd.hAdd (instHAdd.hAdd y z) 2) (instHMul.hMul K τ)) →                   And (Rat.instLE.le y 0) (And (Rat.instLE.le z 0) (Rat.instLE.le 0 τ)))",
+      "CovarianceBlocksPortfolioReentry.hiddenBlock_threshold": "∀ (q : Nat),   And     (Rat.instLT.lt 0       (instHDiv.hDiv         (instHAdd.hAdd (CovarianceBlocksPortfolioReentry.blockThreshold q)           (CovarianceBlocksPortfolioReentry.blockThreshold (instHAdd.hAdd q 1)))         2))     (And       (Rat.instLT.lt         (instHDiv.hDiv           (instHAdd.hAdd (CovarianceBlocksPortfolioReentry.blockThreshold q)             (CovarianceBlocksPortfolioReentry.blockThreshold (instHAdd.hAdd q 1)))           2)         (CovarianceBlocksPortfolioReentry.blockThreshold (instHAdd.hAdd q 1)))       (And         (Rat.instLT.lt (CovarianceBlocksPortfolioReentry.blockThreshold q)           (instHDiv.hDiv             (instHAdd.hAdd (CovarianceBlocksPortfolioReentry.blockThreshold q)               (CovarianceBlocksPortfolioReentry.blockThreshold (instHAdd.hAdd q 1)))             2))         (Rat.instLT.lt (CovarianceBlocksPortfolioReentry.blockThreshold (instHAdd.hAdd q 1)) (1 / 2))))",
+      "CovarianceBlocksPortfolioReentry.inverse_zero_off": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real},   A.PosDef →     ∀ {K : Set (Fin n)},       (∀ (i : Fin n), Set.instMembership.mem K i → ∀ (j : Fin n), Not (Set.instMembership.mem K j) → Eq (A i j) 0) →         ∀ {R : Matrix (Fin n) (Fin n) Real},           Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul A R) 1 →             ∀ (i : Fin n), Set.instMembership.mem K i → ∀ (j : Fin n), Not (Set.instMembership.mem K j) → Eq (R i j) 0",
+      "CovarianceBlocksPortfolioReentry.isCompact_portfolios": "∀ {n : Nat}, IsCompact (Set.ofPred fun w => CovarianceBlocksPortfolioReentry.IsPortfolio w)",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (C : Matrix (Fin n) (Fin n) Rat),       (C.map fun q => q.cast).PosDef →         (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),             Or (CovarianceBlocksPortfolioReentry.TypeA C K.supp) (CovarianceBlocksPortfolioReentry.TypeB C K.supp)) →           IsGreatest             (Set.ofPred fun L =>               Exists fun d =>                 Exists fun mu =>                   And (∀ (i : Fin n), Rat.instLT.lt 0 (d i))                     (And (Function.Injective mu) (Eq L (CovarianceBlocksPortfolioReentry.heldSetCount C d mu))))             (instHSub.hSub (instHSub.hSub (instHMul.hMul 2 n) (CovarianceBlocksPortfolioReentry.numTypeA C))               (CovarianceBlocksPortfolioReentry.numTypeBAssets C))",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (C : Matrix (Fin n) (Fin n) Rat),       (C.map fun q => q.cast).PosDef →         (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),             Or (CovarianceBlocksPortfolioReentry.TypeA C K.supp) (CovarianceBlocksPortfolioReentry.TypeB C K.supp)) →           ∀ (d : Fin n → Rat),             (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →               IsGreatest                 (Set.ofPred fun L =>                   Exists fun mu =>                     And (Function.Injective mu) (Eq L (CovarianceBlocksPortfolioReentry.heldSetCount C d mu)))                 (instHSub.hSub (instHMul.hMul 2 n) (CovarianceBlocksPortfolioReentry.tieSet C d).ncard)",
+      "CovarianceBlocksPortfolioReentry.isHeldSet_unique": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {d : Fin n → Rat},       (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →         ∀ {mu : Fin n → Rat} {t : Real} {S S' : Finset (Fin n)},           CovarianceBlocksPortfolioReentry.IsHeldSet C d mu t S →             CovarianceBlocksPortfolioReentry.IsHeldSet C d mu t S' → Eq S S'",
+      "CovarianceBlocksPortfolioReentry.isOptimal_of_kkt": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {d : Fin n → Rat},       (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →         ∀ (mu : Fin n → Rat) (t : Real) (w : Fin n → Real) (u : Real),           CovarianceBlocksPortfolioReentry.IsPortfolio w →             (∀ (i : Fin n),                 Real.instLE.le 0                   (instHSub.hSub                     (instHSub.hSub ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec w i)                       (instHMul.hMul t (mu i).cast))                     u)) →               (∀ (i : Fin n),                   Eq                     (instHMul.hMul (w i)                       (instHSub.hSub                         (instHSub.hSub ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec w i)                           (instHMul.hMul t (mu i).cast))                         u))                     0) →                 CovarianceBlocksPortfolioReentry.IsOptimal C d mu t w",
+      "CovarianceBlocksPortfolioReentry.isOptimal_unique": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {d : Fin n → Rat},       (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →         ∀ {mu : Fin n → Rat} {t : Real} {w z : Fin n → Real},           CovarianceBlocksPortfolioReentry.IsOptimal C d mu t w →             CovarianceBlocksPortfolioReentry.IsOptimal C d mu t z → Eq w z",
+      "CovarianceBlocksPortfolioReentry.isOptimal_zero_iff": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat} {v : Fin n → Real},   Iff (CovarianceBlocksPortfolioReentry.IsOptimal C d mu 0 v) (CovarianceBlocksPortfolioReentry.IsOptimal C d 0 0 v)",
+      "CovarianceBlocksPortfolioReentry.mass_lt_of_param_lt": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     ∀ {u u' : Real} {x x' : Fin n → Real},       CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast)           (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u) (d i).cast) x →         CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast)             (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u') (d i).cast) x' →           Real.instLT.lt u u' →             Ne x x' →               Real.instLT.lt (Finset.univ.sum fun i => instHDiv.hDiv (x i) (d i).cast)                 (Finset.univ.sum fun i => instHDiv.hDiv (x' i) (d i).cast)",
+      "CovarianceBlocksPortfolioReentry.mem_tieSet_iff": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (C : Matrix (Fin n) (Fin n) Rat),       (C.map fun q => q.cast).PosDef →         ∀ (d : Fin n → Rat),           (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →             ∀ (v : Fin n → Real),               CovarianceBlocksPortfolioReentry.IsOptimal C d 0 0 v →                 And                   (∀ (i : Fin n),                     Real.instLT.lt 0 (v i) → Set.instMembership.mem (CovarianceBlocksPortfolioReentry.tieSet C d) i)                   (∀ (i : Fin n),                     Iff (Set.instMembership.mem (CovarianceBlocksPortfolioReentry.tieSet C d) i)                       (∀ (j : Fin n),                         Real.instLT.lt 0 (v j) →                           Eq ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec v i)                             ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec v j)))",
+      "CovarianceBlocksPortfolioReentry.mem_tieSet_iff_gap": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ {v : Fin n → Real},         CovarianceBlocksPortfolioReentry.IsOptimal C d 0 0 v →           ∀ (i : Fin n),             Iff (Set.instMembership.mem (CovarianceBlocksPortfolioReentry.tieSet C d) i)               (Eq (CovarianceBlocksPortfolioReentry.gap C d 0 0 v i) 0)",
+      "CovarianceBlocksPortfolioReentry.mono_of_typeB": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent},       CovarianceBlocksPortfolioReentry.TypeB C K.supp →         ∀ {q q' x x' : Fin n → Real},           CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast) q x →             CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast) q' x' →               (∀ (k : Fin n), Real.instLE.le (q k) (q' k)) →                 ∀ (i : Fin n), Set.instMembership.mem K.supp i → Real.instLE.le (x i) (x' i)",
+      "CovarianceBlocksPortfolioReentry.no_bounded_block_test": "∀ (k : Nat),   Exists fun n =>     Exists fun C =>       And (instLENat.le 2 n)         (And (C.map fun q => q.cast).PosDef           (And (∀ (S : Set (Fin n)), S.Nonempty → instLENat.le S.ncard k → CovarianceBlocksPortfolioReentry.TypeA C S)             (Exists fun d =>               Exists fun mu =>                 And (∀ (i : Fin n), Rat.instLT.lt 0 (d i))                   (And (Function.Injective mu) (Exists fun i => CovarianceBlocksPortfolioReentry.ReEnters C d mu i)))))",
+      "CovarianceBlocksPortfolioReentry.no_reentry_iff_blocks": "∀ {n : Nat},   instLENat.le 2 n →     ∀ (C : Matrix (Fin n) (Fin n) Rat),       (C.map fun q => q.cast).PosDef →         Iff           (∀ (d mu : Fin n → Rat),             (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →               Function.Injective mu →                 ∀ (w : Real → Fin n → Real),                   (∀ (t : Real), Real.instLT.lt 0 t → CovarianceBlocksPortfolioReentry.IsOptimal C d mu t (w t)) →                     ∀ (i : Fin n),                       (Set.ofPred fun t => And (Real.instLT.lt 0 t) (Real.instLT.lt 0 (w t i))).OrdConnected)           (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),             Or (CovarianceBlocksPortfolioReentry.TypeA C K.supp) (CovarianceBlocksPortfolioReentry.TypeB C K.supp))",
+      "CovarianceBlocksPortfolioReentry.nonpos_of_zmatrix": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real},   A.PosDef →     ∀ {K : Set (Fin n)},       (∀ (i : Fin n), Set.instMembership.mem K i → ∀ (j : Fin n), Ne j i → Real.instLE.le (A i j) 0) →         (∀ (i : Fin n), Set.instMembership.mem K i → ∀ (j : Fin n), Not (Set.instMembership.mem K j) → Eq (A i j) 0) →           ∀ {δ : Fin n → Real},             (∀ (i : Fin n), Set.instMembership.mem K i → Real.instLT.lt 0 (δ i) → Real.instLE.le (A.mulVec δ i) 0) →               ∀ (i : Fin n), Set.instMembership.mem K i → Real.instLE.le (δ i) 0",
+      "CovarianceBlocksPortfolioReentry.not_typeA_and_typeB": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent},       CovarianceBlocksPortfolioReentry.TypeA C K.supp → CovarianceBlocksPortfolioReentry.TypeB C K.supp → False",
+      "CovarianceBlocksPortfolioReentry.objective_eq": "∀ {n : Nat} (C : Matrix (Fin n) (Fin n) Rat) (d mu : Fin n → Rat) (t : Real) (w : Fin n → Real),   Eq (CovarianceBlocksPortfolioReentry.objective C d mu t w)     (instHSub.hSub (instHMul.hMul t (dotProduct (fun i => (mu i).cast) w))       (instHMul.hMul (1 / 2) (dotProduct w ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec w))))",
+      "CovarianceBlocksPortfolioReentry.one_map_posDef": "∀ {n : Nat}, (Matrix.map 1 fun q => q.cast).PosDef",
+      "CovarianceBlocksPortfolioReentry.param_lt_of_mass_lt": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     ∀ {u u' : Real} {x x' : Fin n → Real},       CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast)           (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u) (d i).cast) x →         CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast)             (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u') (d i).cast) x' →           Real.instLT.lt (Finset.univ.sum fun i => instHDiv.hDiv (x i) (d i).cast)               (Finset.univ.sum fun i => instHDiv.hDiv (x' i) (d i).cast) →             Real.instLT.lt u u'",
+      "CovarianceBlocksPortfolioReentry.posDef_symm": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real}, A.PosDef → ∀ (i j : Fin n), Eq (A i j) (A j i)",
+      "CovarianceBlocksPortfolioReentry.pos_of_typeA": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent},       CovarianceBlocksPortfolioReentry.TypeA C K.supp →         ∀ {q x x' : Fin n → Real},           CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast) q x →             (∀ (k : Fin n), Real.instLE.le 0 (x' k)) →               (∀ (k : Fin n), Real.instLE.le (q k) ((C.map fun q => q.cast).mulVec x' k)) →                 ∀ {i : Fin n},                   Set.instMembership.mem K.supp i →                     Eq ((C.map fun q => q.cast).mulVec x' i) (q i) → Real.instLT.lt 0 (x' i) → Real.instLT.lt 0 (x i)",
+      "CovarianceBlocksPortfolioReentry.quad_nonneg": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real},   A.PosDef → ∀ (x : Fin n → Real), Real.instLE.le 0 (Finset.univ.sum fun i => instHMul.hMul (x i) (A.mulVec x i))",
+      "CovarianceBlocksPortfolioReentry.rat_symm": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat}, (C.map fun q => q.cast).PosDef → ∀ (i j : Fin n), Eq (C i j) (C j i)",
+      "CovarianceBlocksPortfolioReentry.reEnters_of_eventually": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat} {i : Fin n} {t₁ t₂ t₃ : Real}   {S₁ S₂ S₃ : Finset (Fin n)},   Real.instLT.lt 0 t₁ →     Real.instLT.lt t₁ t₂ →       Real.instLT.lt t₂ t₃ →         Filter.Eventually (fun t => CovarianceBlocksPortfolioReentry.IsHeldSet C d mu t S₁) (nhds t₁) →           Filter.Eventually (fun t => CovarianceBlocksPortfolioReentry.IsHeldSet C d mu t S₂) (nhds t₂) →             Filter.Eventually (fun t => CovarianceBlocksPortfolioReentry.IsHeldSet C d mu t S₃) (nhds t₃) →               SetLike.instMembership.mem S₁ i →                 Not (SetLike.instMembership.mem S₂ i) →                   SetLike.instMembership.mem S₃ i → CovarianceBlocksPortfolioReentry.ReEnters C d mu i",
+      "CovarianceBlocksPortfolioReentry.scaledCov_comm": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ (d : Fin n → Rat) (x y : Fin n → Real),       Eq (dotProduct x ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec y))         (dotProduct y ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec x))",
+      "CovarianceBlocksPortfolioReentry.scaledCov_mulVec": "∀ {n : Nat} (C : Matrix (Fin n) (Fin n) Rat) (d : Fin n → Rat) (w : Fin n → Real) (i : Fin n),   Eq ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec w i)     (instHMul.hMul (d i).cast ((C.map fun q => q.cast).mulVec (fun j => instHMul.hMul (d j).cast (w j)) i))",
+      "CovarianceBlocksPortfolioReentry.scaledCov_nonneg": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {d : Fin n → Rat},       (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →         ∀ (x : Fin n → Real),           Real.instLE.le 0 (dotProduct x ((CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec x))",
+      "CovarianceBlocksPortfolioReentry.scaledCov_posDef": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {d : Fin n → Rat},       (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) → (CovarianceBlocksPortfolioReentry.scaledCov C d).PosDef",
+      "CovarianceBlocksPortfolioReentry.scaledCov_symm": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ (d : Fin n → Rat),       Eq (CovarianceBlocksPortfolioReentry.scaledCov C d).transpose (CovarianceBlocksPortfolioReentry.scaledCov C d)",
+      "CovarianceBlocksPortfolioReentry.small_step": "∀ {M c : Real},   Real.instLE.le (abs c) M → Real.instLT.lt 0 (instHAdd.hAdd 1 (instHMul.hMul (instHDiv.hDiv 1 (instHAdd.hAdd 1 M)) c))",
+      "CovarianceBlocksPortfolioReentry.sol_interval": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),           Or (CovarianceBlocksPortfolioReentry.TypeA C K.supp) (CovarianceBlocksPortfolioReentry.TypeB C K.supp)) →         ∀ {u₁ u₂ u₃ : Real} {x₁ x₂ x₃ : Fin n → Real},           Real.instLT.lt u₁ u₂ →             Real.instLT.lt u₂ u₃ →               CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast)                   (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u₁) (d i).cast) x₁ →                 CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast)                     (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u₂) (d i).cast) x₂ →                   CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast)                       (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u₃) (d i).cast) x₃ →                     ∀ {i : Fin n}, Real.instLT.lt 0 (x₁ i) → Real.instLT.lt 0 (x₃ i) → Real.instLT.lt 0 (x₂ i)",
+      "CovarianceBlocksPortfolioReentry.sol_persist": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d mu : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),           Or (CovarianceBlocksPortfolioReentry.TypeA C K.supp) (CovarianceBlocksPortfolioReentry.TypeB C K.supp)) →         ∀ {u₁ u₂ : Real} {x₁ x₂ z : Fin n → Real},           Real.instLT.lt u₁ u₂ →             CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast)                 (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u₁) (d i).cast) x₁ →               CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast)                   (fun i => instHDiv.hDiv (instHAdd.hAdd (mu i).cast u₂) (d i).cast) x₂ →                 CovarianceBlocksPortfolioReentry.IsSol (C.map fun q => q.cast) (fun i => instHDiv.hDiv 1 (d i).cast) z →                   ∀ {i : Fin n},                     Eq ((C.map fun q => q.cast).mulVec z i) (instHDiv.hDiv 1 (d i).cast) →                       Real.instLT.lt 0 (x₁ i) → Real.instLT.lt 0 (x₂ i)",
+      "CovarianceBlocksPortfolioReentry.sol_unique_on": "∀ {n : Nat} {A : Matrix (Fin n) (Fin n) Real},   A.PosDef →     ∀ {K : Set (Fin n)},       (∀ (i : Fin n), Set.instMembership.mem K i → ∀ (j : Fin n), Not (Set.instMembership.mem K j) → Eq (A i j) 0) →         ∀ {q x y : Fin n → Real},           (∀ (i : Fin n),               Set.instMembership.mem K i →                 And (Real.instLE.le 0 (x i))                   (And (Real.instLE.le (q i) (A.mulVec x i))                     (Eq (instHMul.hMul (x i) (instHSub.hSub (A.mulVec x i) (q i))) 0))) →             (∀ (i : Fin n),                 Set.instMembership.mem K i →                   And (Real.instLE.le 0 (y i))                     (And (Real.instLE.le (q i) (A.mulVec y i))                       (Eq (instHMul.hMul (y i) (instHSub.hSub (A.mulVec y i) (q i))) 0))) →               ∀ (i : Fin n), Set.instMembership.mem K i → Eq (x i) (y i)",
+      "CovarianceBlocksPortfolioReentry.sum_eq_at": "∀ {n : Nat} {S : Finset (Fin n)} {i : Fin n} {F H : Fin n → Real},   (∀ (k : Fin n), Not (SetLike.instMembership.mem S k) → Ne k i → Eq (F k) 0) →     (∀ (k : Fin n), SetLike.instMembership.mem S k → Eq (H k) 0) →       Eq (Finset.univ.sum fun k => instHMul.hMul (F k) (H k)) (instHMul.hMul (F i) (H i))",
+      "CovarianceBlocksPortfolioReentry.sum_rescaled": "∀ {n : Nat} {d : Fin n → Rat},   (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →     ∀ {t : Real} {w : Fin n → Real},       Eq (Finset.univ.sum fun i => w i) 1 →         Eq (Finset.univ.sum fun i => instHDiv.hDiv (instHDiv.hDiv (instHMul.hMul (d i).cast (w i)) t) (d i).cast)           (instHDiv.hDiv 1 t)",
+      "CovarianceBlocksPortfolioReentry.sum_sq_pos": "∀ {n : Nat} {x : Fin n → Real}, Ne x 0 → Real.instLT.lt 0 (Finset.univ.sum fun i => instHPow.hPow (x i) 2)",
+      "CovarianceBlocksPortfolioReentry.supp_eq_univ_of_connected": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (CovarianceBlocksPortfolioReentry.covGraph C).Connected →     ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), Eq K.supp Set.univ",
+      "CovarianceBlocksPortfolioReentry.supp_inter_tieSet": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),         (Set.instInter.inter K.supp (CovarianceBlocksPortfolioReentry.tieSet C d)).Nonempty",
+      "CovarianceBlocksPortfolioReentry.supp_subset_of_closed": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent}   {W : Set (Fin n)} {a : Fin n},   Set.instMembership.mem K.supp a →     Set.instMembership.mem W a →       (∀ (k : Fin n),           Set.instMembership.mem W k →             ∀ (l : Fin n), (CovarianceBlocksPortfolioReentry.covGraph C).Adj k l → Set.instMembership.mem W l) →         Set.instLE.le K.supp W",
+      "CovarianceBlocksPortfolioReentry.threeAssetCov_connected": "(CovarianceBlocksPortfolioReentry.covGraph CovarianceBlocksPortfolioReentry.threeAssetCov).Connected",
+      "CovarianceBlocksPortfolioReentry.threeAssetCov_not_blocks": "Not   (∀     (K : (CovarianceBlocksPortfolioReentry.covGraph CovarianceBlocksPortfolioReentry.threeAssetCov).ConnectedComponent),     Or (CovarianceBlocksPortfolioReentry.TypeA CovarianceBlocksPortfolioReentry.threeAssetCov K.supp)       (CovarianceBlocksPortfolioReentry.TypeB CovarianceBlocksPortfolioReentry.threeAssetCov K.supp))",
+      "CovarianceBlocksPortfolioReentry.threeAssetCov_posDef": "(CovarianceBlocksPortfolioReentry.threeAssetCov.map fun q => q.cast).PosDef",
+      "CovarianceBlocksPortfolioReentry.threeAssetReturn_injective": "Function.Injective CovarianceBlocksPortfolioReentry.threeAssetReturn",
+      "CovarianceBlocksPortfolioReentry.threeAssetScale_pos": "∀ (i : Fin 3), Rat.instLT.lt 0 (CovarianceBlocksPortfolioReentry.threeAssetScale i)",
+      "CovarianceBlocksPortfolioReentry.threeAsset_held₁": "∀ {t : Real},   Real.instLT.lt 0 t →     Real.instLT.lt t (15 / 17) →       CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov         CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn t         (Finset.instInsert.insert 0 (Finset.instInsert.insert 1 (Finset.instSingleton.singleton 2)))",
+      "CovarianceBlocksPortfolioReentry.threeAsset_held₂": "∀ {t : Real},   Real.instLT.lt (15 / 17) t →     Real.instLT.lt t 1 →       CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov         CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn t         (Finset.instInsert.insert 1 (Finset.instSingleton.singleton 2))",
+      "CovarianceBlocksPortfolioReentry.threeAsset_held₃": "∀ {t : Real},   Real.instLT.lt 1 t →     Real.instLT.lt t (10 / 9) →       CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov         CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn t         (Finset.instSingleton.singleton 1)",
+      "CovarianceBlocksPortfolioReentry.threeAsset_held₄": "∀ {t : Real},   Real.instLT.lt (10 / 9) t →     Real.instLT.lt t (200 / 9) →       CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov         CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn t         (Finset.instInsert.insert 0 (Finset.instSingleton.singleton 1))",
+      "CovarianceBlocksPortfolioReentry.threeAsset_held₅": "∀ {t : Real},   Real.instLT.lt (200 / 9) t →     CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov       CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn t       (Finset.instSingleton.singleton 0)",
+      "CovarianceBlocksPortfolioReentry.threeAsset_isOptimal": "∀ {a b c t u : Real},   Real.instLE.le 0 a →     Real.instLE.le 0 b →       Real.instLE.le 0 c →         Eq (instHAdd.hAdd (instHAdd.hAdd a b) c) 1 →           Real.instLE.le 0               (instHSub.hSub                 (instHSub.hSub                   (instHSub.hSub (instHAdd.hAdd (instHMul.hMul (25 / 4) a) (instHMul.hMul (5 / 4) b))                     (instHMul.hMul (5 / 8) c))                   (instHMul.hMul t (49 / 40)))                 u) →             Real.instLE.le 0 (instHSub.hSub (instHSub.hSub (instHAdd.hAdd (instHMul.hMul (5 / 4) a) b) t) u) →               Real.instLE.le 0 (instHSub.hSub (instHAdd.hAdd (instHMul.hMul (Real.instNeg.neg (5 / 8)) a) c) u) →                 Eq                     (instHMul.hMul a                       (instHSub.hSub                         (instHSub.hSub                           (instHSub.hSub (instHAdd.hAdd (instHMul.hMul (25 / 4) a) (instHMul.hMul (5 / 4) b))                             (instHMul.hMul (5 / 8) c))                           (instHMul.hMul t (49 / 40)))                         u))                     0 →                   Eq (instHMul.hMul b (instHSub.hSub (instHSub.hSub (instHAdd.hAdd (instHMul.hMul (5 / 4) a) b) t) u))                       0 →                     Eq                         (instHMul.hMul c                           (instHSub.hSub (instHAdd.hAdd (instHMul.hMul (Real.instNeg.neg (5 / 8)) a) c) u))                         0 →                       CovarianceBlocksPortfolioReentry.IsOptimal CovarianceBlocksPortfolioReentry.threeAssetCov                         CovarianceBlocksPortfolioReentry.threeAssetScale                         CovarianceBlocksPortfolioReentry.threeAssetReturn t                         (Matrix.vecCons a (Matrix.vecCons b (Matrix.vecCons c Matrix.vecEmpty)))",
+      "CovarianceBlocksPortfolioReentry.threeAsset_reentry": "And (CovarianceBlocksPortfolioReentry.threeAssetCov.map fun q => q.cast).PosDef   (And (∀ (i : Fin 3), Rat.instLT.lt 0 (CovarianceBlocksPortfolioReentry.threeAssetScale i))     (And (Function.Injective CovarianceBlocksPortfolioReentry.threeAssetReturn)       (And         (Not           (∀             (K :               (CovarianceBlocksPortfolioReentry.covGraph                   CovarianceBlocksPortfolioReentry.threeAssetCov).ConnectedComponent),             Or (CovarianceBlocksPortfolioReentry.TypeA CovarianceBlocksPortfolioReentry.threeAssetCov K.supp)               (CovarianceBlocksPortfolioReentry.TypeB CovarianceBlocksPortfolioReentry.threeAssetCov K.supp)))         (And           (∀ (t : Real),             Set.instMembership.mem (Set.Ioo 0 (15 / 17)) t →               CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov                 CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn t                 (Finset.instInsert.insert 0 (Finset.instInsert.insert 1 (Finset.instSingleton.singleton 2))))           (And             (∀ (t : Real),               Set.instMembership.mem (Set.Ioo (15 / 17) 1) t →                 CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov                   CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn t                   (Finset.instInsert.insert 1 (Finset.instSingleton.singleton 2)))             (And               (∀ (t : Real),                 Set.instMembership.mem (Set.Ioo 1 (10 / 9)) t →                   CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov                     CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn t                     (Finset.instSingleton.singleton 1))               (And                 (∀ (t : Real),                   Set.instMembership.mem (Set.Ioo (10 / 9) (200 / 9)) t →                     CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov                       CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn                       t (Finset.instInsert.insert 0 (Finset.instSingleton.singleton 1)))                 (And                   (∀ (t : Real),                     Set.instMembership.mem (Set.Ioi (200 / 9)) t →                       CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov                         CovarianceBlocksPortfolioReentry.threeAssetScale                         CovarianceBlocksPortfolioReentry.threeAssetReturn t (Finset.instSingleton.singleton 0))                   (CovarianceBlocksPortfolioReentry.ReEnters CovarianceBlocksPortfolioReentry.threeAssetCov                     CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn                     0)))))))))",
+      "CovarianceBlocksPortfolioReentry.typeA_iff_of_mul_eq_one": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {K : Set (Fin n)} [i₁ : Fintype K.Elem] [i₂ : DecidableEq K.Elem]   {B : Matrix K.Elem K.Elem Rat},   Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (CovarianceBlocksPortfolioReentry.block C K) B) 1 →     Iff (CovarianceBlocksPortfolioReentry.TypeA C K)       (And (∀ (i j : K.Elem), Rat.instLE.le 0 (C i.val j.val)) (∀ (i j : K.Elem), Ne i j → Rat.instLE.le (B i j) 0))",
+      "CovarianceBlocksPortfolioReentry.typeA_inverse_row": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {N : Matrix (Fin n) (Fin n) Rat},       Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul C N) 1 →         Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (C.map fun q => q.cast) (N.map fun q => q.cast)) 1 →           ∀ {K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent},             CovarianceBlocksPortfolioReentry.TypeA C K.supp →               And                 (∀ (i : Fin n),                   Set.instMembership.mem K.supp i →                     ∀ (j : Fin n), Ne j i → Real.instLE.le (N.map (fun q => q.cast) i j) 0)                 (∀ (i : Fin n),                   Set.instMembership.mem K.supp i →                     ∀ (j : Fin n), Not (Set.instMembership.mem K.supp j) → Eq (N.map (fun q => q.cast) i j) 0)",
+      "CovarianceBlocksPortfolioReentry.typeA_of_solve": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {S : Set (Fin n)},   (∀ (i : Fin n), Set.instMembership.mem S i → ∀ (j : Fin n), Set.instMembership.mem S j → Rat.instLE.le 0 (C i j)) →     (∀ (a : Fin n),         Set.instMembership.mem S a →           ∀ (b : Fin n),             Set.instMembership.mem S b →               Ne a b →                 ∀ (x : Fin n → Rat),                   (∀ (k : Fin n), Not (Set.instMembership.mem S k) → Eq (x k) 0) →                     (∀ (k : Fin n),                         Set.instMembership.mem S k →                           Eq (Finset.univ.sum fun j => instHMul.hMul (C k j) (x j)) (ite (Eq k b) 1 0)) →                       Rat.instLE.le (x a) 0) →       CovarianceBlocksPortfolioReentry.TypeA C S",
+      "CovarianceBlocksPortfolioReentry.typeA_one": "∀ {n : Nat} (K : Set (Fin n)), CovarianceBlocksPortfolioReentry.TypeA 1 K",
+      "CovarianceBlocksPortfolioReentry.typeA_pos": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent},       CovarianceBlocksPortfolioReentry.TypeA C K.supp →         ∀ (i : Fin n),           Set.instMembership.mem K.supp i → ∀ (j : Fin n), Set.instMembership.mem K.supp j → Rat.instLT.lt 0 (C i j)",
+      "CovarianceBlocksPortfolioReentry.typeA_supp_iff": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {N : Matrix (Fin n) (Fin n) Rat},       Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul C N) 1 →         ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent),           Iff (CovarianceBlocksPortfolioReentry.TypeA C K.supp)             (And               (∀ (i : Fin n),                 Set.instMembership.mem K.supp i →                   ∀ (j : Fin n), Set.instMembership.mem K.supp j → Rat.instLE.le 0 (C i j))               (∀ (i : Fin n),                 Set.instMembership.mem K.supp i →                   ∀ (j : Fin n), Set.instMembership.mem K.supp j → Ne i j → Rat.instLE.le (N i j) 0))",
+      "CovarianceBlocksPortfolioReentry.typeA_univ_iff_of_mul_eq_one": "∀ {n : Nat} {C N : Matrix (Fin n) (Fin n) Rat},   Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul C N) 1 →     Iff (CovarianceBlocksPortfolioReentry.TypeA C Set.univ)       (And (∀ (i j : Fin n), Rat.instLE.le 0 (C i j)) (∀ (i j : Fin n), Ne i j → Rat.instLE.le (N i j) 0))",
+      "CovarianceBlocksPortfolioReentry.typeB_row": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat},   (C.map fun q => q.cast).PosDef →     ∀ {K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent},       CovarianceBlocksPortfolioReentry.TypeB C K.supp →         ∀ (i : Fin n),           Set.instMembership.mem K.supp i → ∀ (j : Fin n), Ne j i → Real.instLE.le (C.map (fun q => q.cast) i j) 0",
+      "CovarianceBlocksPortfolioReentry.typeB_subset_tieSet": "∀ {n : Nat} {C : Matrix (Fin n) (Fin n) Rat} {d : Fin n → Rat},   (C.map fun q => q.cast).PosDef →     (∀ (i : Fin n), Rat.instLT.lt 0 (d i)) →       ∀ {K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent},         CovarianceBlocksPortfolioReentry.TypeB C K.supp →           Set.instLE.le K.supp (CovarianceBlocksPortfolioReentry.tieSet C d)"
+    },
+    "verify_axiom_queries_count": 200,
+    "trusted_definition_surface": [
+      "CovarianceBlocksPortfolioReentry.IsHeldSet (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.IsOptimal (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.IsPortfolio (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.IsSol (CovarianceBlocksPortfolioReentry.Lcp)",
+      "CovarianceBlocksPortfolioReentry.IsStrictSol (CovarianceBlocksPortfolioReentry.Lcp)",
+      "CovarianceBlocksPortfolioReentry.ReEnters (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_1 (CovarianceBlocksPortfolioReentry.Sanity)",
+      "CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_2 (CovarianceBlocksPortfolioReentry.Sanity)",
+      "CovarianceBlocksPortfolioReentry.TypeA (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.TypeB (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.block (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.blockThreshold (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.covGraph (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.degenerateData (CovarianceBlocksPortfolioReentry.Attain)",
+      "CovarianceBlocksPortfolioReentry.degenerateData._proof_1 (CovarianceBlocksPortfolioReentry.Attain)",
+      "CovarianceBlocksPortfolioReentry.degenerateData._proof_3 (CovarianceBlocksPortfolioReentry.Attain)",
+      "CovarianceBlocksPortfolioReentry.degenerateData._proof_4 (CovarianceBlocksPortfolioReentry.Attain)",
+      "CovarianceBlocksPortfolioReentry.fourAssetCov (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.fourAssetReturn (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.fourAssetScale (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.gap (CovarianceBlocksPortfolioReentry.Path)",
+      "CovarianceBlocksPortfolioReentry.heldSetCount (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov._proof_1 (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.numTypeA (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.numTypeBAssets (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.objective (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.objective._proof_1 (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.persistentHeldSets (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.scaledCov (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.threeAssetCov (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.threeAssetReturn (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.threeAssetScale (CovarianceBlocksPortfolioReentry.Defs)",
+      "CovarianceBlocksPortfolioReentry.tieSet (CovarianceBlocksPortfolioReentry.Defs)"
+    ],
+    "custom_definition_count": 34,
+    "spec_comparator_checked": 36,
+    "spec_comparator_theorems_checked": 11,
+    "spec_comparator_definitions_checked": 25,
+    "spec_helpers_compared": [],
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "CovarianceBlocksPortfolioReentry.existsUnique_isOptimal": "∀ {n : ℕ}, 2 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℚ), (C.map fun (q : ℚ) => ↑q).PosDef → ∀ (d mu : Fin n → ℚ), (∀ (i : Fin n), 0 < d i) → ∀ (t : ℝ), 0 ≤ t → ∃! w : Fin n → ℝ, CovarianceBlocksPortfolioReentry.IsOptimal C d mu t w",
+      "CovarianceBlocksPortfolioReentry.no_reentry_iff_blocks": "∀ {n : ℕ}, 2 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℚ), (C.map fun (q : ℚ) => ↑q).PosDef → ((∀ (d mu : Fin n → ℚ), (∀ (i : Fin n), 0 < d i) → Function.Injective mu → ∀ (w : ℝ → Fin n → ℝ), (∀ (t : ℝ), 0 < t → CovarianceBlocksPortfolioReentry.IsOptimal C d mu t (w t)) → ∀ (i : Fin n), {t : ℝ | 0 < t ∧ 0 < w t i}.OrdConnected) ↔ ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp)",
+      "CovarianceBlocksPortfolioReentry.exists_reentry_of_not_blocks": "∀ {n : ℕ}, 2 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℚ), (C.map fun (q : ℚ) => ↑q).PosDef → (¬∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp) → ∃ (d : Fin n → ℚ) (mu : Fin n → ℚ), (∀ (i : Fin n), 0 < d i) ∧ Function.Injective mu ∧ ∃ (i : Fin n), CovarianceBlocksPortfolioReentry.ReEnters C d mu i",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount": "∀ {n : ℕ}, 2 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℚ), (C.map fun (q : ℚ) => ↑q).PosDef → (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp) → IsGreatest {L : ℕ | ∃ (d : Fin n → ℚ) (mu : Fin n → ℚ), (∀ (i : Fin n), 0 < d i) ∧ Function.Injective mu ∧ L = CovarianceBlocksPortfolioReentry.heldSetCount C d mu} (2 * n - CovarianceBlocksPortfolioReentry.numTypeA C - CovarianceBlocksPortfolioReentry.numTypeBAssets C)",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale": "∀ {n : ℕ}, 2 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℚ), (C.map fun (q : ℚ) => ↑q).PosDef → (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp) → ∀ (d : Fin n → ℚ), (∀ (i : Fin n), 0 < d i) → IsGreatest {L : ℕ | ∃ (mu : Fin n → ℚ), Function.Injective mu ∧ L = CovarianceBlocksPortfolioReentry.heldSetCount C d mu} (2 * n - (CovarianceBlocksPortfolioReentry.tieSet C d).ncard)",
+      "CovarianceBlocksPortfolioReentry.mem_tieSet_iff": "∀ {n : ℕ}, 2 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℚ), (C.map fun (q : ℚ) => ↑q).PosDef → ∀ (d : Fin n → ℚ), (∀ (i : Fin n), 0 < d i) → ∀ (v : Fin n → ℝ), CovarianceBlocksPortfolioReentry.IsOptimal C d 0 0 v → (∀ (i : Fin n), 0 < v i → i ∈ CovarianceBlocksPortfolioReentry.tieSet C d) ∧ ∀ (i : Fin n), i ∈ CovarianceBlocksPortfolioReentry.tieSet C d ↔ ∀ (j : Fin n), 0 < v j → (CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec v i = (CovarianceBlocksPortfolioReentry.scaledCov C d).mulVec v j",
+      "CovarianceBlocksPortfolioReentry.exists_tieSet_eq_iff": "∀ {n : ℕ}, 2 ≤ n → ∀ (C : Matrix (Fin n) (Fin n) ℚ), (C.map fun (q : ℚ) => ↑q).PosDef → (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp) → ∀ (U : Set (Fin n)), (∃ (d : Fin n → ℚ), (∀ (i : Fin n), 0 < d i) ∧ CovarianceBlocksPortfolioReentry.tieSet C d = U) ↔ (∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeB C K.supp → K.supp ⊆ U) ∧ ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp → (K.supp ∩ U).Nonempty",
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov_reentry": "∀ (m : ℕ), 1 ≤ m → ((CovarianceBlocksPortfolioReentry.hiddenBlockCov m).map fun (q : ℚ) => ↑q).PosDef ∧ (∀ (S : Set (Fin (m + 2))), S.Nonempty → S ≠ Set.univ → CovarianceBlocksPortfolioReentry.TypeA (CovarianceBlocksPortfolioReentry.hiddenBlockCov m) S) ∧ ∃ (d : Fin (m + 2) → ℚ) (mu : Fin (m + 2) → ℚ), (∀ (i : Fin (m + 2)), 0 < d i) ∧ Function.Injective mu ∧ ∃ (i : Fin (m + 2)), CovarianceBlocksPortfolioReentry.ReEnters (CovarianceBlocksPortfolioReentry.hiddenBlockCov m) d mu i",
+      "CovarianceBlocksPortfolioReentry.no_bounded_block_test": "∀ (k : ℕ), ∃ (n : ℕ) (C : Matrix (Fin n) (Fin n) ℚ), 2 ≤ n ∧ (C.map fun (q : ℚ) => ↑q).PosDef ∧ (∀ (S : Set (Fin n)), S.Nonempty → S.ncard ≤ k → CovarianceBlocksPortfolioReentry.TypeA C S) ∧ ∃ (d : Fin n → ℚ) (mu : Fin n → ℚ), (∀ (i : Fin n), 0 < d i) ∧ Function.Injective mu ∧ ∃ (i : Fin n), CovarianceBlocksPortfolioReentry.ReEnters C d mu i",
+      "CovarianceBlocksPortfolioReentry.threeAsset_reentry": "(CovarianceBlocksPortfolioReentry.threeAssetCov.map fun (q : ℚ) => ↑q).PosDef ∧ (∀ (i : Fin 3), 0 < CovarianceBlocksPortfolioReentry.threeAssetScale i) ∧ Function.Injective CovarianceBlocksPortfolioReentry.threeAssetReturn ∧ (¬∀ (K : (CovarianceBlocksPortfolioReentry.covGraph CovarianceBlocksPortfolioReentry.threeAssetCov).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA CovarianceBlocksPortfolioReentry.threeAssetCov K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB CovarianceBlocksPortfolioReentry.threeAssetCov K.supp) ∧ (∀ t ∈ Set.Ioo 0 (15 / 17), CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn t {0, 1, 2}) ∧ (∀ t ∈ Set.Ioo (15 / 17) 1, CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn t {1, 2}) ∧ (∀ t ∈ Set.Ioo 1 (10 / 9), CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn t {1}) ∧ (∀ t ∈ Set.Ioo (10 / 9) (200 / 9), CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn t {0, 1}) ∧ (∀ t ∈ Set.Ioi (200 / 9), CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.threeAssetCov CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn t {0}) ∧ CovarianceBlocksPortfolioReentry.ReEnters CovarianceBlocksPortfolioReentry.threeAssetCov CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn 0",
+      "CovarianceBlocksPortfolioReentry.fourAsset_reentry": "(CovarianceBlocksPortfolioReentry.fourAssetCov.map fun (q : ℚ) => ↑q).PosDef ∧ (∀ (i : Fin 4), 0 < CovarianceBlocksPortfolioReentry.fourAssetScale i) ∧ Function.Injective CovarianceBlocksPortfolioReentry.fourAssetReturn ∧ (∀ (S : Set (Fin 4)), S.ncard = 3 → CovarianceBlocksPortfolioReentry.TypeA CovarianceBlocksPortfolioReentry.fourAssetCov S) ∧ (CovarianceBlocksPortfolioReentry.covGraph CovarianceBlocksPortfolioReentry.fourAssetCov).Connected ∧ ¬CovarianceBlocksPortfolioReentry.TypeA CovarianceBlocksPortfolioReentry.fourAssetCov Set.univ ∧ ¬CovarianceBlocksPortfolioReentry.TypeB CovarianceBlocksPortfolioReentry.fourAssetCov Set.univ ∧ 615000000 / 2096287211 < 1 / 3 ∧ 1 / 3 < 24800000 / 70431997 ∧ (∀ᶠ (t : ℝ) in nhds (615000000 / 2096287211), CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.fourAssetCov CovarianceBlocksPortfolioReentry.fourAssetScale CovarianceBlocksPortfolioReentry.fourAssetReturn t {0, 1, 2, 3}) ∧ (∀ᶠ (t : ℝ) in nhds (1 / 3), CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.fourAssetCov CovarianceBlocksPortfolioReentry.fourAssetScale CovarianceBlocksPortfolioReentry.fourAssetReturn t {2, 3}) ∧ (∀ᶠ (t : ℝ) in nhds (24800000 / 70431997), CovarianceBlocksPortfolioReentry.IsHeldSet CovarianceBlocksPortfolioReentry.fourAssetCov CovarianceBlocksPortfolioReentry.fourAssetScale CovarianceBlocksPortfolioReentry.fourAssetReturn t {0, 2, 3}) ∧ CovarianceBlocksPortfolioReentry.ReEnters CovarianceBlocksPortfolioReentry.fourAssetCov CovarianceBlocksPortfolioReentry.fourAssetScale CovarianceBlocksPortfolioReentry.fourAssetReturn 0"
+    },
+    "statement_sha256": {
+      "CovarianceBlocksPortfolioReentry.existsUnique_isOptimal": "fa828840db351a2d6739ab2d6f64ef8472d89fe838d2219291e502429805f746",
+      "CovarianceBlocksPortfolioReentry.no_reentry_iff_blocks": "5d396f9fc736236617d3182b7ab6f2b6938929edb6ef69dd81f4d6ad4af79b54",
+      "CovarianceBlocksPortfolioReentry.exists_reentry_of_not_blocks": "03ed5c854394d96752c2b850ec79cd1b6f84c236e5dd89560395f1d82dfa4f7a",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount": "654bf1fcce2b1aecee38a077709ce30acb01c7aff5e65690fc05ade2065b3e20",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale": "62e0407ba98807229005796d21fdb1f0a0ea6faf7e2289c8c69bff3e614bda10",
+      "CovarianceBlocksPortfolioReentry.mem_tieSet_iff": "8c04b1d7e813291ebdb31c6844afc63e95233bb173ca24f52a3cd0718c3646df",
+      "CovarianceBlocksPortfolioReentry.exists_tieSet_eq_iff": "3dbb22828c9dee1dc83445d201473931e161b46bb05b06be30b52728747ffde9",
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov_reentry": "c54e6ba2cdb19a57a803113d4a777bf145888f5ce8606519011b472a802a864f",
+      "CovarianceBlocksPortfolioReentry.no_bounded_block_test": "594280dcebd926a80353d4be699b75b9f5811fa650fa61f44e87a9bda8cf911b",
+      "CovarianceBlocksPortfolioReentry.threeAsset_reentry": "3fab773eba62d01b5e7a5eb1d66e92970716d9fbab33c3f5717c877eaa05caf8",
+      "CovarianceBlocksPortfolioReentry.fourAsset_reentry": "4e05662b6e0da7b87e868372943a5ac2aaed7cd30ee3421e264ddaf2a2ba9541"
+    },
+    "binders": {
+      "CovarianceBlocksPortfolioReentry.existsUnique_isOptimal": 9,
+      "CovarianceBlocksPortfolioReentry.no_reentry_iff_blocks": 4,
+      "CovarianceBlocksPortfolioReentry.exists_reentry_of_not_blocks": 5,
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount": 5,
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale": 7,
+      "CovarianceBlocksPortfolioReentry.mem_tieSet_iff": 8,
+      "CovarianceBlocksPortfolioReentry.exists_tieSet_eq_iff": 6,
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov_reentry": 2,
+      "CovarianceBlocksPortfolioReentry.no_bounded_block_test": 1,
+      "CovarianceBlocksPortfolioReentry.threeAsset_reentry": 0,
+      "CovarianceBlocksPortfolioReentry.fourAsset_reentry": 0
+    },
+    "witness_coverage": {
+      "CovarianceBlocksPortfolioReentry.existsUnique_isOptimal": "required",
+      "CovarianceBlocksPortfolioReentry.no_reentry_iff_blocks": "required",
+      "CovarianceBlocksPortfolioReentry.exists_reentry_of_not_blocks": "required",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount": "required",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale": "required",
+      "CovarianceBlocksPortfolioReentry.mem_tieSet_iff": "required",
+      "CovarianceBlocksPortfolioReentry.exists_tieSet_eq_iff": "required",
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov_reentry": "required",
+      "CovarianceBlocksPortfolioReentry.no_bounded_block_test": "inapplicable",
+      "CovarianceBlocksPortfolioReentry.threeAsset_reentry": "inapplicable",
+      "CovarianceBlocksPortfolioReentry.fourAsset_reentry": "inapplicable"
+    },
+    "nonvacuity": {
+      "CovarianceBlocksPortfolioReentry.existsUnique_isOptimal": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (d : Fin n → ℚ) (mu : Fin n → ℚ) (_ : ∀ (i : Fin n), 0 < d i) (t : ℝ) (_ : 0 ≤ t), True",
+      "CovarianceBlocksPortfolioReentry.no_reentry_iff_blocks": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef), True",
+      "CovarianceBlocksPortfolioReentry.exists_reentry_of_not_blocks": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (_ : ¬∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp), True",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (_ : ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp), True",
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (_ : ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp) (d : Fin n → ℚ) (_ : ∀ (i : Fin n), 0 < d i), True",
+      "CovarianceBlocksPortfolioReentry.mem_tieSet_iff": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (d : Fin n → ℚ) (_ : ∀ (i : Fin n), 0 < d i) (v : Fin n → ℝ) (_ : CovarianceBlocksPortfolioReentry.IsOptimal C d 0 0 v), True",
+      "CovarianceBlocksPortfolioReentry.exists_tieSet_eq_iff": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (_ : ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp) (U : Set (Fin n)), True",
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov_reentry": "∃ (m : ℕ) (_ : 1 ≤ m), True",
+      "CovarianceBlocksPortfolioReentry.no_bounded_block_test": "∃ (k : ℕ), True",
+      "CovarianceBlocksPortfolioReentry.threeAsset_reentry": "True",
+      "CovarianceBlocksPortfolioReentry.fourAsset_reentry": "True"
+    },
+    "witnesses": {
+      "CovarianceBlocksPortfolioReentry.existsUnique_isOptimal": [
+        "CovarianceBlocksPortfolioReentry.Sanity.existsUnique_isOptimal_witness"
+      ],
+      "CovarianceBlocksPortfolioReentry.exists_reentry_of_not_blocks": [
+        "CovarianceBlocksPortfolioReentry.Sanity.exists_reentry_of_not_blocks_witness"
+      ],
+      "CovarianceBlocksPortfolioReentry.exists_tieSet_eq_iff": [
+        "CovarianceBlocksPortfolioReentry.Sanity.exists_tieSet_eq_iff_witness"
+      ],
+      "CovarianceBlocksPortfolioReentry.fourAsset_reentry": [],
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov_reentry": [
+        "CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_reentry_witness"
+      ],
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount": [
+        "CovarianceBlocksPortfolioReentry.Sanity.isGreatest_heldSetCount_witness"
+      ],
+      "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale": [
+        "CovarianceBlocksPortfolioReentry.Sanity.isGreatest_heldSetCount_fixed_scale_witness"
+      ],
+      "CovarianceBlocksPortfolioReentry.mem_tieSet_iff": [
+        "CovarianceBlocksPortfolioReentry.Sanity.mem_tieSet_iff_witness"
+      ],
+      "CovarianceBlocksPortfolioReentry.no_bounded_block_test": [],
+      "CovarianceBlocksPortfolioReentry.no_reentry_iff_blocks": [
+        "CovarianceBlocksPortfolioReentry.Sanity.no_reentry_iff_blocks_witness"
+      ],
+      "CovarianceBlocksPortfolioReentry.threeAsset_reentry": []
+    },
+    "surface": [
+      "CovarianceBlocksPortfolioReentry.IsOptimal",
+      "CovarianceBlocksPortfolioReentry.objective",
+      "CovarianceBlocksPortfolioReentry.scaledCov",
+      "CovarianceBlocksPortfolioReentry.IsPortfolio",
+      "CovarianceBlocksPortfolioReentry.TypeB",
+      "CovarianceBlocksPortfolioReentry.block",
+      "CovarianceBlocksPortfolioReentry.TypeA",
+      "CovarianceBlocksPortfolioReentry.covGraph",
+      "CovarianceBlocksPortfolioReentry.ReEnters",
+      "CovarianceBlocksPortfolioReentry.numTypeBAssets",
+      "CovarianceBlocksPortfolioReentry.numTypeA",
+      "CovarianceBlocksPortfolioReentry.heldSetCount",
+      "CovarianceBlocksPortfolioReentry.persistentHeldSets",
+      "CovarianceBlocksPortfolioReentry.IsHeldSet",
+      "CovarianceBlocksPortfolioReentry.tieSet",
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov",
+      "CovarianceBlocksPortfolioReentry.blockThreshold",
+      "CovarianceBlocksPortfolioReentry.threeAssetReturn",
+      "CovarianceBlocksPortfolioReentry.threeAssetScale",
+      "CovarianceBlocksPortfolioReentry.threeAssetCov",
+      "CovarianceBlocksPortfolioReentry.fourAssetReturn",
+      "CovarianceBlocksPortfolioReentry.fourAssetScale",
+      "CovarianceBlocksPortfolioReentry.fourAssetCov"
+    ],
+    "domain_model_surface": [
+      "CovarianceBlocksPortfolioReentry.IsOptimal",
+      "CovarianceBlocksPortfolioReentry.objective",
+      "CovarianceBlocksPortfolioReentry.scaledCov",
+      "CovarianceBlocksPortfolioReentry.IsPortfolio",
+      "CovarianceBlocksPortfolioReentry.TypeB",
+      "CovarianceBlocksPortfolioReentry.block",
+      "CovarianceBlocksPortfolioReentry.TypeA",
+      "CovarianceBlocksPortfolioReentry.covGraph",
+      "CovarianceBlocksPortfolioReentry.ReEnters",
+      "CovarianceBlocksPortfolioReentry.numTypeBAssets",
+      "CovarianceBlocksPortfolioReentry.numTypeA",
+      "CovarianceBlocksPortfolioReentry.heldSetCount",
+      "CovarianceBlocksPortfolioReentry.persistentHeldSets",
+      "CovarianceBlocksPortfolioReentry.IsHeldSet",
+      "CovarianceBlocksPortfolioReentry.tieSet",
+      "CovarianceBlocksPortfolioReentry.hiddenBlockCov",
+      "CovarianceBlocksPortfolioReentry.blockThreshold",
+      "CovarianceBlocksPortfolioReentry.threeAssetReturn",
+      "CovarianceBlocksPortfolioReentry.threeAssetScale",
+      "CovarianceBlocksPortfolioReentry.threeAssetCov",
+      "CovarianceBlocksPortfolioReentry.fourAssetReturn",
+      "CovarianceBlocksPortfolioReentry.fourAssetScale",
+      "CovarianceBlocksPortfolioReentry.fourAssetCov"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CovarianceBlocksPortfolioReentry.TypeA",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Matrix"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CovarianceBlocksPortfolioReentry.blockThreshold",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CovarianceBlocksPortfolioReentry.fourAssetCov",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CovarianceBlocksPortfolioReentry.fourAssetReturn",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CovarianceBlocksPortfolioReentry.fourAssetScale",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CovarianceBlocksPortfolioReentry.fourAsset_reentry",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "CovarianceBlocksPortfolioReentry.fourAsset_reentry",
+        "details": [
+          "Set.ncard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "CovarianceBlocksPortfolioReentry.heldSetCount",
+        "details": [
+          "Set.ncard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CovarianceBlocksPortfolioReentry.hiddenBlockCov",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "CovarianceBlocksPortfolioReentry.hiddenBlockCov",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale",
+        "details": [
+          "Set.ncard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "CovarianceBlocksPortfolioReentry.no_bounded_block_test",
+        "details": [
+          "Set.ncard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "CovarianceBlocksPortfolioReentry.numTypeA",
+        "details": [
+          "Set.ncard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "CovarianceBlocksPortfolioReentry.numTypeBAssets",
+        "details": [
+          "Set.ncard"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CovarianceBlocksPortfolioReentry.objective",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CovarianceBlocksPortfolioReentry.threeAssetCov",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CovarianceBlocksPortfolioReentry.threeAssetReturn",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CovarianceBlocksPortfolioReentry.threeAssetScale",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "CovarianceBlocksPortfolioReentry.threeAsset_reentry",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.covGraph",
+          "CovarianceBlocksPortfolioReentry.threeAssetCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.covGraph_not_adj",
+        "statement": "¬(CovarianceBlocksPortfolioReentry.covGraph CovarianceBlocksPortfolioReentry.threeAssetCov).Adj 1 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.IsHeldSet"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.not_isHeldSet_first",
+        "statement": "¬CovarianceBlocksPortfolioReentry.IsHeldSet 1 1 ![1, 0] 0 {0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.tieSet"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.not_mem_tieSet_pair",
+        "statement": "1 ∉ CovarianceBlocksPortfolioReentry.tieSet !![1, 1 / 2; 1 / 2, 1] ![1, 3]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.IsOptimal"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_half",
+        "statement": "CovarianceBlocksPortfolioReentry.IsOptimal 1 1 ![1, 0] (1 / 2) ![(1 + 1 / 2) / 2, (1 - 1 / 2) / 2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.ReEnters"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.not_reEnters_identity",
+        "statement": "¬CovarianceBlocksPortfolioReentry.ReEnters 1 1 ![1, 0] 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.fourAssetScale"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.fourAssetScale_entry",
+        "statement": "CovarianceBlocksPortfolioReentry.fourAssetScale 0 = 1000 / 639"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.covGraph",
+          "CovarianceBlocksPortfolioReentry.TypeA",
+          "CovarianceBlocksPortfolioReentry.TypeB"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.exists_reentry_of_not_blocks_witness",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (_ : ¬∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.covGraph",
+          "CovarianceBlocksPortfolioReentry.TypeA",
+          "CovarianceBlocksPortfolioReentry.TypeB"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.exists_tieSet_eq_iff_witness",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (_ : ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp) (x : Set (Fin n)), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_reentry_witness",
+        "statement": "∃ (m : ℕ) (_ : 1 ≤ m), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.fourAssetCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.fourAssetCov_entry_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.fourAssetCov 0 1 ≠ CovarianceBlocksPortfolioReentry.fourAssetCov 0 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.numTypeA",
+          "CovarianceBlocksPortfolioReentry.threeAssetCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.numTypeA_threeAsset_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.numTypeA CovarianceBlocksPortfolioReentry.threeAssetCov ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.hiddenBlockCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_entry",
+        "statement": "CovarianceBlocksPortfolioReentry.hiddenBlockCov 1 0 1 = 1 / 8"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.blockThreshold"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.blockThreshold_one_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.blockThreshold 1 ≠ 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.IsHeldSet"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.isHeldSet_both",
+        "statement": "∀ {t : ℝ}, 0 ≤ t → t < 1 → CovarianceBlocksPortfolioReentry.IsHeldSet 1 1 ![1, 0] t {0, 1}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.numTypeBAssets"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.numTypeBAssets_pair",
+        "statement": "CovarianceBlocksPortfolioReentry.numTypeBAssets !![1, -1 / 2; -1 / 2, 1] = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.scaledCov",
+          "CovarianceBlocksPortfolioReentry.threeAssetCov",
+          "CovarianceBlocksPortfolioReentry.threeAssetScale"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.scaledCov_entry",
+        "statement": "CovarianceBlocksPortfolioReentry.scaledCov CovarianceBlocksPortfolioReentry.threeAssetCov CovarianceBlocksPortfolioReentry.threeAssetScale 0 1 = 5 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.IsPortfolio"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.isPortfolio_half",
+        "statement": "CovarianceBlocksPortfolioReentry.IsPortfolio ![1 / 2, 1 / 2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.TypeA"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.typeA_pair",
+        "statement": "CovarianceBlocksPortfolioReentry.TypeA !![1, 1 / 2; 1 / 2, 1] Set.univ"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.covGraph"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.covGraph_one",
+        "statement": "∀ (n : ℕ), CovarianceBlocksPortfolioReentry.covGraph 1 = ⊥"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.no_bounded_block_test_witness",
+        "statement": "∃ (x : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.IsOptimal"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.not_isOptimal_single",
+        "statement": "¬CovarianceBlocksPortfolioReentry.IsOptimal 1 1 ![1, 0] 0 ![1, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.threeAssetScale"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.threeAssetScale_entry",
+        "statement": "CovarianceBlocksPortfolioReentry.threeAssetScale 0 = 5 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.blockThreshold"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.blockThreshold_one",
+        "statement": "CovarianceBlocksPortfolioReentry.blockThreshold 1 = 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.hiddenBlockCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_entry_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.hiddenBlockCov 1 0 1 ≠ 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.persistentHeldSets"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.not_mem_persistentHeldSets",
+        "statement": "∅ ∉ CovarianceBlocksPortfolioReentry.persistentHeldSets 1 1 ![1, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.persistentHeldSets"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.persistentHeldSets_identity",
+        "statement": "CovarianceBlocksPortfolioReentry.persistentHeldSets 1 1 ![1, 0] = {{0, 1}, {0}}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.fourAssetReturn",
+          "CovarianceBlocksPortfolioReentry.fourAssetScale"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.fourAssetReturn_eq",
+        "statement": "CovarianceBlocksPortfolioReentry.fourAssetReturn = fun (i : Fin 4) => CovarianceBlocksPortfolioReentry.fourAssetScale i * ![119999 / 100000, 119999 / 100000, 3 / 2, 9 / 4] i"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.no_reentry_iff_blocks_witness",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.persistentHeldSets"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.mem_persistentHeldSets",
+        "statement": "{0, 1} ∈ CovarianceBlocksPortfolioReentry.persistentHeldSets 1 1 ![1, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.existsUnique_isOptimal_witness",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (d : Fin n → ℚ) (x : Fin n → ℚ) (_ : ∀ (i : Fin n), 0 < d i) (t : ℝ) (_ : 0 ≤ t), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.heldSetCount"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.heldSetCount_identity",
+        "statement": "CovarianceBlocksPortfolioReentry.heldSetCount 1 1 ![1, 0] = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.TypeB",
+          "CovarianceBlocksPortfolioReentry.threeAssetCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.typeB_pair",
+        "statement": "CovarianceBlocksPortfolioReentry.TypeB CovarianceBlocksPortfolioReentry.threeAssetCov {0, 2}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.scaledCov",
+          "CovarianceBlocksPortfolioReentry.threeAssetCov",
+          "CovarianceBlocksPortfolioReentry.threeAssetScale"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.scaledCov_entry_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.scaledCov CovarianceBlocksPortfolioReentry.threeAssetCov CovarianceBlocksPortfolioReentry.threeAssetScale 0 0 ≠ 5 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.threeAssetScale"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.threeAssetScale_entry_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.threeAssetScale 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.threeAssetReturn"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.threeAssetReturn_entry_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.threeAssetReturn 0 ≠ CovarianceBlocksPortfolioReentry.threeAssetReturn 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.IsOptimal"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two_zero",
+        "statement": "CovarianceBlocksPortfolioReentry.IsOptimal 1 1 0 0 ![1 / 2, 1 / 2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.IsPortfolio"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.not_isPortfolio_short",
+        "statement": "¬CovarianceBlocksPortfolioReentry.IsPortfolio ![2, -1]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.threeAssetCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.threeAssetCov_entry",
+        "statement": "CovarianceBlocksPortfolioReentry.threeAssetCov 0 2 = -1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.fourAssetCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.fourAssetCov_entry",
+        "statement": "CovarianceBlocksPortfolioReentry.fourAssetCov 0 1 = 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.ReEnters",
+          "CovarianceBlocksPortfolioReentry.threeAssetCov",
+          "CovarianceBlocksPortfolioReentry.threeAssetScale",
+          "CovarianceBlocksPortfolioReentry.threeAssetReturn"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.reEnters_threeAsset",
+        "statement": "CovarianceBlocksPortfolioReentry.ReEnters CovarianceBlocksPortfolioReentry.threeAssetCov CovarianceBlocksPortfolioReentry.threeAssetScale CovarianceBlocksPortfolioReentry.threeAssetReturn 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.numTypeBAssets"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.numTypeBAssets_one_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.numTypeBAssets 1 ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.numTypeA"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.numTypeA_one",
+        "statement": "CovarianceBlocksPortfolioReentry.numTypeA 1 = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.objective"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.objective_value_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.objective 1 1 ![1, 0] 1 ![1, 0] ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.block",
+          "CovarianceBlocksPortfolioReentry.threeAssetCov",
+          "CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_1",
+          "CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_2"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.block_entry_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.block CovarianceBlocksPortfolioReentry.threeAssetCov {0, 1} ⟨0, CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_1⟩ ⟨1, CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_2⟩ ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.TypeB",
+          "CovarianceBlocksPortfolioReentry.threeAssetCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.not_typeB_singleton",
+        "statement": "¬CovarianceBlocksPortfolioReentry.TypeB CovarianceBlocksPortfolioReentry.threeAssetCov {0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.IsOptimal"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two",
+        "statement": "∀ {t : ℝ}, 0 ≤ t → t ≤ 1 → CovarianceBlocksPortfolioReentry.IsOptimal 1 1 ![1, 0] t ![(1 + t) / 2, (1 - t) / 2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.TypeA",
+          "CovarianceBlocksPortfolioReentry.threeAssetCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.not_typeA_threeAsset",
+        "statement": "¬CovarianceBlocksPortfolioReentry.TypeA CovarianceBlocksPortfolioReentry.threeAssetCov Set.univ"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.IsOptimal"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two_large",
+        "statement": "∀ {t : ℝ}, 1 ≤ t → CovarianceBlocksPortfolioReentry.IsOptimal 1 1 ![1, 0] t ![1, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.fourAssetReturn"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.fourAssetReturn_entry_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.fourAssetReturn 1 ≠ CovarianceBlocksPortfolioReentry.fourAssetReturn 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.block",
+          "CovarianceBlocksPortfolioReentry.threeAssetCov",
+          "CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_1",
+          "CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_2"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.block_entry",
+        "statement": "CovarianceBlocksPortfolioReentry.block CovarianceBlocksPortfolioReentry.threeAssetCov {0, 1} ⟨0, CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_1⟩ ⟨1, CovarianceBlocksPortfolioReentry.Sanity.block_entry._proof_2⟩ = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.IsOptimal"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.mem_tieSet_iff_witness",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (d : Fin n → ℚ) (_ : ∀ (i : Fin n), 0 < d i) (v : Fin n → ℝ) (_ : CovarianceBlocksPortfolioReentry.IsOptimal C d 0 0 v), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.heldSetCount"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.heldSetCount_identity_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.heldSetCount 1 1 ![1, 0] ≠ 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.TypeA",
+          "CovarianceBlocksPortfolioReentry.hiddenBlockCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.not_typeA_hiddenBlock",
+        "statement": "¬CovarianceBlocksPortfolioReentry.TypeA (CovarianceBlocksPortfolioReentry.hiddenBlockCov 1) Set.univ"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.IsHeldSet"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.isHeldSet_first",
+        "statement": "∀ {t : ℝ}, 1 ≤ t → CovarianceBlocksPortfolioReentry.IsHeldSet 1 1 ![1, 0] t {0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.objective"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.objective_value",
+        "statement": "CovarianceBlocksPortfolioReentry.objective 1 1 ![1, 0] 1 ![1, 0] = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.tieSet"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.mem_tieSet_identity",
+        "statement": "0 ∈ CovarianceBlocksPortfolioReentry.tieSet 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.covGraph",
+          "CovarianceBlocksPortfolioReentry.TypeA",
+          "CovarianceBlocksPortfolioReentry.TypeB"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.isGreatest_heldSetCount_fixed_scale_witness",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (_ : ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp) (d : Fin n → ℚ) (_ : ∀ (i : Fin n), 0 < d i), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.threeAssetCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.threeAssetCov_entry_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.threeAssetCov 0 2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.threeAssetReturn"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.threeAssetReturn_entry",
+        "statement": "CovarianceBlocksPortfolioReentry.threeAssetReturn 0 = 49 / 40"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.covGraph",
+          "CovarianceBlocksPortfolioReentry.TypeA",
+          "CovarianceBlocksPortfolioReentry.TypeB"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.isGreatest_heldSetCount_witness",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n) (C : Matrix (Fin n) (Fin n) ℚ) (_ : (C.map fun (q : ℚ) => ↑q).PosDef) (_ : ∀ (K : (CovarianceBlocksPortfolioReentry.covGraph C).ConnectedComponent), CovarianceBlocksPortfolioReentry.TypeA C K.supp ∨ CovarianceBlocksPortfolioReentry.TypeB C K.supp), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.TypeB",
+          "CovarianceBlocksPortfolioReentry.threeAssetCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.not_typeB_pair",
+        "statement": "¬CovarianceBlocksPortfolioReentry.TypeB CovarianceBlocksPortfolioReentry.threeAssetCov {0, 1}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.covGraph",
+          "CovarianceBlocksPortfolioReentry.threeAssetCov"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.covGraph_adj",
+        "statement": "(CovarianceBlocksPortfolioReentry.covGraph CovarianceBlocksPortfolioReentry.threeAssetCov).Adj 0 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CovarianceBlocksPortfolioReentry.fourAssetScale"
+        ],
+        "name": "CovarianceBlocksPortfolioReentry.Sanity.fourAssetScale_entry_ne",
+        "statement": "CovarianceBlocksPortfolioReentry.fourAssetScale 0 ≠ CovarianceBlocksPortfolioReentry.fourAssetScale 1"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "CovarianceBlocksPortfolioReentry.Sanity.blockThreshold_one",
+        "CovarianceBlocksPortfolioReentry.Sanity.block_entry",
+        "CovarianceBlocksPortfolioReentry.Sanity.covGraph_adj",
+        "CovarianceBlocksPortfolioReentry.Sanity.covGraph_one",
+        "CovarianceBlocksPortfolioReentry.Sanity.fourAssetCov_entry",
+        "CovarianceBlocksPortfolioReentry.Sanity.fourAssetReturn_eq",
+        "CovarianceBlocksPortfolioReentry.Sanity.fourAssetScale_entry",
+        "CovarianceBlocksPortfolioReentry.Sanity.heldSetCount_identity",
+        "CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_entry",
+        "CovarianceBlocksPortfolioReentry.Sanity.isHeldSet_both",
+        "CovarianceBlocksPortfolioReentry.Sanity.isHeldSet_first",
+        "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_half",
+        "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two",
+        "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two_large",
+        "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two_zero",
+        "CovarianceBlocksPortfolioReentry.Sanity.isPortfolio_half",
+        "CovarianceBlocksPortfolioReentry.Sanity.mem_persistentHeldSets",
+        "CovarianceBlocksPortfolioReentry.Sanity.mem_tieSet_identity",
+        "CovarianceBlocksPortfolioReentry.Sanity.numTypeA_one",
+        "CovarianceBlocksPortfolioReentry.Sanity.numTypeBAssets_pair",
+        "CovarianceBlocksPortfolioReentry.Sanity.objective_value",
+        "CovarianceBlocksPortfolioReentry.Sanity.persistentHeldSets_identity",
+        "CovarianceBlocksPortfolioReentry.Sanity.reEnters_threeAsset",
+        "CovarianceBlocksPortfolioReentry.Sanity.scaledCov_entry",
+        "CovarianceBlocksPortfolioReentry.Sanity.threeAssetCov_entry",
+        "CovarianceBlocksPortfolioReentry.Sanity.threeAssetReturn_entry",
+        "CovarianceBlocksPortfolioReentry.Sanity.threeAssetScale_entry",
+        "CovarianceBlocksPortfolioReentry.Sanity.typeA_pair",
+        "CovarianceBlocksPortfolioReentry.Sanity.typeB_pair"
+      ],
+      "negative": [
+        "CovarianceBlocksPortfolioReentry.Sanity.blockThreshold_one_ne",
+        "CovarianceBlocksPortfolioReentry.Sanity.block_entry_ne",
+        "CovarianceBlocksPortfolioReentry.Sanity.covGraph_not_adj",
+        "CovarianceBlocksPortfolioReentry.Sanity.fourAssetCov_entry_ne",
+        "CovarianceBlocksPortfolioReentry.Sanity.fourAssetReturn_entry_ne",
+        "CovarianceBlocksPortfolioReentry.Sanity.fourAssetScale_entry_ne",
+        "CovarianceBlocksPortfolioReentry.Sanity.heldSetCount_identity_ne",
+        "CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_entry_ne",
+        "CovarianceBlocksPortfolioReentry.Sanity.not_isHeldSet_first",
+        "CovarianceBlocksPortfolioReentry.Sanity.not_isOptimal_single",
+        "CovarianceBlocksPortfolioReentry.Sanity.not_isPortfolio_short",
+        "CovarianceBlocksPortfolioReentry.Sanity.not_mem_persistentHeldSets",
+        "CovarianceBlocksPortfolioReentry.Sanity.not_mem_tieSet_pair",
+        "CovarianceBlocksPortfolioReentry.Sanity.not_reEnters_identity",
+        "CovarianceBlocksPortfolioReentry.Sanity.not_typeA_hiddenBlock",
+        "CovarianceBlocksPortfolioReentry.Sanity.not_typeA_threeAsset",
+        "CovarianceBlocksPortfolioReentry.Sanity.not_typeB_pair",
+        "CovarianceBlocksPortfolioReentry.Sanity.not_typeB_singleton",
+        "CovarianceBlocksPortfolioReentry.Sanity.numTypeA_threeAsset_ne",
+        "CovarianceBlocksPortfolioReentry.Sanity.numTypeBAssets_one_ne",
+        "CovarianceBlocksPortfolioReentry.Sanity.objective_value_ne",
+        "CovarianceBlocksPortfolioReentry.Sanity.scaledCov_entry_ne",
+        "CovarianceBlocksPortfolioReentry.Sanity.threeAssetCov_entry_ne",
+        "CovarianceBlocksPortfolioReentry.Sanity.threeAssetReturn_entry_ne",
+        "CovarianceBlocksPortfolioReentry.Sanity.threeAssetScale_entry_ne"
+      ]
+    }
+  },
+  "target": "CovarianceBlocksPortfolioReentry",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "CovarianceBlocksPortfolioReentry/Sanity.lean",
+  "source_files": 18,
+  "sources_sha256": "2e89b5b36a111742a7839e9ab32a320b837b15a9f97458683bf3054f2e8f92c9",
+  "per_file_sha256": {
+    "CovarianceBlocksPortfolioReentry.lean": "9acfb7d792a94ae64818e528993b664e62fbc49e29a16b37cdc4445b20c9b2f8",
+    "CovarianceBlocksPortfolioReentry/Attain.lean": "eaccea3a37e532f30bddc7f191b3b6ec91d1bda7ac1674585723d4afd00bd2fb",
+    "CovarianceBlocksPortfolioReentry/Basic.lean": "392c28a306311b9648665b2bd952aa6bb398f5ccbad116b1b04dda1449fe84d8",
+    "CovarianceBlocksPortfolioReentry/BlockTest.lean": "7aa62ca2838ee81861aad190aca3fab6fc77fc164f1c4178505fe183180c731b",
+    "CovarianceBlocksPortfolioReentry/Blocks.lean": "627c273f67a8a160644b74d8584e998477832e00ece3d0af5d838b986e64ac5a",
+    "CovarianceBlocksPortfolioReentry/Count.lean": "74109a48f73e6d4cdf2a4b928d44f2e8e3b77b3458b0ee4a4840f775162f89ab",
+    "CovarianceBlocksPortfolioReentry/Defs.lean": "6c548707efe68d2503083ff04ef1afe58b32fb8e0478396604b1919776a65f3a",
+    "CovarianceBlocksPortfolioReentry/Family.lean": "2a1ed9085b0a82d29162e8bf075525cd2f80910130695f8938c875e113b4ff90",
+    "CovarianceBlocksPortfolioReentry/FourAsset.lean": "63099eb31a314e6c56a3ac7112dd9248d48b0c63e4ea2619c0835a3e1ab2be4a",
+    "CovarianceBlocksPortfolioReentry/Generic.lean": "367fa08a50222c2c6b4a0fb6be7017a969af2e4fc6d3d31712e5341e37961641",
+    "CovarianceBlocksPortfolioReentry/Lcp.lean": "d6fd56ecfbf862bfa5ee2ad5a3b0d51ce4c04ad94dfa22c6b2574bdd2900fc8b",
+    "CovarianceBlocksPortfolioReentry/Main.lean": "edc7c52323ea69e634592e457936bc1082e0f88c24fe2e78fbac3c0acb858f82",
+    "CovarianceBlocksPortfolioReentry/Necessity.lean": "005b36710d14f35437e7feafbbbfc999f7df36a66a81dffd2df3b1ed3b9ee44b",
+    "CovarianceBlocksPortfolioReentry/Path.lean": "300523a01ec9f323e54781054ce62edf1bb2cf2cae64ece2134beeef890970dd",
+    "CovarianceBlocksPortfolioReentry/Sanity.lean": "56fb40e5cccebc1db2758ea931beaee79074ef5a84457c2f558d5010f12f71e3",
+    "CovarianceBlocksPortfolioReentry/ThreeAsset.lean": "13bfc4e21a4159a4dd64c08f94ae2ae4662043fed1d466ee46ba0a53afe9531c",
+    "CovarianceBlocksPortfolioReentry/Ties.lean": "104bfac38108f64f2f67888068ae370ae94b4aebd58533c41ef3a8e242865468",
+    "CovarianceBlocksPortfolioReentry/Verify.lean": "86bc7069d7aff4aa442075971e19d7606b89946cfe6af21a447a3f3a4662c061"
+  },
+  "inputs_sha256": {
+    "CovarianceBlocksPortfolioReentry/Verify.lean": "86bc7069d7aff4aa442075971e19d7606b89946cfe6af21a447a3f3a4662c061",
+    "CovarianceBlocksPortfolioReentry.lean": "9acfb7d792a94ae64818e528993b664e62fbc49e29a16b37cdc4445b20c9b2f8",
+    "CovarianceBlocksPortfolioReentry/Attain.lean": "eaccea3a37e532f30bddc7f191b3b6ec91d1bda7ac1674585723d4afd00bd2fb",
+    "CovarianceBlocksPortfolioReentry/Basic.lean": "392c28a306311b9648665b2bd952aa6bb398f5ccbad116b1b04dda1449fe84d8",
+    "CovarianceBlocksPortfolioReentry/BlockTest.lean": "7aa62ca2838ee81861aad190aca3fab6fc77fc164f1c4178505fe183180c731b",
+    "CovarianceBlocksPortfolioReentry/Blocks.lean": "627c273f67a8a160644b74d8584e998477832e00ece3d0af5d838b986e64ac5a",
+    "CovarianceBlocksPortfolioReentry/Count.lean": "74109a48f73e6d4cdf2a4b928d44f2e8e3b77b3458b0ee4a4840f775162f89ab",
+    "CovarianceBlocksPortfolioReentry/Defs.lean": "6c548707efe68d2503083ff04ef1afe58b32fb8e0478396604b1919776a65f3a",
+    "CovarianceBlocksPortfolioReentry/Family.lean": "2a1ed9085b0a82d29162e8bf075525cd2f80910130695f8938c875e113b4ff90",
+    "CovarianceBlocksPortfolioReentry/FourAsset.lean": "63099eb31a314e6c56a3ac7112dd9248d48b0c63e4ea2619c0835a3e1ab2be4a",
+    "CovarianceBlocksPortfolioReentry/Generic.lean": "367fa08a50222c2c6b4a0fb6be7017a969af2e4fc6d3d31712e5341e37961641",
+    "CovarianceBlocksPortfolioReentry/Lcp.lean": "d6fd56ecfbf862bfa5ee2ad5a3b0d51ce4c04ad94dfa22c6b2574bdd2900fc8b",
+    "CovarianceBlocksPortfolioReentry/Main.lean": "edc7c52323ea69e634592e457936bc1082e0f88c24fe2e78fbac3c0acb858f82",
+    "CovarianceBlocksPortfolioReentry/Necessity.lean": "005b36710d14f35437e7feafbbbfc999f7df36a66a81dffd2df3b1ed3b9ee44b",
+    "CovarianceBlocksPortfolioReentry/Path.lean": "300523a01ec9f323e54781054ce62edf1bb2cf2cae64ece2134beeef890970dd",
+    "CovarianceBlocksPortfolioReentry/Sanity.lean": "56fb40e5cccebc1db2758ea931beaee79074ef5a84457c2f558d5010f12f71e3",
+    "CovarianceBlocksPortfolioReentry/ThreeAsset.lean": "13bfc4e21a4159a4dd64c08f94ae2ae4662043fed1d466ee46ba0a53afe9531c",
+    "CovarianceBlocksPortfolioReentry/Ties.lean": "104bfac38108f64f2f67888068ae370ae94b4aebd58533c41ef3a8e242865468",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "d787167dcf2ff53155b1e49628c7e99ecdc7ca9ac424d8be9e28dc1b3fe84bfa"
+  },
+  "per_file_code_signatures": {
+    "CovarianceBlocksPortfolioReentry.lean": {
+      "code_sha256": "ec6b885f719cf5847914a99080c750db5646056ebe8eaa16aecd9ab8209b2d7f",
+      "code_lines": 17,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Attain.lean": {
+      "code_sha256": "90c8bdbbab879a9d63f1914e41a72cfa70421987cea38dd794f2ebe9e35ce236",
+      "code_lines": 416,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          166,
+          false,
+          "decl_doc"
+        ],
+        [
+          173,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ],
+        [
+          271,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Basic.lean": {
+      "code_sha256": "c7dcc7f511b06ada6d20ce62a7108d2ef88889620e52fdecaeab28a72f45ada9",
+      "code_lines": 200,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/BlockTest.lean": {
+      "code_sha256": "ca54c56e2640d521b570eff07878b44e820047eb69e1914f8578ce7df7dbee23",
+      "code_lines": 40,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Blocks.lean": {
+      "code_sha256": "17f4af72074bb1051e50a06c3273e373f243bf95f6b6f6a6f8e4b2cfe406e6c0",
+      "code_lines": 289,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ],
+        [
+          232,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          271,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Count.lean": {
+      "code_sha256": "aec5f5d8d13717de0801b8ffb2ca0c20713b9c1420748d57a5317fbcc708ee09",
+      "code_lines": 103,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Defs.lean": {
+      "code_sha256": "54ec02dbd15353af359e3c76e17cb30ddbe8cd4bd375b33aed2a41c9c14be2fa",
+      "code_lines": 72,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "mod_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Family.lean": {
+      "code_sha256": "7f842db2ff8b8245532fa9efd6e4a5225a6cec621d420261bfffe9ece787b715",
+      "code_lines": 434,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          422,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/FourAsset.lean": {
+      "code_sha256": "695abc41337a560ff0cf52a2dce3052e6a0763b1b6d904f15b6aa05052278ee6",
+      "code_lines": 125,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Generic.lean": {
+      "code_sha256": "9a76af4192e81a49c098e3d5606251bbd500a6c2d26d55012d84fb1385909eef",
+      "code_lines": 57,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Lcp.lean": {
+      "code_sha256": "de2c6ae0ffdab0ea9264cb7ed02dea5f864dabcf0da8ccac40ed5ac49da76f40",
+      "code_lines": 232,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Main.lean": {
+      "code_sha256": "6089ea447c1479ea1bc0fe0ee5b346fc0c488145898a91de3c77014ba4fd4b6f",
+      "code_lines": 91,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Necessity.lean": {
+      "code_sha256": "7bd1a4e0ad314573ed9024db3cf53d0b846b0b9249af6f8c7adb94b66547a30d",
+      "code_lines": 529,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          323,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ],
+        [
+          424,
+          false,
+          "decl_doc"
+        ],
+        [
+          432,
+          false,
+          "decl_doc"
+        ],
+        [
+          498,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Path.lean": {
+      "code_sha256": "3b31c37aca506e0cf2bb7a8b7c227a2578cb0390b93ece0b2a0c87e6a5c00685",
+      "code_lines": 318,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          268,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Sanity.lean": {
+      "code_sha256": "f8a3a0a19b43f63830ea29b44f2a59614346e413b9d441bb00ab468ad9d8dd42",
+      "code_lines": 342,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "mod_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          142,
+          false,
+          "decl_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          194,
+          false,
+          "mod_doc"
+        ],
+        [
+          194,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          204,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          219,
+          false,
+          "decl_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "decl_doc"
+        ],
+        [
+          266,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          282,
+          false,
+          "decl_doc"
+        ],
+        [
+          307,
+          false,
+          "mod_doc"
+        ],
+        [
+          307,
+          false,
+          "decl_doc"
+        ],
+        [
+          309,
+          false,
+          "decl_doc"
+        ],
+        [
+          311,
+          false,
+          "decl_doc"
+        ],
+        [
+          313,
+          false,
+          "decl_doc"
+        ],
+        [
+          315,
+          false,
+          "decl_doc"
+        ],
+        [
+          317,
+          false,
+          "decl_doc"
+        ],
+        [
+          319,
+          false,
+          "decl_doc"
+        ],
+        [
+          321,
+          false,
+          "decl_doc"
+        ],
+        [
+          323,
+          false,
+          "decl_doc"
+        ],
+        [
+          325,
+          false,
+          "decl_doc"
+        ],
+        [
+          327,
+          false,
+          "decl_doc"
+        ],
+        [
+          329,
+          false,
+          "decl_doc"
+        ],
+        [
+          331,
+          false,
+          "decl_doc"
+        ],
+        [
+          333,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          339,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/ThreeAsset.lean": {
+      "code_sha256": "b86dad1b9b7911533ba8e44eb034899f97bad767483da9162b904570c2fdeefd",
+      "code_lines": 161,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Ties.lean": {
+      "code_sha256": "5df94ba445570c60662d22920f2759f800bdc67031183f05fb85e87333b98b8d",
+      "code_lines": 258,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "CovarianceBlocksPortfolioReentry/Verify.lean": {
+      "code_sha256": "ea69e863fa3d89fdb8d5ecef73c793bfc345d3c59cc8ed83460b3c3a00e1af0c",
+      "code_lines": 202,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "d787167dcf2ff53155b1e49628c7e99ecdc7ca9ac424d8be9e28dc1b3fe84bfa",
+    "lakefile.toml": "e1b55bb7ea7e95f167ad3348a4bfb556a1f8b94c413e05be161cd24473942422"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "CovarianceBlocksPortfolioReentry.Sanity.covGraph_not_adj",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_isHeldSet_first",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_mem_tieSet_pair",
+      "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_half",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_reEnters_identity",
+      "CovarianceBlocksPortfolioReentry.Sanity.fourAssetScale_entry",
+      "CovarianceBlocksPortfolioReentry.Sanity.exists_reentry_of_not_blocks_witness",
+      "CovarianceBlocksPortfolioReentry.Sanity.exists_tieSet_eq_iff_witness",
+      "CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_reentry_witness",
+      "CovarianceBlocksPortfolioReentry.Sanity.fourAssetCov_entry_ne",
+      "CovarianceBlocksPortfolioReentry.Sanity.numTypeA_threeAsset_ne",
+      "CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_entry",
+      "CovarianceBlocksPortfolioReentry.Sanity.blockThreshold_one_ne",
+      "CovarianceBlocksPortfolioReentry.Sanity.isHeldSet_both",
+      "CovarianceBlocksPortfolioReentry.Sanity.numTypeBAssets_pair",
+      "CovarianceBlocksPortfolioReentry.Sanity.scaledCov_entry",
+      "CovarianceBlocksPortfolioReentry.Sanity.isPortfolio_half",
+      "CovarianceBlocksPortfolioReentry.Sanity.typeA_pair",
+      "CovarianceBlocksPortfolioReentry.Sanity.covGraph_one",
+      "CovarianceBlocksPortfolioReentry.Sanity.no_bounded_block_test_witness",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_isOptimal_single",
+      "CovarianceBlocksPortfolioReentry.Sanity.threeAssetScale_entry",
+      "CovarianceBlocksPortfolioReentry.Sanity.blockThreshold_one",
+      "CovarianceBlocksPortfolioReentry.Sanity.hiddenBlockCov_entry_ne",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_mem_persistentHeldSets",
+      "CovarianceBlocksPortfolioReentry.Sanity.persistentHeldSets_identity",
+      "CovarianceBlocksPortfolioReentry.Sanity.fourAssetReturn_eq",
+      "CovarianceBlocksPortfolioReentry.Sanity.no_reentry_iff_blocks_witness",
+      "CovarianceBlocksPortfolioReentry.Sanity.mem_persistentHeldSets",
+      "CovarianceBlocksPortfolioReentry.Sanity.existsUnique_isOptimal_witness",
+      "CovarianceBlocksPortfolioReentry.Sanity.heldSetCount_identity",
+      "CovarianceBlocksPortfolioReentry.Sanity.typeB_pair",
+      "CovarianceBlocksPortfolioReentry.Sanity.scaledCov_entry_ne",
+      "CovarianceBlocksPortfolioReentry.Sanity.threeAssetScale_entry_ne",
+      "CovarianceBlocksPortfolioReentry.Sanity.threeAssetReturn_entry_ne",
+      "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two_zero",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_isPortfolio_short",
+      "CovarianceBlocksPortfolioReentry.Sanity.threeAssetCov_entry",
+      "CovarianceBlocksPortfolioReentry.Sanity.fourAssetCov_entry",
+      "CovarianceBlocksPortfolioReentry.Sanity.reEnters_threeAsset",
+      "CovarianceBlocksPortfolioReentry.Sanity.numTypeBAssets_one_ne",
+      "CovarianceBlocksPortfolioReentry.Sanity.numTypeA_one",
+      "CovarianceBlocksPortfolioReentry.Sanity.objective_value_ne",
+      "CovarianceBlocksPortfolioReentry.Sanity.block_entry_ne",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_typeB_singleton",
+      "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_typeA_threeAsset",
+      "CovarianceBlocksPortfolioReentry.Sanity.isOptimal_identity_two_large",
+      "CovarianceBlocksPortfolioReentry.Sanity.fourAssetReturn_entry_ne",
+      "CovarianceBlocksPortfolioReentry.Sanity.block_entry",
+      "CovarianceBlocksPortfolioReentry.Sanity.mem_tieSet_iff_witness",
+      "CovarianceBlocksPortfolioReentry.Sanity.heldSetCount_identity_ne",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_typeA_hiddenBlock",
+      "CovarianceBlocksPortfolioReentry.Sanity.isHeldSet_first",
+      "CovarianceBlocksPortfolioReentry.Sanity.objective_value",
+      "CovarianceBlocksPortfolioReentry.Sanity.mem_tieSet_identity",
+      "CovarianceBlocksPortfolioReentry.Sanity.isGreatest_heldSetCount_fixed_scale_witness",
+      "CovarianceBlocksPortfolioReentry.Sanity.threeAssetCov_entry_ne",
+      "CovarianceBlocksPortfolioReentry.Sanity.threeAssetReturn_entry",
+      "CovarianceBlocksPortfolioReentry.Sanity.isGreatest_heldSetCount_witness",
+      "CovarianceBlocksPortfolioReentry.Sanity.not_typeB_pair",
+      "CovarianceBlocksPortfolioReentry.Sanity.covGraph_adj",
+      "CovarianceBlocksPortfolioReentry.Sanity.fourAssetScale_entry_ne"
+    ],
+    "nonvacuous_witnesses": 8,
+    "positive_tests": 29,
+    "negative_tests": 25,
+    "errors": []
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CovarianceBlocksPortfolioReentry.existsUnique_isOptimal",
+    "CovarianceBlocksPortfolioReentry.no_reentry_iff_blocks",
+    "CovarianceBlocksPortfolioReentry.exists_reentry_of_not_blocks",
+    "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount",
+    "CovarianceBlocksPortfolioReentry.isGreatest_heldSetCount_fixed_scale",
+    "CovarianceBlocksPortfolioReentry.mem_tieSet_iff",
+    "CovarianceBlocksPortfolioReentry.exists_tieSet_eq_iff",
+    "CovarianceBlocksPortfolioReentry.hiddenBlockCov_reentry",
+    "CovarianceBlocksPortfolioReentry.no_bounded_block_test",
+    "CovarianceBlocksPortfolioReentry.threeAsset_reentry",
+    "CovarianceBlocksPortfolioReentry.fourAsset_reentry"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}
