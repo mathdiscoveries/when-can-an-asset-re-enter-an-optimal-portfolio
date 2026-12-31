@@ -1,4 +1,4 @@
-# Which covariance blocks prevent assets from re-entering optimal portfolios?
+# When can an asset re-enter an optimal portfolio?
 
 Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) formalization of the finding
 `when-can-an-asset-re-enter-an-optimal-portfolio`.
@@ -172,4 +172,4 @@ single index models of Elton, Gruber and Padberg (1978) has not been ruled out.
 - Alberto González-Sanz, Marcel Nutz and Andrés Riveros Valdevenito, *Monotonicity in Quadratically Regularized Linear Programs*, arXiv:2408.07871, Theorem 3.2.
 - Swati Gupta, Hassan Mortagy and Sebastian Pokutta, *A Unifying Perspective on Descent Directions for Constrained Minimization and Switching Criteria*, arXiv:2006.08426, Theorem 9.
 
-Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after the audit, with its Lean code unchanged, also carries its digest at the audit.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.
