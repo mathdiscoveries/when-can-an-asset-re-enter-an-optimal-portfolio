@@ -15,6 +15,7 @@ The timed runs used Python 3.11.2.
 The Python import scan found no third-party imports.
 
 These files belong to the edition 2026-12-30-v2 of the paper.
+<!-- One edition, two numbers: readers count the editions that were published, the folder below is numbered by draft. -->
 <!-- edition folder 2026-12-30-v4 -->
 
 ## Checksums
