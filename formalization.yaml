@@ -62,7 +62,7 @@ sources:
   location: "Mathematical Programming 12 (1977), 60-66, doi:10.1007/BF01593769"
   relationship: independently-proves
   author_endorsement: not-contacted
-  note: "Restates two theorems of Cottle and extends them. For matrices with positive principal minors, solutions are monotone for every direction and every nonnegative intercept exactly when the off-diagonal entries are nonpositive. The direction from nonpositive entries to monotone solutions contains the sufficiency of type B. It is proved again in Lean, as mono_of_typeB in CovarianceBlocksPortfolioReentry/Blocks.lean. The converse direction is not formalized."
+  note: "Restates two theorems of Cottle and extends them. For matrices with positive principal minors, solutions are monotone for every direction and every nonnegative intercept exactly when the off-diagonal entries are nonpositive. The direction from nonpositive entries to monotone solutions contains the sufficiency of type B. It is proved again in Lean, as mono_of_typeB in CovarianceBlocksPortfolioReentry/Blocks.lean. The converse direction is not formalized. Read in full on December 25, 2026, two days after the search log, whose row C6 still says that it was not read."
 - title: "Simple criteria for optimal portfolio selection: tracing out the efficient frontier"
   authors:
   - Edwin J. Elton

@@ -134,7 +134,9 @@ single index models of Elton, Gruber and Padberg (1978) has not been ruled out.
   Programming 12 (1977), 60–66, doi:10.1007/BF01593769. Restates two theorems of Cottle: for
   matrices with positive principal minors, solutions
   are monotone for every direction and every nonnegative intercept exactly when the off-diagonal
-  entries are nonpositive.
+  entries are nonpositive. Read in full on December 25, 2026. The search log
+  `sources/litsearch.md` is of December 23, so its row C6 and its list of unread texts still say
+  that the full text was not read.
 - Edwin J. Elton, Martin J. Gruber and Manfred W. Padberg, *Simple criteria for optimal portfolio
   selection: tracing out the efficient frontier*, The Journal of Finance 33(1) (1978), 296–302,
   doi:10.1111/j.1540-6261.1978.tb03407.x. Neither the text nor an abstract was read.
